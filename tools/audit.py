@@ -62,7 +62,7 @@ for f in pages:
     if not can:
         if not noindex(s): err(f, "missing canonical")
     else:
-        expect = BASE if f == "index.html" else BASE + f
+        expect = BASE if f == "index.html" else BASE + f[:-5]
         if can != expect: err(f, f"canonical {can} != {expect}")
 
     # social tags
@@ -72,7 +72,7 @@ for f in pages:
                     'name="twitter:card"', 'name="twitter:title"']:
             if tag not in s: err(f, f"missing {tag}")
         ogurl = one(r'<meta property="og:url" content="([^"]*)"', s)
-        expect = BASE if f == "index.html" else BASE + f
+        expect = BASE if f == "index.html" else BASE + f[:-5]
         if ogurl and ogurl != expect: err(f, f"og:url {ogurl} != {expect}")
 
     # images need alt (empty alt is fine = decorative)
@@ -119,14 +119,15 @@ for f in pages:
         if tgt.startswith("assets/"):
             if not os.path.exists(tgt): err(f, f"missing asset {tgt}")
             continue
-        if tgt == "":
-            if frag and frag not in ids[f]: err(f, f"dead in-page anchor #{frag}")
+        if tgt in ("", "/"):
+            if tgt == "" and frag and frag not in ids[f]: err(f, f"dead in-page anchor #{frag}")
             continue
-        if not tgt.endswith(".html"):
-            if not os.path.exists(tgt): err(f, f"missing file {tgt}")
+        # clean URLs: map an extensionless route back to its .html file
+        page = tgt if tgt in pages else (tgt + ".html" if (tgt + ".html") in pages else None)
+        if page:
+            if frag and frag not in ids[page]: err(f, f"dead anchor {href}")
             continue
-        if tgt not in pages: err(f, f"broken link -> {href}")
-        elif frag and frag not in ids[tgt]: err(f, f"dead anchor {href}")
+        if not os.path.exists(tgt): err(f, f"missing file {tgt}")
     for src in re.findall(r'<(?:img|script)[^>]+src="([^"]+)"', docs[f]):
         if src.startswith(("http", "data:")): continue
         if not os.path.exists(src): err(f, f"missing src {src}")
@@ -139,10 +140,11 @@ sm = open("sitemap.xml", encoding="utf-8").read()
 locs = re.findall(r"<loc>(.*?)</loc>", sm)
 if len(locs) != len(set(locs)): err("sitemap.xml", "duplicate <loc> entries")
 for f in indexable:
-    u = BASE if f == "index.html" else BASE + f
+    u = BASE if f == "index.html" else BASE + f[:-5]
     if u not in locs: err("sitemap.xml", f"missing {u}")
 for u in locs:
-    name = u.replace(BASE, "") or "index.html"
+    slug = u.replace(BASE, "")
+    name = "index.html" if slug == "" else slug + ".html"
     if name not in pages: err("sitemap.xml", f"lists non-existent {u}")
     elif noindex(docs[name]): err("sitemap.xml", f"lists noindex page {u}")
 
@@ -167,8 +169,9 @@ for f in pages:
     body = re.sub(r"<footer.*?</footer>", "", docs[f], flags=re.S)   # footer links don't count as editorial
     for href in re.findall(r'href="([^"]+)"', body):
         t = href.split("#")[0]
-        if t.endswith(".html") and t in pages and t != f:
-            inbound[t].add(f)
+        page = t if t in pages else (t + ".html" if (t + ".html") in pages else None)
+        if page and page != f:
+            inbound[page].add(f)
 for f in indexable:
     if f == "index.html": continue
     if not inbound[f]:

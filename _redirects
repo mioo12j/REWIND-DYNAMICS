@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects — Rewind Dynamics LLC
+# Cloudflare Pages already serves clean URLs (/about) and 301s /about.html -> /about
+# automatically, so no per-page rules are needed here.
+
+# Old human sitemap path (Search Console once mistook it for the XML sitemap).
+/sitemap.html   /site-map        301

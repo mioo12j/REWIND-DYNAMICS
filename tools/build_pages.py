@@ -10,12 +10,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = "https://rewinddynamics.com/"
 
-NAV = [("about.html", "Company"), ("systems.html", "Systems"),
-       ("capabilities.html", "Capabilities"), ("applications.html", "Applications"),
-       ("technology.html", "Technology"), ("research.html", "Research"),
-       ("investors.html", "Investors"), ("careers.html", "Careers"),
-       ("newsroom.html", "Newsroom")]
-DRAWER = [("index.html", "Home")] + NAV + [("contact.html", "Contact")]
+NAV = [("about", "Company"), ("systems", "Systems"),
+       ("capabilities", "Capabilities"), ("applications", "Applications"),
+       ("technology", "Technology"), ("research", "Research"),
+       ("investors", "Investors"), ("careers", "Careers"),
+       ("newsroom", "Newsroom")]
+DRAWER = [("/", "Home")] + NAV + [("contact", "Contact")]
 
 ORG = ('{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", '
  '"name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", '
@@ -149,9 +149,9 @@ def sec_note(text):
 
 RD_NOTE = ('Everything described here is under <strong style="color:var(--ink-soft)">active research and development</strong>. '
  'Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end '
- 'mission test is planned for <a href="news-first-mission.html" style="color:var(--accent-2)">December 2026</a>. '
+ 'mission test is planned for <a href="news-first-mission" style="color:var(--accent-2)">December 2026</a>. '
  'Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms — '
- '<a href="contact.html" style="color:var(--accent-2)">get in touch</a>.')
+ '<a href="contact" style="color:var(--accent-2)">get in touch</a>.')
 
 def sec_cta(eyebrow, h, lead, b1, b2):
     return f'''  <section class="section">
@@ -186,7 +186,7 @@ FOOTER = '''<footer class="footer">
   <div class="container">
     <div class="footer__grid">
       <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="Rewind Dynamics — home">
+        <a class="brand" href="/" aria-label="Rewind Dynamics — home">
           <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
           <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
         </a>
@@ -196,26 +196,26 @@ FOOTER = '''<footer class="footer">
         </div>
         <p class="footer__loc mono">Global operations</p>
       </div>
-      <div class="footer__col"><h4>Systems</h4><a href="systems.html">All Systems</a><a href="uav.html">Unmanned Aerial</a><a href="precision-guidance.html">Precision Guidance</a><a href="tactical.html">Tactical Miniature</a><a href="swarming.html">Swarm Autonomy</a></div>
-      <div class="footer__col"><h4>Capabilities</h4><a href="capabilities.html">Overview</a><a href="autonomy.html">Autonomy</a><a href="perception.html">Perception</a><a href="edge-ai.html">Edge AI</a><a href="navigation.html">Navigation</a><a href="systems-engineering.html">Systems Engineering</a><a href="simulation.html">Simulation &amp; Test</a></div>
-      <div class="footer__col"><h4>Applications</h4><a href="applications.html">Overview</a><a href="isr.html">ISR</a><a href="force-protection.html">Force Protection</a><a href="counter-uas.html">Counter-UAS</a><a href="technology.html">Technology</a><a href="research.html">Research</a></div>
-      <div class="footer__col"><h4>Company</h4><a href="about.html">About</a><a href="timeline.html">Timeline</a><a href="locations.html">Locations</a><a href="governance.html">Governance</a><a href="investors.html">Investors</a><a href="careers.html">Careers</a></div>
-      <div class="footer__col"><h4>Responsibility</h4><a href="responsibility.html">Responsible Autonomy</a><a href="ethics.html">Ethics &amp; Conduct</a><a href="human-rights.html">Human Rights</a><a href="sustainability.html">Sustainability</a><a href="security-compliance.html">Security &amp; Compliance</a><a href="quality.html">Quality &amp; Assurance</a></div>
-      <div class="footer__col"><h4>Connect</h4><a href="contact.html">Contact</a><a href="partners.html">Partners</a><a href="suppliers.html">Suppliers</a><a href="newsroom.html">Newsroom</a><a href="insights.html">Insights</a><a href="glossary.html">Glossary</a><a href="press.html">Press</a><a href="faq.html">FAQ</a></div>
+      <div class="footer__col"><h4>Systems</h4><a href="systems">All Systems</a><a href="uav">Unmanned Aerial</a><a href="precision-guidance">Precision Guidance</a><a href="tactical">Tactical Miniature</a><a href="swarming">Swarm Autonomy</a></div>
+      <div class="footer__col"><h4>Capabilities</h4><a href="capabilities">Overview</a><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="edge-ai">Edge AI</a><a href="navigation">Navigation</a><a href="systems-engineering">Systems Engineering</a><a href="simulation">Simulation &amp; Test</a></div>
+      <div class="footer__col"><h4>Applications</h4><a href="applications">Overview</a><a href="isr">ISR</a><a href="force-protection">Force Protection</a><a href="counter-uas">Counter-UAS</a><a href="technology">Technology</a><a href="research">Research</a></div>
+      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="timeline">Timeline</a><a href="locations">Locations</a><a href="governance">Governance</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
+      <div class="footer__col"><h4>Responsibility</h4><a href="responsibility">Responsible Autonomy</a><a href="ethics">Ethics &amp; Conduct</a><a href="human-rights">Human Rights</a><a href="sustainability">Sustainability</a><a href="security-compliance">Security &amp; Compliance</a><a href="quality">Quality &amp; Assurance</a></div>
+      <div class="footer__col"><h4>Connect</h4><a href="contact">Contact</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="glossary">Glossary</a><a href="press">Press</a><a href="faq">FAQ</a></div>
     </div>
   </div>
   <div class="footer__watermark" aria-hidden="true">REWIND</div>
   <div class="container">
     <div class="footer__bar">
       <span>© 2020–<span data-year>2026</span> Rewind Dynamics LLC. All rights reserved. · New Mexico, USA</span>
-      <div class="footer__legal"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="privacy.html#terms">Terms</a><a href="accessibility.html">Accessibility</a><a href="search.html">Search</a><a href="site-map.html">Site Map</a></div>
+      <div class="footer__legal"><a href="privacy">Privacy</a><a href="cookies">Cookies</a><a href="privacy#terms">Terms</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site Map</a></div>
     </div>
   </div>
 </footer>'''
 
 def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
     et, ed = esc(title), esc(desc)
-    url = BASE + fn
+    url = BASE + ("" if fn == "index.html" else fn[:-5] if fn.endswith(".html") else fn)
     bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList",
                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n,
                                           **({"item": u} if u else {})}
@@ -239,7 +239,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
         if i: crumb_html += '<span class="sep">/</span>'
         last = i == len(crumbs) - 1
         crumb_html += ('<span>%s</span>' % n) if last or not u else \
-                      ('<a href="%s">%s</a>' % (u.replace(BASE, "") or "index.html", n))
+                      ('<a href="%s">%s</a>' % (u.replace(BASE, "") or "/", n))
     body = "\n\n".join(sections)
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -287,7 +287,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a class="brand" href="index.html" aria-label="Rewind Dynamics — home">
+    <a class="brand" href="/" aria-label="Rewind Dynamics — home">
       <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
       <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
     </a>
@@ -295,7 +295,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 {nav_html(active)}
     </nav>
     <div class="nav__cta">
-      <a class="btn btn--sm" href="contact.html" data-magnetic><span class="btn__txt">Contact</span></a>
+      <a class="btn btn--sm" href="contact" data-magnetic><span class="btn__txt">Contact</span></a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -333,11 +333,11 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 # ------------------------------------------------------------------ articles
 def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
-                  prose, related, cta, keywords=None, active="newsroom.html",
-                  crumb_parent=("Newsroom", "newsroom.html")):
+                  prose, related, cta, keywords=None, active="newsroom",
+                  crumb_parent=("Newsroom", "newsroom")):
     """Long-form feature article with Article structured data."""
     et, ed = esc(title), esc(desc)
-    url = BASE + fn
+    url = BASE + ("" if fn == "index.html" else fn[:-5] if fn.endswith(".html") else fn)
     parent_name, parent_file = crumb_parent
     bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
@@ -407,7 +407,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a class="brand" href="index.html" aria-label="Rewind Dynamics — home">
+    <a class="brand" href="/" aria-label="Rewind Dynamics — home">
       <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
       <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
     </a>
@@ -415,7 +415,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 {nav_html(active)}
     </nav>
     <div class="nav__cta">
-      <a class="btn btn--sm" href="contact.html" data-magnetic><span class="btn__txt">Contact</span></a>
+      <a class="btn btn--sm" href="contact" data-magnetic><span class="btn__txt">Contact</span></a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -430,7 +430,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
     <div class="phero__bg" aria-hidden="true"></div>
     <div class="phero__grid" aria-hidden="true"></div>
     <div class="container phero__in">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="{parent_file}">{parent_name}</a><span class="sep">/</span><span>Feature</span></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="{parent_file}">{parent_name}</a><span class="sep">/</span><span>Feature</span></nav>
       <div class="article article__head" data-enter="2" style="margin-bottom:0">
         <div class="article__meta"><span class="cat">{category}</span><span>{date_human}</span></div>
         <h1 class="article__title">{h1}</h1>

@@ -21,7 +21,7 @@ for f in sorted(glob.glob('*.html')):
         parts=re.findall(r'>([^<>]+)<',crumb[0])
         parts=[p.strip() for p in parts if p.strip() and p.strip()!='/']
         sect=parts[1] if len(parts)>2 else 'Company'
-    url='/'+('' if f=='index.html' else f)
+    url='/'+('' if f=='index.html' else f[:-5])
     idx.append({"t":title,"d":desc,"u":url,"s":sect,"b":body})
 json.dump(idx, open('search-index.json','w',encoding='utf-8'), ensure_ascii=False, separators=(',',':'))
 print("search-index.json:",len(idx),"pages,",round(os.path.getsize('search-index.json')/1024),"KB")

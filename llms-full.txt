@@ -258,7 +258,7 @@ Rewind Dynamics — Autonomous Defence Systems & Precision Guidance
  How defence programmes, integrators and suppliers work with us. Engage →
 
 ======================================================================
-URL: https://rewinddynamics.com/about.html
+URL: https://rewinddynamics.com/about
 ======================================================================
 About Rewind Dynamics — Global Defence Autonomy Company 
 
@@ -488,7 +488,7 @@ About Rewind Dynamics — Global Defence Autonomy Company
  Boilerplate, fast facts and brand assets for journalists. Read →
 
 ======================================================================
-URL: https://rewinddynamics.com/capability-statement.html
+URL: https://rewinddynamics.com/capability-statement
 ======================================================================
 Capability Statement | Rewind Dynamics 
 
@@ -649,7 +649,7 @@ Capability Statement | Rewind Dynamics
  Partners
 
 ======================================================================
-URL: https://rewinddynamics.com/systems.html
+URL: https://rewinddynamics.com/systems
 ======================================================================
 Systems — UAV, Guided & Tactical | Rewind Dynamics 
 
@@ -844,7 +844,7 @@ Systems — UAV, Guided & Tactical | Rewind Dynamics
  Do your systems replace existing platforms? No — they are designed to integrate. The autonomy core is modular by intent, built to sit alongside existing platforms, sensors and command arrangements rather than forcing everything to be replaced around it.
 
 ======================================================================
-URL: https://rewinddynamics.com/uav.html
+URL: https://rewinddynamics.com/uav
 ======================================================================
 Unmanned Aerial Systems (UAV) for ISR | Rewind Dynamics 
 
@@ -1046,7 +1046,7 @@ Unmanned Aerial Systems (UAV) for ISR | Rewind Dynamics
  Are Rewind Dynamics UAVs in service? No. All our systems are under active research and development. Nothing has been fielded, and our first end-to-end real-world mission test is planned for December 2026.
 
 ======================================================================
-URL: https://rewinddynamics.com/precision-guidance.html
+URL: https://rewinddynamics.com/precision-guidance
 ======================================================================
 Precision Guidance Systems | Rewind Dynamics 
 
@@ -1227,7 +1227,7 @@ Precision Guidance Systems | Rewind Dynamics
  Do you publish specifications or performance figures? No. We explain publicly documented guidance principles at a conceptual level only. Designs, parameters and performance figures are never published, and technical material is shared with government programmes and evaluators only after end-use and end-user assessment.
 
 ======================================================================
-URL: https://rewinddynamics.com/tactical.html
+URL: https://rewinddynamics.com/tactical
 ======================================================================
 Tactical Miniature Systems — Man-Portable Autonomy | Rewind Dynamics 
 
@@ -1360,7 +1360,7 @@ Tactical Miniature Systems — Man-Portable Autonomy | Rewind Dynamics
  Why is compute so hard on a small platform? A tactical system has to run capable perception and autonomy on hardware with a fraction of the power a larger platform can spare, drawing from the same small battery that also powers endurance and sensing. Every choice costs another, which is why edge-efficient intelligence is central to the problem.
 
 ======================================================================
-URL: https://rewinddynamics.com/capabilities.html
+URL: https://rewinddynamics.com/capabilities
 ======================================================================
 Capabilities — Autonomy, Perception & Edge AI | Rewind Dynamics 
 
@@ -1560,7 +1560,7 @@ Capabilities — Autonomy, Perception & Edge AI | Rewind Dynamics
  What is systems engineering, and why does it matter? The discipline that turns autonomy software into a dependable machine: integration, reliability, environmental ruggedness, repeatable verification and configuration control. Most of the distance between a promising prototype and a fielded system is not algorithmic — it is this unglamorous work, which is why we treat it as a first-class capability.
 
 ======================================================================
-URL: https://rewinddynamics.com/autonomy.html
+URL: https://rewinddynamics.com/autonomy
 ======================================================================
 Autonomy — Onboard Decision-Making | Rewind Dynamics 
 
@@ -1689,7 +1689,7 @@ Autonomy — Onboard Decision-Making | Rewind Dynamics
  Does the system ever act without a person? No consequential action is taken on the system's own authority. Autonomy absorbs the parts of a job that consume attention without needing judgement; a person sets the rules, defines the limits, and remains accountable for the outcome.
 
 ======================================================================
-URL: https://rewinddynamics.com/autonomy-levels.html
+URL: https://rewinddynamics.com/autonomy-levels
 ======================================================================
 Levels of Autonomy Explained | Rewind Dynamics 
 
@@ -1834,7 +1834,7 @@ Levels of Autonomy Explained | Rewind Dynamics
  What is the difference between human-in-the-loop and on-the-loop? Human-in-the-loop means the system cannot take a significant action until a person approves it — maximum control, but it does not scale. Human-on-the-loop means the system acts within set limits while a person supervises continuously and can intervene at any moment. Our own framing is 'human in command': people set the rules and remain accountable.
 
 ======================================================================
-URL: https://rewinddynamics.com/perception.html
+URL: https://rewinddynamics.com/perception
 ======================================================================
 Perception & Sensor Fusion | Rewind Dynamics 
 
@@ -1949,7 +1949,7 @@ Perception & Sensor Fusion | Rewind Dynamics
  Perception on one platform is half the problem. Combining several sensors whose failure modes differ is the other half — see multi-sensor fusion .
 
 ======================================================================
-URL: https://rewinddynamics.com/sensor-fusion.html
+URL: https://rewinddynamics.com/sensor-fusion
 ======================================================================
 Multi-Sensor Fusion Explained | Rewind Dynamics 
 
@@ -2104,7 +2104,7 @@ Multi-Sensor Fusion Explained | Rewind Dynamics
  What does 'track picture' mean? A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value — as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are.
 
 ======================================================================
-URL: https://rewinddynamics.com/edge-ai.html
+URL: https://rewinddynamics.com/edge-ai
 ======================================================================
 Edge AI — Intelligence On the Platform | Rewind Dynamics 
 
@@ -2226,7 +2226,7 @@ Edge AI — Intelligence On the Platform | Rewind Dynamics
  Why does determinism matter more than peak speed? In a real system, perception, navigation, control and communications all compete for the same processor at once. What matters is not the best-case speed when nothing else is running, but whether the control loop still completes on schedule when everything runs together and the hardware is hot. A system that is usually fast and occasionally late is, for control purposes, unreliable.
 
 ======================================================================
-URL: https://rewinddynamics.com/navigation.html
+URL: https://rewinddynamics.com/navigation
 ======================================================================
 GPS-Denied Navigation & Guidance | Rewind Dynamics 
 
@@ -2355,7 +2355,7 @@ GPS-Denied Navigation & Guidance | Rewind Dynamics
  Why does honest uncertainty matter more than accuracy? A system that reports 'my estimate has degraded and I no longer trust it' gives the operator something actionable. A system that keeps reporting a confident figure as its error grows gives them a trap. We treat honest confidence as a first-class output, not an afterthought.
 
 ======================================================================
-URL: https://rewinddynamics.com/systems-engineering.html
+URL: https://rewinddynamics.com/systems-engineering
 ======================================================================
 Systems Engineering & Assurance | Rewind Dynamics 
 
@@ -2463,7 +2463,7 @@ Systems Engineering & Assurance | Rewind Dynamics
  All Capabilities
 
 ======================================================================
-URL: https://rewinddynamics.com/technology.html
+URL: https://rewinddynamics.com/technology
 ======================================================================
 Technology — Our Autonomy Architecture | Rewind Dynamics 
 
@@ -2659,7 +2659,7 @@ Technology — Our Autonomy Architecture | Rewind Dynamics
  Why build a layered, modular architecture? So each layer — compute, platform, perception, autonomy, mission — can be tested and improved on its own, and because the layers are shared across platform families, an improvement made for one benefits the others. Modularity also lets the autonomy integrate with existing platforms rather than replacing them.
 
 ======================================================================
-URL: https://rewinddynamics.com/simulation.html
+URL: https://rewinddynamics.com/simulation
 ======================================================================
 Simulation & Test — How We Develop | Rewind Dynamics 
 
@@ -2772,7 +2772,7 @@ Simulation & Test — How We Develop | Rewind Dynamics
  Our Technology
 
 ======================================================================
-URL: https://rewinddynamics.com/applications.html
+URL: https://rewinddynamics.com/applications
 ======================================================================
 Applications — Where Our Autonomy Is Used | Rewind Dynamics 
 
@@ -2887,7 +2887,7 @@ Applications — Where Our Autonomy Is Used | Rewind Dynamics
  Who does Rewind Dynamics work with? Governments, armed forces, defence programmes, primes and integrators, component suppliers and research institutions — worldwide, subject to sanctions screening, export-control obligations and end-use assessment.
 
 ======================================================================
-URL: https://rewinddynamics.com/isr.html
+URL: https://rewinddynamics.com/isr
 ======================================================================
 ISR — Autonomous Surveillance & Reconnaissance | Rewind Dynamics 
 
@@ -3014,7 +3014,7 @@ ISR — Autonomous Surveillance & Reconnaissance | Rewind Dynamics
  Does Rewind Dynamics field ISR systems today? No. All our work is at research-and-development stage, framed conceptually, with no specifications or performance figures published. Our first end-to-end real-world mission test is planned for December 2026.
 
 ======================================================================
-URL: https://rewinddynamics.com/force-protection.html
+URL: https://rewinddynamics.com/force-protection
 ======================================================================
 Force Protection — Autonomous Early Warning | Rewind Dynamics 
 
@@ -3134,7 +3134,7 @@ Force Protection — Autonomous Early Warning | Rewind Dynamics
  Why is it a good fit for autonomy? Because it is the classic vigilance task: long stretches of nothing punctuated by moments that matter enormously. Humans are poorly suited to that pattern and machines are well suited to it, which makes force protection one of the clearest cases for autonomy in the whole field.
 
 ======================================================================
-URL: https://rewinddynamics.com/counter-uas.html
+URL: https://rewinddynamics.com/counter-uas
 ======================================================================
 Counter-UAS — Detecting & Tracking Small Drones | Rewind Dynamics 
 
@@ -3236,7 +3236,7 @@ Counter-UAS — Detecting & Tracking Small Drones | Rewind Dynamics
  What is the difference between detecting and defeating a drone? Detection, tracking and identification build the picture; defeat is the decision and action taken against a threat. We build the picture. What happens after identification is a decision for the human commanders responsible for it, in line with our position that a person is always in command.
 
 ======================================================================
-URL: https://rewinddynamics.com/research.html
+URL: https://rewinddynamics.com/research
 ======================================================================
 Research — Nano-Drone Swarms, ISR & Autonomy | Rewind Dynamics 
 
@@ -3463,7 +3463,7 @@ Research — Nano-Drone Swarms, ISR & Autonomy | Rewind Dynamics
  Why describe research publicly at all? Because defence technology tends to be discussed either in marketing language or not at all, and we think there is room for a third register: writing plainly about hard problems, including the parts we have not solved. It also lets partners and researchers working on the same questions find us.
 
 ======================================================================
-URL: https://rewinddynamics.com/swarming.html
+URL: https://rewinddynamics.com/swarming
 ======================================================================
 Swarm Autonomy — Many Systems, One Team | Rewind Dynamics 
 
@@ -3588,7 +3588,7 @@ Swarm Autonomy — Many Systems, One Team | Rewind Dynamics
  Is swarm autonomy fielded? No. It is a concept-level research direction at Rewind Dynamics, described here at a high level by design. The open engineering questions — tasking many as one, coordinating on almost no bandwidth, avoiding collisions in tight volumes, and keeping human command meaningful at scale — are exactly what decide whether it becomes real.
 
 ======================================================================
-URL: https://rewinddynamics.com/glossary.html
+URL: https://rewinddynamics.com/glossary
 ======================================================================
 Defence Autonomy Glossary — Key Terms | Rewind Dynamics 
 
@@ -3780,7 +3780,7 @@ Defence Autonomy Glossary — Key Terms | Rewind Dynamics
  Two terms deserve more than a definition: levels of autonomy and multi-sensor fusion each have their own page.
 
 ======================================================================
-URL: https://rewinddynamics.com/responsibility.html
+URL: https://rewinddynamics.com/responsibility
 ======================================================================
 Responsible Autonomy — Human Always in Command | Rewind Dynamics 
 
@@ -3881,7 +3881,7 @@ Responsible Autonomy — Human Always in Command | Rewind Dynamics
  Our Technology
 
 ======================================================================
-URL: https://rewinddynamics.com/ethics.html
+URL: https://rewinddynamics.com/ethics
 ======================================================================
 Ethics & Business Conduct | Rewind Dynamics 
 
@@ -4014,7 +4014,7 @@ Ethics & Business Conduct | Rewind Dynamics
  Security & Compliance
 
 ======================================================================
-URL: https://rewinddynamics.com/human-rights.html
+URL: https://rewinddynamics.com/human-rights
 ======================================================================
 Human Rights Statement | Rewind Dynamics 
 
@@ -4125,7 +4125,7 @@ Human Rights Statement | Rewind Dynamics
  Responsible Autonomy
 
 ======================================================================
-URL: https://rewinddynamics.com/governance.html
+URL: https://rewinddynamics.com/governance
 ======================================================================
 Governance & Oversight | Rewind Dynamics 
 
@@ -4238,7 +4238,7 @@ Governance & Oversight | Rewind Dynamics
  Investors
 
 ======================================================================
-URL: https://rewinddynamics.com/security-compliance.html
+URL: https://rewinddynamics.com/security-compliance
 ======================================================================
 Security, Compliance & Export Control | Rewind Dynamics 
 
@@ -4373,7 +4373,7 @@ Security, Compliance & Export Control | Rewind Dynamics
  About the Company
 
 ======================================================================
-URL: https://rewinddynamics.com/quality.html
+URL: https://rewinddynamics.com/quality
 ======================================================================
 Quality & Assurance | Rewind Dynamics 
 
@@ -4481,7 +4481,7 @@ Quality & Assurance | Rewind Dynamics
  Partners
 
 ======================================================================
-URL: https://rewinddynamics.com/sustainability.html
+URL: https://rewinddynamics.com/sustainability
 ======================================================================
 Corporate Responsibility & Sustainability | Rewind Dynamics 
 
@@ -4588,7 +4588,7 @@ Corporate Responsibility & Sustainability | Rewind Dynamics
  Responsible Autonomy
 
 ======================================================================
-URL: https://rewinddynamics.com/timeline.html
+URL: https://rewinddynamics.com/timeline
 ======================================================================
 Company Timeline — 2020 to 2026 | Rewind Dynamics 
 
@@ -4704,7 +4704,7 @@ Company Timeline — 2020 to 2026 | Rewind Dynamics
  Newsroom
 
 ======================================================================
-URL: https://rewinddynamics.com/locations.html
+URL: https://rewinddynamics.com/locations
 ======================================================================
 Locations & Global Presence | Rewind Dynamics 
 
@@ -4814,7 +4814,7 @@ Locations & Global Presence | Rewind Dynamics
  About the Company
 
 ======================================================================
-URL: https://rewinddynamics.com/partners.html
+URL: https://rewinddynamics.com/partners
 ======================================================================
 Partners & Programmes — Work With Rewind Dynamics 
 
@@ -4940,7 +4940,7 @@ Partners & Programmes — Work With Rewind Dynamics
  Programme offices and primes often ask for a one-page summary first — our capability statement covers company data, core competencies, differentiators and compliance posture.
 
 ======================================================================
-URL: https://rewinddynamics.com/suppliers.html
+URL: https://rewinddynamics.com/suppliers
 ======================================================================
 Suppliers & Supply Chain | Rewind Dynamics 
 
@@ -5053,7 +5053,7 @@ Suppliers & Supply Chain | Rewind Dynamics
  Partners
 
 ======================================================================
-URL: https://rewinddynamics.com/investors.html
+URL: https://rewinddynamics.com/investors
 ======================================================================
 Investors — Backing Defence Autonomy | Rewind Dynamics 
 
@@ -5202,7 +5202,7 @@ Investors — Backing Defence Autonomy | Rewind Dynamics
  Send
 
 ======================================================================
-URL: https://rewinddynamics.com/careers.html
+URL: https://rewinddynamics.com/careers
 ======================================================================
 Careers — Defence Autonomy Engineering Jobs | Rewind Dynamics 
 
@@ -5366,7 +5366,7 @@ Careers — Defence Autonomy Engineering Jobs | Rewind Dynamics
  Submit Application
 
 ======================================================================
-URL: https://rewinddynamics.com/contact.html
+URL: https://rewinddynamics.com/contact
 ======================================================================
 Contact Rewind Dynamics 
 
@@ -5477,7 +5477,7 @@ Contact Rewind Dynamics
  We are actively raising. Register interest or write directly to investors@rewinddynamics.com. Investors →
 
 ======================================================================
-URL: https://rewinddynamics.com/faq.html
+URL: https://rewinddynamics.com/faq
 ======================================================================
 FAQ — Common Questions About Rewind Dynamics 
 
@@ -5535,7 +5535,7 @@ FAQ — Common Questions About Rewind Dynamics
  Still haven't found it? Browse the full site map for every page on this site, check the autonomy glossary for terminology, or contact us directly and we'll answer.
 
 ======================================================================
-URL: https://rewinddynamics.com/press.html
+URL: https://rewinddynamics.com/press
 ======================================================================
 Press & Media Kit — Rewind Dynamics 
 
@@ -5633,7 +5633,7 @@ Press & Media Kit — Rewind Dynamics
  For procurement and programme enquiries, our capability statement carries the same facts in the format government buyers expect.
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-attention-isr.html
+URL: https://rewinddynamics.com/insight-attention-isr
 ======================================================================
 The Attention Problem in ISR | Rewind Dynamics 
 
@@ -5722,7 +5722,7 @@ The Attention Problem in ISR | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-autonomy-decade.html
+URL: https://rewinddynamics.com/insight-autonomy-decade
 ======================================================================
 The Autonomy Decade — Software as Capability | Rewind Dynamics 
 
@@ -5813,7 +5813,7 @@ The Autonomy Decade — Software as Capability | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-counter-uas-economics.html
+URL: https://rewinddynamics.com/insight-counter-uas-economics
 ======================================================================
 The Cost Curve Problem — Counter-UAS | Rewind Dynamics 
 
@@ -5906,7 +5906,7 @@ The Cost Curve Problem — Counter-UAS | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-edge-intelligence.html
+URL: https://rewinddynamics.com/insight-edge-intelligence
 ======================================================================
 The Case for Thinking at the Edge | Rewind Dynamics 
 
@@ -5993,7 +5993,7 @@ The Case for Thinking at the Edge | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-gps-denied.html
+URL: https://rewinddynamics.com/insight-gps-denied
 ======================================================================
 Navigating Without the Sky — GPS-Denied | Rewind Dynamics 
 
@@ -6086,7 +6086,7 @@ Navigating Without the Sky — GPS-Denied | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-human-command.html
+URL: https://rewinddynamics.com/insight-human-command
 ======================================================================
 Command, Not Control — Human Authority | Rewind Dynamics 
 
@@ -6182,7 +6182,7 @@ Command, Not Control — Human Authority | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/insight-mass-reimagined.html
+URL: https://rewinddynamics.com/insight-mass-reimagined
 ======================================================================
 Mass, Reimagined — The Economics of Swarms | Rewind Dynamics 
 
@@ -6277,7 +6277,7 @@ Mass, Reimagined — The Economics of Swarms | Rewind Dynamics
  Our Research
 
 ======================================================================
-URL: https://rewinddynamics.com/news-building-team.html
+URL: https://rewinddynamics.com/news-building-team
 ======================================================================
 Building the founding engineering team — Rewind Dynamics 
 
@@ -6339,7 +6339,7 @@ Building the founding engineering team — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-edge-ai.html
+URL: https://rewinddynamics.com/news-edge-ai
 ======================================================================
 Edge AI: intelligence on the platform | Rewind Dynamics 
 
@@ -6395,7 +6395,7 @@ Edge AI: intelligence on the platform | Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-facility.html
+URL: https://rewinddynamics.com/news-facility
 ======================================================================
 Expanding our engineering facility — Rewind Dynamics 
 
@@ -6449,7 +6449,7 @@ Expanding our engineering facility — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-first-mission.html
+URL: https://rewinddynamics.com/news-first-mission
 ======================================================================
 Preparing for our first mission test this December — Rewind Dynamics 
 
@@ -6509,7 +6509,7 @@ Preparing for our first mission test this December — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-founding.html
+URL: https://rewinddynamics.com/news-founding
 ======================================================================
 Rewind Dynamics is founded — Rewind Dynamics 
 
@@ -6574,7 +6574,7 @@ Rewind Dynamics is founded — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-human-in-command.html
+URL: https://rewinddynamics.com/news-human-in-command
 ======================================================================
 Autonomy, with a human always in command — Rewind Dynamics 
 
@@ -6630,7 +6630,7 @@ Autonomy, with a human always in command — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-indigenous-autonomy.html
+URL: https://rewinddynamics.com/news-indigenous-autonomy
 ======================================================================
 The case for trustworthy autonomy in defence — Rewind Dynamics 
 
@@ -6688,7 +6688,7 @@ The case for trustworthy autonomy in defence — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-tactical-edge.html
+URL: https://rewinddynamics.com/news-tactical-edge
 ======================================================================
 Why the tactical edge belongs to autonomy — Rewind Dynamics 
 
@@ -6744,7 +6744,7 @@ Why the tactical edge belongs to autonomy — Rewind Dynamics
  Our Systems
 
 ======================================================================
-URL: https://rewinddynamics.com/news-uav-development.html
+URL: https://rewinddynamics.com/news-uav-development
 ======================================================================
 Developing our first UAV | Rewind Dynamics 
 

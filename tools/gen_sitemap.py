@@ -26,7 +26,7 @@ pages=[f for f in sorted(glob.glob('*.html'))
 rows=[]
 for f in sorted(pages, key=lambda x:(-rank(x)[0], x)):
     pr,cf=rank(f)
-    loc=BASE if f=='index.html' else BASE+f
+    loc=BASE if f=='index.html' else BASE+f[:-5]
     if f=='index.html':
         rows.append(f'''  <url>
     <loc>{loc}</loc>
