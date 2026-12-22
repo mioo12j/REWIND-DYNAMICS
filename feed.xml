@@ -7,12 +7,28 @@
     <description>Milestones and long-form perspectives on defence autonomy from Rewind Dynamics — autonomous unmanned aerial systems, precision guidance and tactical platforms.</description>
     <language>en</language>
     <copyright>Rewind Dynamics LLC</copyright>
-    <lastBuildDate>Wed, 05 Aug 2026 09:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
     <item>
-      <title>Preparing for our first mission test this December</title>
+      <title>AI, automation, autonomy: three different things</title>
+      <link>https://rewinddynamics.com/insight-ai-automation-autonomy</link>
+      <guid isPermaLink="true">https://rewinddynamics.com/insight-ai-automation-autonomy</guid>
+      <description>AI, automation and autonomy are used interchangeably, and it causes bad decisions. A plain-English guide to what each word means, how they overlap, and why the distinction matters in defence.</description>
+      <category>Explainer</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seven questions to ask about any military AI claim</title>
+      <link>https://rewinddynamics.com/insight-evaluating-ai-claims</link>
+      <guid isPermaLink="true">https://rewinddynamics.com/insight-evaluating-ai-claims</guid>
+      <description>Seven practical questions for evaluating AI claims in defence: what the accuracy figure measured, where the data came from, how the system fails, whether it needs a link, and who stays in command.</description>
+      <category>Guide</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preparing for our first mission test</title>
       <link>https://rewinddynamics.com/news-first-mission</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-first-mission</guid>
-      <description>Everything Rewind Dynamics has built so far has lived in development and simulation. This December we plan to put it to its first real-world mission test — a major milestone for the team. Here's what it means.</description>
+      <description>Everything Rewind Dynamics has built so far has lived in development and simulation. In December 2026 we plan to put it to its first real-world mission test — a major milestone for the team. Here's what it means.</description>
       <category>Programme</category>
       <pubDate>Wed, 05 Aug 2026 09:00:00 +0530</pubDate>
     </item>

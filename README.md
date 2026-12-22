@@ -11,7 +11,7 @@ step, no framework, deploys anywhere.
 
 ---
 
-## Pages (53)
+## Pages (74)
 
 The site is organised as **hubs and spokes** so each topic has its own
 keyword-targeted page and a clear path from the hub above it.
@@ -20,11 +20,12 @@ keyword-targeted page and a clear path from the hub above it.
 |---|---|
 | `systems.html` | Unmanned Aerial · Guided · Tactical Miniature |
 | `capabilities.html` | Autonomy · Perception · Edge AI · Navigation · Systems Engineering |
+| `artificial-intelligence.html` | Machine Learning · Computer Vision · Synthetic Data · AI Assurance · Explainable AI · Human–Machine Teaming · Mission Software |
 | `applications.html` | ISR · Force Protection · Counter-UAS |
 | `technology.html` | Simulation & Test |
 | `research.html` | Swarm Autonomy |
 | `newsroom.html` | 10 news articles |
-| `insights.html` | 7 long-form feature articles |
+| `insights.html` | 9 long-form feature articles |
 
 Company & trust: About · Timeline · Responsible Autonomy · Security &
 Compliance · Quality & Assurance · Suppliers · Partners · Investors ·
@@ -41,7 +42,12 @@ Careers · Contact · FAQ · Press · Glossary · Privacy · 404.
 - `python3 tools/gen_sitemap.py` — regenerates `sitemap.xml` from the indexable
   pages on disk, so it can never drift out of sync.
 - `tools/build_pages.py` — page and article generator (shared head, nav,
-  footer and section components).
+  footer and section components). The footer is copied from `index.html`.
+- `python3 tools/pages_ai.py` — content and output of the Artificial Intelligence
+  section plus its two articles. Edit copy here, not in the generated HTML.
+- `python3 tools/gen_art.py` — schematic SVG illustrations in `assets/img/art/`.
+- `python3 tools/gen_search.py`, `gen_llms.py` — search index and `llms-full.txt`.
+  Run both, plus `gen_sitemap.py`, after changing any page.
 
 ---
 

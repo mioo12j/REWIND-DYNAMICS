@@ -4,14 +4,14 @@
 Generates full pages from a compact content spec so every page shares the
 same head, navigation, footer and section rhythm. Run from the repo root.
 """
-import json, os, sys
+import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = "https://rewinddynamics.com/"
 
 NAV = [("about", "Company"), ("systems", "Systems"),
-       ("capabilities", "Capabilities"), ("applications", "Applications"),
+       ("capabilities", "Capabilities"), ("artificial-intelligence", "AI"), ("applications", "Applications"),
        ("technology", "Technology"), ("research", "Research"),
        ("investors", "Investors"), ("careers", "Careers"),
        ("newsroom", "Newsroom")]
@@ -20,7 +20,7 @@ DRAWER = [("/", "Home")] + NAV + [("contact", "Contact")]
 ORG = ('{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", '
  '"name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", '
  '"sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], '
- '"logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/logo-mark.svg"}, '
+ '"logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, '
  '"image": "https://rewinddynamics.com/assets/img/og.png", "foundingDate": "2020-01-26", '
  '"description": "Rewind Dynamics is a global defence-technology company developing '
  'autonomous systems \\u2014 autonomous drones (UAV), precision-guided and tactical platforms \\u2014 for defence and military applications.", '
@@ -180,38 +180,41 @@ def nav_html(active):
 
 def drawer_html():
     return "\n".join('  <a href="%s"><span>%02d</span> %s</a>' % (h, i + 1, n)
-                     for i, (h, n) in enumerate(DRAWER))
+                     for i, (h, n) in enumerate(
+                         [(h, "Artificial Intelligence" if n == "AI" else n) for h, n in DRAWER]))
 
-FOOTER = '''<footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="/" aria-label="Rewind Dynamics — home">
-          <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
-          <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
-        </a>
-        <p>A global defence-technology company developing autonomous systems — unmanned aerial, precision-guided and tactical platforms — for defence and military applications.</p>
-        <div class="footer__social">
-          <a href="mailto:info@rewinddynamics.com" aria-label="Email" title="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 7.5l8 5.5 8-5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        </div>
-        <p class="footer__loc mono">Global operations</p>
-      </div>
-      <div class="footer__col"><h4>Systems</h4><a href="systems">All Systems</a><a href="uav">Unmanned Aerial</a><a href="precision-guidance">Precision Guidance</a><a href="tactical">Tactical Miniature</a><a href="swarming">Swarm Autonomy</a></div>
-      <div class="footer__col"><h4>Capabilities</h4><a href="capabilities">Overview</a><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="edge-ai">Edge AI</a><a href="navigation">Navigation</a><a href="systems-engineering">Systems Engineering</a><a href="simulation">Simulation &amp; Test</a></div>
-      <div class="footer__col"><h4>Applications</h4><a href="applications">Overview</a><a href="isr">ISR</a><a href="force-protection">Force Protection</a><a href="counter-uas">Counter-UAS</a><a href="technology">Technology</a><a href="research">Research</a></div>
-      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="timeline">Timeline</a><a href="locations">Locations</a><a href="governance">Governance</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
-      <div class="footer__col"><h4>Responsibility</h4><a href="responsibility">Responsible Autonomy</a><a href="ethics">Ethics &amp; Conduct</a><a href="human-rights">Human Rights</a><a href="sustainability">Sustainability</a><a href="security-compliance">Security &amp; Compliance</a><a href="quality">Quality &amp; Assurance</a></div>
-      <div class="footer__col"><h4>Connect</h4><a href="contact">Contact</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="glossary">Glossary</a><a href="press">Press</a><a href="faq">FAQ</a></div>
+# The footer lives in index.html; every generated page copies it from there.
+FOOTER = re.search(r'<footer class="footer">.*?</footer>', open("index.html", encoding="utf-8").read(), re.S).group(0)
+
+def hero_art(art):
+    if art:
+        return f'<div class="phero__art" aria-hidden="true"><img src="assets/img/art/{art}.svg" alt="" width="640" height="480"></div>'
+    return '<div class="wm wm--phero" aria-hidden="true"><img src="assets/img/watermark.svg" alt=""></div>'
+
+def cover(art):
+    """Article cover: the page's schematic, or the brand mark when it has none."""
+    if art:
+        return f'<img class="article__art" src="assets/img/art/{art}.svg" alt="" width="640" height="480">'
+    return '<img src="assets/img/logo-mark.svg" alt="">'
+
+def sec_faq(h2, qas):
+    """Visible accordion. Pair with faq_ld() so markup and page text match."""
+    items = "".join(
+        f'<div class="acc__item"><button class="acc__head" aria-expanded="false">{q}<span class="acc__ic"></span></button>'
+        f'<div class="acc__panel"><div class="acc__panel-in">{a}</div></div></div>' for q, a in qas)
+    return f'''  <section class="section--tight">
+    <div class="container">
+      <div class="shead"><div class="shead__l"><p class="eyebrow reveal">Common Questions</p>
+        <h2 class="h2 reveal" data-d="1">{h2}</h2></div>
+        <span class="shead__index reveal" data-d="2">§ FAQ</span></div>
+      <div class="acc reveal">{items}</div>
     </div>
-  </div>
-  <div class="footer__watermark" aria-hidden="true">REWIND</div>
-  <div class="container">
-    <div class="footer__bar">
-      <span>© 2020–<span data-year>2026</span> Rewind Dynamics LLC. All rights reserved. · New Mexico, USA</span>
-      <div class="footer__legal"><a href="privacy">Privacy</a><a href="cookies">Cookies</a><a href="privacy#terms">Terms</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site Map</a></div>
-    </div>
-  </div>
-</footer>'''
+  </section>'''
+
+def faq_ld(qas):
+    return json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+        for q, a in qas]}, ensure_ascii=False)
 
 def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
     et, ed = esc(title), esc(desc)
@@ -255,9 +258,13 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="preload" as="style" href="assets/css/styles.css">
 <link rel="stylesheet" href="assets/css/styles.css">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
@@ -306,8 +313,8 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 <main class="page-wrap" id="main">
 
-  <section class="phero">
-    <div class="wm wm--phero" aria-hidden="true"><img src="assets/img/watermark.svg" alt=""></div>
+  <section class="phero{' phero--art' if hero.get("art") else ''}">
+    {hero_art(hero.get("art"))}
     <div class="phero__bg" aria-hidden="true"></div>
     <div class="phero__grid" aria-hidden="true"></div>
     <div class="container phero__in">
@@ -324,8 +331,8 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 {FOOTER}
 
-<script src="assets/js/app.js"></script>
-<script src="assets/js/form.js"></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/form.js" defer></script>
 </body>
 </html>
 '''
@@ -334,7 +341,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 # ------------------------------------------------------------------ articles
 def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
                   prose, related, cta, keywords=None, active="newsroom",
-                  crumb_parent=("Newsroom", "newsroom")):
+                  crumb_parent=("Newsroom", "newsroom"), modified=None, art=None, faq=None):
     """Long-form feature article with Article structured data."""
     et, ed = esc(title), esc(desc)
     url = BASE + ("" if fn == "index.html" else fn[:-5] if fn.endswith(".html") else fn)
@@ -343,18 +350,20 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": parent_name, "item": BASE + parent_file},
         {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}, ensure_ascii=False)
-    art = {"@context": "https://schema.org", "@type": "Article", "headline": h1,
-           "description": desc, "datePublished": date_iso, "dateModified": "2026-08-10",
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": h1,
+           "description": desc, "datePublished": date_iso, "dateModified": modified or date_iso,
            "image": ["https://rewinddynamics.com/assets/img/og.png"],
            "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url,
            "inLanguage": "en", "articleSection": category,
            "author": {"@type": "Organization", "name": "Rewind Dynamics", "url": BASE},
            "publisher": {"@id": "https://rewinddynamics.com/#organization"},
            "isPartOf": {"@type": "WebSite", "name": "Rewind Dynamics", "url": BASE}}
-    if keywords: art["keywords"] = ", ".join(keywords)
+    if keywords: ld["keywords"] = ", ".join(keywords)
     lds = ('<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n'
            '<script type="application/ld+json">%s</script>'
-           % (ORG, bc, json.dumps(art, ensure_ascii=False)))
+           % (ORG, bc, json.dumps(ld, ensure_ascii=False)))
+    if faq:
+        lds += '\n<script type="application/ld+json">%s</script>' % faq_ld(faq)
     rel = "".join(
         f'<a class="card reveal" data-d="{i+1}" href="{h}"><span class="card__idx">{i+1:02d}</span>'
         f'<h3 style="margin-top:14px">{t}</h3><p>{d}</p></a>' for i, (t, h, d) in enumerate(related))
@@ -372,9 +381,13 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="preload" as="style" href="assets/css/styles.css">
 <link rel="stylesheet" href="assets/css/styles.css">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
@@ -384,7 +397,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="{date_iso}">
-<meta property="article:modified_time" content="2026-08-10">
+<meta property="article:modified_time" content="{modified or date_iso}">
 <meta property="article:section" content="{esc(category)}">
 <meta property="og:title" content="{et}">
 <meta property="og:description" content="{ed}">
@@ -441,7 +454,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
   <section class="section" style="padding-top:clamp(40px,6vw,72px)">
     <div class="container">
       <div class="article">
-        <div class="article__cover reveal"><div class="sch"></div><img src="assets/img/logo-mark.svg" alt=""></div>
+        <div class="article__cover reveal"><div class="sch"></div>{cover(art)}</div>
         <div class="prose reveal">
 {prose}
         </div>
@@ -461,13 +474,14 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
       </div>
     </div>
   </section>
+{sec_faq("Questions, answered.", faq) if faq else ""}
 {cta}
 </main>
 
 {FOOTER}
 
-<script src="assets/js/app.js"></script>
-<script src="assets/js/form.js"></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/form.js" defer></script>
 </body>
 </html>
 '''

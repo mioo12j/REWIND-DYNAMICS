@@ -285,8 +285,8 @@ p{ color:var(--ink-soft); }
 .hero__emblem{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:44%; max-width:230px;
   opacity:.96; filter:drop-shadow(0 10px 34px rgba(0,0,0,.55)); }
 .hero__panel .hud{ position:absolute; font-family:var(--font-mono); font-size:.66rem; letter-spacing:.2em; color:var(--muted); text-transform:uppercase; z-index:2; }
-.hero__panel .hud.tl{ top:14px; left:16px; } .hero__panel .hud.tr{ top:14px; right:16px; color:var(--accent-2);}
-.hero__panel .hud.bl{ bottom:14px; left:16px; } .hero__panel .hud.br{ bottom:14px; right:16px; }
+.hero__panel .hud.hud--tl{ top:14px; left:16px; } .hero__panel .hud.hud--tr{ top:14px; right:16px; color:var(--accent-2);}
+.hero__panel .hud.hud--bl{ bottom:14px; left:16px; } .hero__panel .hud.hud--br{ bottom:14px; right:16px; }
 
 /* bottom spec bar */
 .hero__meta{ position:relative; z-index:3; border-top:1px solid var(--line);
@@ -810,3 +810,65 @@ textarea:focus-visible, select:focus-visible{
   font-size:1.05rem; padding:16px 0; font-family:var(--font-body); }
 .searchbar input::placeholder{ color:var(--muted-2); }
 .searchbar input::-webkit-search-cancel-button{ filter:invert(.6); }
+
+/* ============================================================
+   REFINEMENT LAYER
+   Tighter rhythm, readable secondary text, schematic artwork.
+   ============================================================ */
+:root{ --muted:#9AA5B8; --muted-2:#7C8799; --bg-1:#0A0E16; --line:rgba(160,190,255,.11); --line-2:rgba(160,190,255,.2); }
+.section{ padding:clamp(56px,7vw,100px) 0; }
+.section--tight{ padding:clamp(44px,5.5vw,76px) 0; }
+.shead__l .h1{ font-size:clamp(1.65rem,4.4vw,3.3rem); }
+h1,h2,h3{ text-wrap:balance; }
+.lead, .prose p, .card p{ text-wrap:pretty; }
+
+/* the network canvas has an intrinsic 300x150 size: stretch it to the hero */
+.hero__canvas{ width:100%; height:100%; }
+.hero__title .line{ padding-bottom:.06em; margin-bottom:-.06em; }
+
+/* no artificial wait before content is visible */
+.curtain{ display:none; }
+[data-enter="1"]{ animation-delay:0s; } [data-enter="2"]{ animation-delay:.05s; }
+[data-enter="3"]{ animation-delay:.1s; } [data-enter="4"]{ animation-delay:.15s; }
+[data-enter="5"]{ animation-delay:.2s; } [data-enter="6"]{ animation-delay:.25s; }
+@media (scripting:none){
+  .reveal,.reveal-x,.clip-up{ opacity:1; transform:none; clip-path:none; }
+  .acc__panel{ height:auto !important; }
+}
+
+.card{ background:linear-gradient(165deg,rgba(20,28,44,.72),rgba(10,14,22,.9)); }
+a.card h3::after{ content:"→"; display:inline-block; margin-left:8px; color:var(--accent-2);
+  opacity:.55; transition:transform .35s var(--ease-snap), opacity .35s; }
+a.card:hover h3::after{ opacity:1; transform:translateX(4px); }
+.panel{ background:linear-gradient(160deg,#111a2b,var(--bg-1)); border-color:var(--line-2); }
+
+/* interior heroes with artwork */
+.phero{ padding:calc(var(--nav-h) + clamp(40px,6vw,84px)) 0 clamp(36px,5vw,64px); }
+.phero__art{ position:absolute; z-index:0; top:calc(50% + var(--nav-h) / 2); right:max(var(--gutter),calc((100vw - var(--container)) / 2 + var(--gutter)));
+  width:min(38vw,470px); transform:translateY(-50%); pointer-events:none; }
+.phero__art img{ width:100%; height:auto; }
+@media (min-width:1000px){ .phero--art .phero__in > *{ max-width:min(56%,640px); }
+  .phero--art .phero__in{ min-height:330px; } .phero--art h1.display{ font-size:clamp(2.3rem,4.4vw,3.9rem) !important; } }
+@media (max-width:999px){ .phero__art{ opacity:.13; width:min(78vw,470px); right:-12%; } }
+
+.post__ph .post__art{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.article__cover img.article__art{ width:auto; height:100%; max-width:none; opacity:1; }
+.split__art{ width:100%; height:auto; }
+
+/* comparison tables */
+.tablewrap{ overflow-x:auto; border:1px solid var(--line-2); border-radius:var(--radius); }
+.table{ width:100%; border-collapse:collapse; min-width:620px; background:var(--bg-1); }
+.table th,.table td{ text-align:left; vertical-align:top; padding:16px 18px; border-bottom:1px solid var(--line); font-size:.95rem; color:var(--ink-soft); overflow-wrap:normal; }
+.table thead th{ font-family:var(--font-mono); font-weight:500; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-2); }
+.table tbody th{ color:var(--ink); font-family:var(--font-display); font-weight:600; }
+.table tr:last-child > *{ border-bottom:0; }
+
+.footer__col a[href="human-machine-teaming"]{ white-space:nowrap; }
+.nav__links{ gap:0; } .nav__links a{ padding:10px 8px; font-size:.72rem; letter-spacing:.06em; }
+
+/* decorative layers must not take up space inside the call-to-action box */
+.cta > .wm, .cta > .cta__grid{ position:absolute; }
+.cta__actions{ margin-top:30px; }
+.split__body > .eyebrow, .phero__in > .eyebrow{ margin-bottom:16px; }
+.searchbar input{ min-width:0; }
+@media (max-width:560px){ .eyebrow{ letter-spacing:.14em; } }

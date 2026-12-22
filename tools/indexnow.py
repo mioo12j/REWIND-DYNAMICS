@@ -24,12 +24,12 @@ def indexable():
     for f in sorted(glob.glob("*.html")):
         if re.search(r'content="noindex', open(f, encoding="utf-8").read()):
             continue
-        out.append("https://%s/%s" % (HOST, "" if f == "index.html" else f))
+        out.append("https://%s/%s" % (HOST, "" if f == "index.html" else f[:-5]))
     return out
 
 def main():
     args = sys.argv[1:]
-    urls = ["https://%s/%s" % (HOST, "" if a == "index.html" else a) for a in args] if args else indexable()
+    urls = ["https://%s/%s" % (HOST, "" if a == "index.html" else a.removesuffix(".html")) for a in args] if args else indexable()
     payload = {
         "host": HOST,
         "key": KEY,

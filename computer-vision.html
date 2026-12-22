@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Vision for Drones &amp; Defence | Rewind Dynamics</title>
+<meta name="description" content="Computer vision for unmanned systems explained: detection, tracking, segmentation and visual odometry, why small, distant objects are hard, and how a system should behave when the image is not good enough.">
+<meta name="theme-color" content="#06080C">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="preload" as="style" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<!-- seo:rd -->
+<link rel="canonical" href="https://rewinddynamics.com/computer-vision">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Rewind Dynamics">
+<meta property="og:site_name" content="Rewind Dynamics">
+<meta property="og:locale" content="en">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Computer Vision for Drones &amp; Defence | Rewind Dynamics">
+<meta property="og:description" content="Computer vision for unmanned systems explained: detection, tracking, segmentation and visual odometry, why small, distant objects are hard, and how a system should behave when the image is not good enough.">
+<meta property="og:url" content="https://rewinddynamics.com/computer-vision">
+<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rewind Dynamics — autonomous systems for defence">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Computer Vision for Drones &amp; Defence | Rewind Dynamics">
+<meta name="twitter:description" content="Computer vision for unmanned systems explained: detection, tracking, segmentation and visual odometry, why small, distant objects are hard, and how a system should behave when the image is not good enough.">
+<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.png", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 autonomous drones (UAV), precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Autonomous drones", "Military drones", "Automated drones", "Unmanned aerial vehicles", "UAV", "Precision guidance", "Loitering munitions", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "Counter-drone systems", "Counter-UAS", "ISR", "GPS-denied navigation"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rewinddynamics.com/"}, {"@type": "ListItem", "position": 2, "name": "Artificial Intelligence", "item": "https://rewinddynamics.com/artificial-intelligence"}, {"@type": "ListItem", "position": 3, "name": "Computer Vision"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://rewinddynamics.com/computer-vision#webpage", "url": "https://rewinddynamics.com/computer-vision", "name": "Computer Vision for Drones & Defence | Rewind Dynamics", "description": "Computer vision for unmanned systems explained: detection, tracking, segmentation and visual odometry, why small, distant objects are hard, and how a system should behave when the image is not good enough.", "inLanguage": "en", "isPartOf": {"@id": "https://rewinddynamics.com/#website"}, "about": {"@id": "https://rewinddynamics.com/#organization"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/og.png"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://rewinddynamics.com/#website", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/", "inLanguage": "en", "publisher": {"@id": "https://rewinddynamics.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do drones use computer vision?", "acceptedAnswer": {"@type": "Answer", "text": "Drones use computer vision to detect and track objects, estimate their own movement without satellite positioning, avoid obstacles, choose landing areas and spot changes between flights. The processing can run on board, so it does not depend on a video link."}}, {"@type": "Question", "name": "What is the difference between detection and tracking?", "acceptedAnswer": {"@type": "Answer", "text": "Detection finds objects in a single frame. Tracking links those detections over time so each object keeps a consistent identity, which suppresses false alarms and allows motion to be predicted."}}, {"@type": "Question", "name": "Why are small objects hard to detect?", "acceptedAnswer": {"@type": "Answer", "text": "Because they occupy few pixels, there is little texture or shape for a model to use, and compression or motion blur can erase what remains. Combining several frames and sensors helps more than enlarging the image."}}, {"@type": "Question", "name": "Can computer vision work at night?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, usually with thermal infrared or low-light sensors. Those images look different from daylight colour, so models must be trained and evaluated on them specifically."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="/" aria-label="Rewind Dynamics — home">
+      <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
+      <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="about">Company</a>
+      <a href="systems">Systems</a>
+      <a href="capabilities">Capabilities</a>
+      <a href="artificial-intelligence" aria-current="page">AI</a>
+      <a href="applications">Applications</a>
+      <a href="technology">Technology</a>
+      <a href="research">Research</a>
+      <a href="investors">Investors</a>
+      <a href="careers">Careers</a>
+      <a href="newsroom">Newsroom</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--sm" href="contact" data-magnetic><span class="btn__txt">Contact</span></a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <a href="/"><span>01</span> Home</a>
+  <a href="about"><span>02</span> Company</a>
+  <a href="systems"><span>03</span> Systems</a>
+  <a href="capabilities"><span>04</span> Capabilities</a>
+  <a href="artificial-intelligence"><span>05</span> Artificial Intelligence</a>
+  <a href="applications"><span>06</span> Applications</a>
+  <a href="technology"><span>07</span> Technology</a>
+  <a href="research"><span>08</span> Research</a>
+  <a href="investors"><span>09</span> Investors</a>
+  <a href="careers"><span>10</span> Careers</a>
+  <a href="newsroom"><span>11</span> Newsroom</a>
+  <a href="contact"><span>12</span> Contact</a>
+</div>
+
+<main class="page-wrap" id="main">
+
+  <section class="phero phero--art">
+    <div class="phero__art" aria-hidden="true"><img src="assets/img/art/detect.svg" alt="" width="640" height="480"></div>
+    <div class="phero__bg" aria-hidden="true"></div>
+    <div class="phero__grid" aria-hidden="true"></div>
+    <div class="container phero__in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="artificial-intelligence">Artificial Intelligence</a><span class="sep">/</span><span>Computer Vision</span></nav>
+      <p class="eyebrow" data-enter="1">Artificial Intelligence &nbsp;·&nbsp; 02</p>
+      <h1 class="display" data-enter="2" style="font-size:clamp(2.3rem,6.2vw,4.9rem)">Computer vision.</h1>
+      <p class="lead" data-enter="3">A camera is light, cheap, passive and rich in information, which is why nearly every unmanned platform carries one. Getting a dependable answer out of it, from a moving aircraft in bad light, is the difficult bit.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="shead">
+        <div class="shead__l">
+          <p class="eyebrow reveal">The Problem</p>
+          <h2 class="h1 reveal" data-d="1">A few pixels, moving.</h2>
+        </div>
+        <span class="shead__index reveal" data-d="2">§ 01 / PROBLEM</span>
+      </div>
+      <div class="prose-2">
+        <p class="lead reveal" data-d="1">From altitude, a vehicle may be a smudge a dozen pixels wide. The platform is vibrating, the background is moving, the sun is in the wrong place, and the object may be deliberately hidden. This is a long way from the tidy photographs most vision research is built on.</p>
+        <p class="reveal" data-d="2">Performance in these conditions comes from combining evidence: across frames, across sensors, and with what the platform already knows about its own motion. A single confident detection means little. A consistent track means a great deal.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider container" aria-hidden="true"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="shead">
+        <div class="shead__l">
+          <p class="eyebrow reveal">Core Tasks</p>
+          <h2 class="h1 reveal" data-d="1">What vision has to do.</h2>
+          <p class="lead reveal" data-d="2" style="margin-top:16px">Each task answers a different question, and each fails in its own way.</p>
+        </div>
+        <span class="shead__index reveal" data-d="3">§ 02 / TASKS</span>
+      </div>
+      <div class="grid cards"><article class="card reveal" data-d="1"><span class="card__idx">01</span><h3 style="margin-top:14px">Detection</h3><p>Is there something here, and where? Tuned with care, because missed objects and false alarms have different costs.</p></article><article class="card reveal" data-d="2"><span class="card__idx">02</span><h3 style="margin-top:14px">Classification</h3><p>What kind of thing is it? The honest answer is sometimes a broad category, not a specific one.</p></article><article class="card reveal" data-d="3"><span class="card__idx">03</span><h3 style="margin-top:14px">Tracking</h3><p>Is this the same object as a moment ago? Continuity through occlusion is where most systems lose the thread.</p></article><article class="card reveal" data-d="4"><span class="card__idx">04</span><h3 style="margin-top:14px">Segmentation</h3><p>Which pixels are road, water, vegetation or structure? Useful for route planning and safe landing.</p></article><article class="card reveal" data-d="1"><span class="card__idx">05</span><h3 style="margin-top:14px">Visual odometry</h3><p>How have I moved? Essential when satellite positioning is jammed or spoofed.</p></article><article class="card reveal" data-d="2"><span class="card__idx">06</span><h3 style="margin-top:14px">Change detection</h3><p>What is different from last time? Often the most useful question in surveillance.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split split--rev">
+        <div class="split__body">
+          <p class="eyebrow reveal">Honest Vision</p>
+          <h2 class="h2 reveal" data-d="1">Knowing when not to answer.</h2>
+          <p class="lead reveal" data-d="2" style="margin:18px 0 22px">The most dangerous vision system is one that is wrong and sure of itself. We design for the opposite.</p>
+          <ul class="klist">
+            <li class="reveal" data-d="0"><span class="mk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Image quality first</b>Blur, glare, fog and lens contamination are assessed before the content is interpreted.</div></li>
+            <li class="reveal" data-d="1"><span class="mk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Confidence that means something</b>Scores are calibrated against measured outcomes, not taken at face value.</div></li>
+            <li class="reveal" data-d="2"><span class="mk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Second opinions</b>Thermal, radar, acoustic or radio-frequency evidence can confirm or contradict the camera.</div></li>
+            <li class="reveal" data-d="3"><span class="mk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>People for identity</b>Software can draw attention to an object. Positive identification remains a human judgement.</div></li>
+          </ul>
+        </div>
+        <div class="split__media reveal-x">
+          <div class="panel panel--pad">
+            <span class="panel__label">Known Difficulties</span><span class="panel__corner">Conditions</span>
+            <div class="specs" style="margin-top:26px">
+              <div class="spec"><span class="spec__k">Scale</span><span class="spec__v">Distant objects cover few pixels</span></div>
+              <div class="spec"><span class="spec__k">Light</span><span class="spec__v">Night, glare, shadow, haze</span></div>
+              <div class="spec"><span class="spec__k">Motion</span><span class="spec__v">Platform and object both moving</span></div>
+              <div class="spec"><span class="spec__k">Deception</span><span class="spec__v">Camouflage, decoys, clutter</span></div>
+              <div class="spec"><span class="spec__k">Compute</span><span class="spec__v">Real time on small hardware</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <p class="muted reveal" style="font-size:.92rem;max-width:78ch">This page describes engineering approach. Our systems are under <strong style="color:var(--ink-soft)">active research and development</strong>; nothing has been fielded and we do not publish performance figures. References to public frameworks are for context and are not claims of certification. Technical detail is shared directly, under appropriate terms — <a href="contact" style="color:var(--accent-2)">get in touch</a>.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="shead"><div class="shead__l"><p class="eyebrow reveal">Common Questions</p>
+        <h2 class="h2 reveal" data-d="1">Questions about computer vision.</h2></div>
+        <span class="shead__index reveal" data-d="2">§ FAQ</span></div>
+      <div class="acc reveal"><div class="acc__item"><button class="acc__head" aria-expanded="false">How do drones use computer vision?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Drones use computer vision to detect and track objects, estimate their own movement without satellite positioning, avoid obstacles, choose landing areas and spot changes between flights. The processing can run on board, so it does not depend on a video link.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">What is the difference between detection and tracking?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Detection finds objects in a single frame. Tracking links those detections over time so each object keeps a consistent identity, which suppresses false alarms and allows motion to be predicted.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">Why are small objects hard to detect?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Because they occupy few pixels, there is little texture or shape for a model to use, and compression or motion blur can erase what remains. Combining several frames and sensors helps more than enlarging the image.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">Can computer vision work at night?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Yes, usually with thermal infrared or low-light sensors. Those images look different from daylight colour, so models must be trained and evaluated on them specifically.</div></div></div></div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="shead"><div class="shead__l"><p class="eyebrow reveal">Explore Further</p>
+        <h2 class="h2 reveal" data-d="1">Related reading.</h2></div></div>
+      <div class="grid cards"><a class="card reveal" data-d="1" href="perception"><span class="card__idx">01</span><h3 style="margin-top:14px">Perception</h3><p>How vision fits into a wider picture of the environment.</p></a><a class="card reveal" data-d="2" href="sensor-fusion"><span class="card__idx">02</span><h3 style="margin-top:14px">Multi-sensor fusion</h3><p>What radar, radio-frequency, infrared and acoustic sensing each contribute.</p></a><a class="card reveal" data-d="3" href="isr"><span class="card__idx">03</span><h3 style="margin-top:14px">ISR</h3><p>Where vision meets a real surveillance workload.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta reveal">
+        <div class="wm wm--cta" aria-hidden="true"><img src="assets/img/watermark.svg" alt=""></div>
+        <div class="cta__grid" aria-hidden="true"></div>
+        <p class="eyebrow eyebrow--center" style="justify-content:center">Get In Touch</p>
+        <h2 class="h1">Working on<br>hard imagery?</h2>
+        <p class="lead" style="max-width:54ch;margin:0 auto">Sensor makers, researchers and evaluators: we would like to compare notes.</p>
+        <div class="cta__actions">
+          <a class="btn btn--primary btn--lg" href="contact" data-magnetic><span class="btn__txt">Contact Us</span><svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="perception" data-magnetic><span class="btn__txt">Perception</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="Rewind Dynamics — home">
+          <img class="brand__mark" src="assets/img/logo-mark.svg" alt="">
+          <span class="brand__word"><b>Rewind</b><span>Dynamics</span></span>
+        </a>
+        <p>A global defence-technology company developing autonomous systems — unmanned aerial, precision-guided and tactical platforms — for defence and military applications.</p>
+        <div class="footer__social"><a href="mailto:info@rewinddynamics.com" aria-label="Email" title="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 7.5l8 5.5 8-5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a><a href="https://x.com/RewindDynamics" aria-label="X" title="X" rel="me noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 4l7.2 9.3L4.4 20h1.9l5.6-5.9 4.6 5.9H21l-7.5-9.7L20 4h-1.9l-5.2 5.5L8.6 4H4Z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.instagram.com/rewinddynamics/" aria-label="Instagram" title="Instagram" rel="me noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+        <p class="footer__loc mono">Global operations</p>
+      </div>
+      <div class="footer__col"><h4>Systems</h4><a href="systems">All Systems</a><a href="uav">Unmanned Aerial</a><a href="precision-guidance">Precision Guidance</a><a href="tactical">Tactical Miniature</a><a href="swarming">Swarm Autonomy</a></div>
+      <div class="footer__col"><h4>Capabilities</h4><a href="capabilities">Overview</a><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="edge-ai">Edge AI</a><a href="navigation">Navigation</a><a href="systems-engineering">Systems Engineering</a><a href="simulation">Simulation &amp; Test</a></div>
+      <div class="footer__col"><h4>AI</h4><a href="artificial-intelligence">AI Overview</a><a href="machine-learning">Machine Learning</a><a href="computer-vision">Computer Vision</a><a href="synthetic-data">Synthetic Data</a><a href="ai-assurance">AI Assurance</a><a href="explainable-ai">Explainable AI</a><a href="human-machine-teaming">Human–Machine Teaming</a><a href="mission-software">Mission Software</a></div>
+      <div class="footer__col"><h4>Applications</h4><a href="applications">Overview</a><a href="isr">ISR</a><a href="force-protection">Force Protection</a><a href="counter-uas">Counter-UAS</a><a href="technology">Technology</a><a href="research">Research</a></div>
+      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="timeline">Timeline</a><a href="locations">Locations</a><a href="governance">Governance</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
+      <div class="footer__col"><h4>Responsibility</h4><a href="responsibility">Responsible Autonomy</a><a href="ethics">Ethics &amp; Conduct</a><a href="human-rights">Human Rights</a><a href="sustainability">Sustainability</a><a href="security-compliance">Security &amp; Compliance</a><a href="quality">Quality &amp; Assurance</a></div>
+      <div class="footer__col"><h4>Connect</h4><a href="contact">Contact</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="glossary">Glossary</a><a href="press">Press</a><a href="faq">FAQ</a></div>
+    </div>
+  </div>
+  <div class="footer__watermark" aria-hidden="true">REWIND</div>
+  <div class="container">
+    <div class="footer__bar">
+      <span>© 2020–<span data-year>2026</span> Rewind Dynamics LLC. All rights reserved. · New Mexico, USA</span>
+      <div class="footer__legal"><a href="privacy">Privacy</a><a href="cookies">Cookies</a><a href="privacy#terms">Terms</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site Map</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/form.js" defer></script>
+</body>
+</html>
