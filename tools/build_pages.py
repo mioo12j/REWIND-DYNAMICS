@@ -134,7 +134,7 @@ def sec_note(text):
 
 RD_NOTE = ('Everything described here is under <strong style="color:var(--ink-soft)">active research and development</strong>. '
  'Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end '
- 'mission test is planned for <a href="news-first-mission">December 2026</a>. '
+ 'mission test is planned for <a href="news-first-mission">April 2027</a>. '
  'Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms — '
  '<a href="contact">get in touch</a>.')
 
@@ -230,8 +230,8 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223b">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -289,7 +289,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223" defer></script>
+<script src="assets/js/app.js?v=20261223b" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>
@@ -343,8 +343,8 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223b">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -428,7 +428,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223" defer></script>
+<script src="assets/js/app.js?v=20261223b" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>

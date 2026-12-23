@@ -57,7 +57,7 @@ Contact usPartnersInvestorsCareers
 ======================================================================
 URL: https://rewinddynamics.com/about
 ======================================================================
-About Rewind Dynamics | Global Defence Autonomy Company
+About Rewind Dynamics | Defence Autonomy Company
 
 Home/Company
 About Rewind Dynamics
@@ -205,10 +205,10 @@ Site map
 ======================================================================
 URL: https://rewinddynamics.com/ai-assurance
 ======================================================================
-AI Assurance: Testing & Evaluating Defence AI | Rewind Dynamics
+AI Assurance: Testing Defence AI | Rewind Dynamics
 
 Home/Artificial Intelligence/AI Assurance
-AI assurance
+AI assurance and testing
 AI assurance is the evidence that a system behaves as intended within stated limits. It goes further than a single accuracy figure.
 Why accuracy is not enough
 A model that is 95% accurate overall may perform well in daylight and poorly at dusk. An average hides that. Assurance reports performance by condition and identifies where it falls away.
@@ -267,11 +267,11 @@ URL: https://rewinddynamics.com/applications
 Applications | Where Our Autonomy Is Used | Rewind Dynamics
 
 Home/Applications
-Applications
+Defence applications
 Our platforms are intended for tasks that are repetitive, dangerous or difficult for a small team to sustain.
 Our approach
 We start from a task where a person is exposed to risk, or where there are too few people to do the work, and assess whether autonomy would improve it.
-Every application below shares the same underlying core: autonomy, perception, edge intelligence and dependable engineering. That is deliberate. Improving the core improves every application at once, which is why we invest there.
+Every application below shares the same underlying core: autonomy, perception, edge intelligence and dependable engineering. Improving the core improves every application at once, which is why we invest there.
 Application areas
 Select an area for a description of the problem and how autonomy applies.
 Intelligence, surveillance & reconnaissance
@@ -299,10 +299,6 @@ Capabilities
 The autonomy, perception and edge AI underneath.
 Partners
 How to engage with us on an application or evaluation.
-Get in touch
-Contact us to discuss a requirement, including one that is not listed here.
-Contact us
-Our systems
 Frequently asked questions
 What defence applications does Rewind Dynamics build for?
 Four areas: intelligence, surveillance and reconnaissance (ISR); force protection; counter-UAS, meaning the detection, tracking and identification of small uncrewed aircraft; and support at the tactical edge for small dismounted teams.
@@ -310,14 +306,18 @@ Why is counter-UAS considered an economics problem?
 Because a small uncrewed aircraft can be produced very cheaply while the established means of countering one can cost orders of magnitude more. A defender can win every engagement and still lose the exchange. Our work concentrates on the sensing half: detecting, tracking and identifying reliably enough to be trusted.
 Who does Rewind Dynamics work with?
 Governments, armed forces, defence programmes, primes and integrators, component suppliers and research institutions: worldwide, subject to sanctions screening, export-control obligations and end-use assessment.
+Get in touch
+Contact us to discuss a requirement, including one that is not listed here.
+Contact us
+Our systems
 
 ======================================================================
 URL: https://rewinddynamics.com/artificial-intelligence
 ======================================================================
-Artificial Intelligence for Defence Autonomy | Rewind Dynamics
+Artificial Intelligence for Defence | Rewind Dynamics
 
 Home/Artificial Intelligence
-Artificial intelligence
+Artificial intelligence for defence
 We use machine learning mainly for perception and decision support. Our work covers data, training, testing and running models on small onboard computers.
 Our approach
 Good results on a benchmark do not guarantee good results in rain, smoke or darkness, or against objects the model has not seen. Most of our effort goes into that difference.
@@ -429,10 +429,6 @@ Responsible autonomy
 Human command as a limit on what we will build.
 Glossary
 Human-in-the-loop, on-the-loop and in-command, defined.
-Get in touch
-Contact us if you are writing requirements for an autonomous system.
-Contact us
-All capabilities
 Frequently asked questions
 What is the ALFUS framework?
 Autonomy Levels for Unmanned Systems, a framework published by the US National Institute of Standards and Technology (NIST) that describes autonomy using three measures: mission complexity, environmental difficulty and the degree of human independence.
@@ -440,14 +436,18 @@ What are the levels of autonomy?
 Autonomy is better described along three axes: how complex the mission is, how difficult the operating environment is, and how much human involvement is required. Two systems can be assigned the same 'level' and mean completely different things if those axes differ.
 What is the difference between human-in-the-loop and on-the-loop?
 Human-in-the-loop means the system cannot take a significant action until a person approves it: maximum control, but it does not scale. Human-on-the-loop means the system acts within set limits while a person supervises continuously and can intervene at any moment. Our own framing is 'human in command': people set the rules and remain accountable.
+Get in touch
+Contact us if you are writing requirements for an autonomous system.
+Contact us
+All capabilities
 
 ======================================================================
 URL: https://rewinddynamics.com/autonomy
 ======================================================================
-Autonomy | Onboard Decision-Making | Rewind Dynamics
+Autonomy for Unmanned Systems | Rewind Dynamics
 
 Home/Capabilities/Autonomy
-Autonomy
+Autonomy for unmanned systems
 Autonomy software takes a goal and a picture of the surroundings, decides what to do next, and revises that decision as the situation changes.
 What autonomy means
 Autonomy is a matter of degree. A platform might navigate a route entirely on its own and still require a person to approve any consequential action.
@@ -486,11 +486,6 @@ Technology
 The sense–decide–act loop and the layered stack autonomy sits in.
 Responsible autonomy
 The limits, oversight and accountability wrapped around every decision.
-Get in touch
-We share architecture and approach with partners and evaluators under appropriate terms.
-Contact us
-All capabilities
-Asked how autonomous a system is? See levels of autonomy for how mission complexity, environmental difficulty and human independence combine.
 Frequently asked questions
 What is autonomy in an unmanned system?
 Autonomy is the part that decides. Given a goal and a picture of the world, it works out what to do next and keeps working it out as the situation changes. It is the difference between a remote-controlled machine and a system that reduces operator workload.
@@ -500,14 +495,72 @@ What is bounded discretion?
 Operating freely inside limits a person has set and stopping when they are reached. It is how we reconcile useful autonomy with human command: the system has real freedom to pursue an objective, but only within a boundary a person defined and can change.
 Does the system ever act without a person?
 No consequential action is taken on the system's own authority. Autonomy absorbs the parts of a job that consume attention without needing judgement; a person sets the rules, defines the limits, and remains accountable for the outcome.
+Get in touch
+We share architecture and approach with partners and evaluators under appropriate terms.
+Contact us
+All capabilities
+Asked how autonomous a system is? See levels of autonomy for how mission complexity, environmental difficulty and human independence combine.
+
+======================================================================
+URL: https://rewinddynamics.com/brand-guidelines
+======================================================================
+Brand & Logo Guidelines | Rewind Dynamics
+
+Home/Press/Brand guidelines
+Brand guidelines
+How to use the Rewind Dynamics name, logo and colours in articles, presentations and partner material.
+Name and logo
+Use the files provided and do not redraw the mark.
+NameWrite “Rewind Dynamics” in full, as two words with capital initials. Do not shorten it to “Rewind” or “RD”.
+Legal nameUse “Rewind Dynamics LLC” in contracts and legal notices.
+Clear spaceLeave space around the mark of at least half its height.
+BackgroundUse the dark mark on light backgrounds and the light mark on dark ones.
+Files
+Dark logoDownload SVG
+Light logoDownload SVG
+Press contactpress@rewinddynamics.com
+Colour and type
+Ink
+#15191B. Text and the dark logo.
+White
+#FFFFFF. The main background.
+Olive
+#3C4F35. A secondary colour, used sparingly.
+Typeface
+Libre Franklin, an open-source typeface, in regular, medium and semibold.
+Please avoid
+Altering the mark
+Do not stretch, rotate, recolour, outline or add effects.
+Implied endorsement
+Do not suggest a partnership, approval or sponsorship that has not been agreed in writing.
+Changing the claim
+Describe our systems as in development. None has been fielded.
+Merchandise
+Do not use the name or logo on products for sale.
+Frequently asked questions
+May I use the logo in a news article?
+Yes. Journalists may use the logo as provided to identify Rewind Dynamics in editorial coverage.
+May a partner use the logo?
+Only with written agreement. Contact press@rewinddynamics.com with a description of the intended use.
+Related pages
+Press
+Company description, key facts and contacts.
+About
+Who we are and how we work.
+Newsroom
+Announcements and milestones.
+Get in touch
+Contact us if your question is not answered here.
+Contact us
+Press
 
 ======================================================================
 URL: https://rewinddynamics.com/capabilities
 ======================================================================
-Capabilities | Autonomy, Perception & Edge AI | Rewind Dynamics
+Autonomy, Perception & Edge AI | Rewind Dynamics
 
 Home/Capabilities
-Capabilities
+Autonomy capabilities
 Autonomy draws on several engineering fields. These are the ones we work in. The technology page gives a general explanation.
 Autonomy
 How a system plans a task, adapts to change and controls its movement with limited human input. This is the core of our work.
@@ -569,6 +622,15 @@ Human–machine teaming
 Who does what, and who decides.
 Mission software
 Turning intent into bounded tasks.
+Frequently asked questions
+What are Rewind Dynamics' core capabilities?
+Six, all sharing one core: autonomy (onboard decision-making), perception and sensor fusion, edge AI, GPS-denied navigation, precision guidance, and systems engineering and assurance. Each has its own detailed page.
+What is sensor fusion?
+Combining several different sensors into a single, coherent picture that is more reliable than any one of them alone, including resolving disagreements between them. The value comes from combining sensors whose failure modes do not overlap, so a condition that defeats one is covered by another.
+What is perception in an autonomous system?
+Turning raw camera and sensor data into a usable understanding of the environment: what is there, where it is, whether it matters, and how confident the system should be about all of that. Many autonomy projects have difficulty here, because software that works on clear daytime footage may fail in rain, dust or low light.
+What is systems engineering, and why does it matter?
+The discipline that turns autonomy software into a dependable machine: integration, reliability, environmental ruggedness, repeatable verification and configuration control. Much of the work between a prototype and a fielded system is of this kind.
 Get in touch
 Contact us to discuss a requirement.
 Contact us
@@ -591,15 +653,6 @@ Multi-sensor fusion
 Why no single sensor sees everything, and how four disagreeing sensors become one track picture.
 Levels of autonomy
 Three axes for describing how autonomous a system is.
-Frequently asked questions
-What are Rewind Dynamics' core capabilities?
-Six, all sharing one core: autonomy (onboard decision-making), perception and sensor fusion, edge AI, GPS-denied navigation, precision guidance, and systems engineering and assurance. Each has its own detailed page.
-What is sensor fusion?
-Combining several different sensors into a single, coherent picture that is more reliable than any one of them alone, including resolving disagreements between them. The value comes from combining sensors whose failure modes do not overlap, so a condition that defeats one is covered by another.
-What is perception in an autonomous system?
-Turning raw camera and sensor data into a usable understanding of the environment: what is there, where it is, whether it matters, and how confident the system should be about all of that. Many autonomy projects have difficulty here, because software that works on clear daytime footage may fail in rain, dust or low light.
-What is systems engineering, and why does it matter?
-The discipline that turns autonomy software into a dependable machine: integration, reliability, environmental ruggedness, repeatable verification and configuration control. Much of the work between a prototype and a fielded system is of this kind.
 
 ======================================================================
 URL: https://rewinddynamics.com/capability-statement
@@ -677,10 +730,10 @@ Partners
 ======================================================================
 URL: https://rewinddynamics.com/careers
 ======================================================================
-Careers | Defence Autonomy Engineering Jobs | Rewind Dynamics
+Careers | Defence Engineering Jobs | Rewind Dynamics
 
 Home/Careers
-Careers
+Careers at Rewind Dynamics
 We are recruiting engineers and roboticists for the founding team.
 How we work
 We are a small team. Engineers here own their work from design through to test.
@@ -741,7 +794,7 @@ URL: https://rewinddynamics.com/computer-vision
 Computer Vision for Drones & Defence | Rewind Dynamics
 
 Home/Artificial Intelligence/Computer Vision
-Computer vision
+Computer vision for unmanned systems
 Cameras are light, inexpensive and passive, and most unmanned platforms carry one. Computer vision turns their images into detections, tracks and measurements the system can use.
 The problem
 From altitude a vehicle may be only a dozen pixels wide. The platform vibrates, the background moves, lighting varies and the object may be concealed.
@@ -867,10 +920,10 @@ Read the Privacy Policy
 ======================================================================
 URL: https://rewinddynamics.com/counter-uas
 ======================================================================
-Counter-UAS | Detecting & Tracking Small Drones | Rewind Dynamics
+Counter-UAS & Drone Detection | Rewind Dynamics
 
 Home/Applications/Counter-UAS
-Counter-UAS
+Counter-UAS and drone detection
 Small uncrewed aircraft are inexpensive, widely available and hard to detect. Conventional systems used against them often cost far more than the aircraft.
 The problem
 A small drone can be inexpensive, while a conventional means of stopping it can cost a great deal. That difference is hard to sustain against large numbers.
@@ -895,10 +948,6 @@ Sensor fusion
 Detection and tracking of small, distant objects.
 Swarm autonomy
 Why numbers change the nature of the problem.
-Get in touch
-Contact us if you have a counter-UAS requirement.
-Contact us
-All applications
 Frequently asked questions
 What is counter-UAS (C-UAS)?
 Counter-UAS, or C-UAS, is the detection, tracking, identification and, separately, defeat of small uncrewed aircraft. Rewind Dynamics' work concerns the sensing and understanding half: reliably noticing a small drone, holding a track on it, and working out what it is, fast enough for a person to decide what to do.
@@ -910,14 +959,18 @@ Can you detect an autonomous drone that isn't transmitting?
 Radio-frequency methods intercept the command link and can locate the operator, but they hear nothing from a platform that flies autonomously and radiates little or nothing. Detecting a radio-silent drone therefore falls to radar, electro-optical/infrared and acoustic sensing. Each of these has its own limits, which is why several are combined.
 What is the difference between detecting and defeating a drone?
 Detection, tracking and identification build the picture; defeat is the decision and action taken against a threat. We build the picture. What happens after identification is a decision for the human commanders responsible for it, in line with our position that a person is always in command.
+Get in touch
+Contact us if you have a counter-UAS requirement.
+Contact us
+All applications
 
 ======================================================================
 URL: https://rewinddynamics.com/edge-ai
 ======================================================================
-Edge AI | Intelligence On the Platform | Rewind Dynamics
+Edge AI for Defence | Rewind Dynamics
 
 Home/Capabilities/Edge AI
-Edge AI
+Edge AI for defence
 Edge computing means that processing runs on the platform and not in a remote data centre. Our systems are designed this way because defence communications cannot be relied on.
 Why processing runs on board
 Cloud processing needs a fast and permanent connection. In defence, links are often jammed, saturated or out of range.
@@ -951,10 +1004,6 @@ Tactical miniature systems
 Where the power and weight constraints are tightest of all.
 Why edge AI matters
 Our longer write-up on running intelligence on the device.
-Get in touch
-We are interested in hearing from people who work on efficient models, embedded computing and real-time systems.
-Open roles
-All capabilities
 Frequently asked questions
 What is edge AI?
 Edge AI means running artificial intelligence on the platform itself, the aircraft or device, without sending data to a remote server. Defence systems need it because an adversary will try to jam the communications link that a cloud service depends on.
@@ -964,6 +1013,10 @@ What is the hard part of running AI at the edge?
 Making capable intelligence fit. Onboard compute is bounded by weight, heat and power, and those are linked: more capable compute is heavier, draws more current and reduces endurance, and produces heat that must be removed. Every watt spent thinking is a watt not spent moving, and on a small platform that trade is brutal and constant.
 Why does determinism matter more than peak speed?
 In a real system, perception, navigation, control and communications all compete for the same processor at once. What matters is not the best-case speed when nothing else is running, but whether the control loop still completes on schedule when everything runs together and the hardware is hot. A system that is usually fast and occasionally late is, for control purposes, unreliable.
+Get in touch
+We are interested in hearing from people who work on efficient models, embedded computing and real-time systems.
+Open roles
+All capabilities
 
 ======================================================================
 URL: https://rewinddynamics.com/ethics
@@ -1029,7 +1082,7 @@ URL: https://rewinddynamics.com/explainable-ai
 Explainable AI (XAI) in Defence Systems | Rewind Dynamics
 
 Home/Artificial Intelligence/Explainable AI
-Explainable AI
+Explainable AI in defence
 Explainable AI shows an operator what the system detected, how confident it is and what the result is based on.
 Purpose
 An explanation is useful when it helps an operator accept a correct recommendation and reject an incorrect one.
@@ -1114,7 +1167,7 @@ Still haven't found it? Browse the full site map for every page on this site, ch
 ======================================================================
 URL: https://rewinddynamics.com/force-protection
 ======================================================================
-Force Protection | Autonomous Early Warning | Rewind Dynamics
+Autonomous Force Protection | Rewind Dynamics
 
 Home/Applications/Force Protection
 Force protection
@@ -1151,10 +1204,6 @@ Counter-UAS
 Detecting and tracking small uncrewed aircraft as a protection task.
 Responsible autonomy
 Why response decisions always stay with a person.
-Get in touch
-Contact us to discuss an operational requirement.
-Contact us
-All applications
 Frequently asked questions
 What is force protection?
 The work of keeping people, vehicles and sites safe: largely by seeing a developing problem before it arrives. It is continuous, and it consumes an enormous share of the very people it is meant to protect, because the guard force is drawn from the guarded.
@@ -1162,6 +1211,10 @@ How does autonomy help with force protection?
 An autonomous system can maintain watch on approaches and perimeters indefinitely within its endurance, provide earlier warning, extend awareness beyond line of sight, and involve a person only when something merits attention: returning people to their primary task instead of tying them up on watch.
 Why is it a good fit for autonomy?
 Because it is the classic vigilance task: long stretches of nothing punctuated by moments that matter enormously. Humans are poorly suited to that pattern and machines are well suited to it, which makes force protection one of the clearest cases for autonomy in the whole field.
+Get in touch
+Contact us to discuss an operational requirement.
+Contact us
+All applications
 
 ======================================================================
 URL: https://rewinddynamics.com/glossary
@@ -1428,7 +1481,7 @@ Responsible autonomy
 ======================================================================
 URL: https://rewinddynamics.com/insight-ai-automation-autonomy
 ======================================================================
-AI vs Automation vs Autonomy: The Difference | Rewind Dynamics
+AI vs Automation vs Autonomy | Rewind Dynamics
 
 Home/Insights/Feature
 Explainer22 December 2026
@@ -1520,7 +1573,7 @@ Our research
 ======================================================================
 URL: https://rewinddynamics.com/insight-autonomy-decade
 ======================================================================
-The Autonomy Decade | Software as Capability | Rewind Dynamics
+The Autonomy Decade | Rewind Dynamics
 
 Home/Insights/Feature
 Perspective14 July 2026
@@ -1648,7 +1701,7 @@ Our research
 ======================================================================
 URL: https://rewinddynamics.com/insight-evaluating-ai-claims
 ======================================================================
-How to Evaluate Military AI Claims: 7 Questions | Rewind Dynamics
+How to Evaluate Military AI Claims | Rewind Dynamics
 
 Home/Insights/Feature
 Guide22 December 2026
@@ -1697,7 +1750,7 @@ Satellite navigation is easily jammed or spoofed. We design on the assumption th
 Satellite navigation is so reliable in daily life that it has become invisible. It is also, from a defence perspective, remarkably fragile, and it is usually the first thing an adversary removes.
 The physics explain why. A satellite positioning signal is transmitted from roughly twenty thousand kilometres away by a modest transmitter. By the time it arrives it is extraordinarily weak: below the background noise. Overwhelming it locally takes very little power.
 Jamming is the lesser problem
-Jamming denies the signal, and a well-designed system notices immediately: the fix is gone, and it can fall back to other methods. Unpleasant, but honest.
+Jamming denies the signal, and a well-designed system notices immediately: the fix is gone, and it can fall back to other methods. This is a problem, but a visible one.
 Spoofing is worse. A spoofer transmits a plausible but false signal, and the receiver reports a confident, precise, wrong position. The system does not know anything is amiss. Every decision downstream is then made on a false premise, and the more the platform trusts its navigation, the further astray it goes.
 A system that knows it is lost is manageable. A system confidently reporting the wrong position is dangerous.
 What replaces it
@@ -1711,7 +1764,7 @@ Navigation without external reference is fundamentally about error management. E
 Repetitive environments create the opposite failure. A corridor that looks identical to four other corridors invites confident relocalisation to the wrong one, which produces the same dangerous condition as spoofing: precision without accuracy.
 The feature that matters most
 If we had to name a single property that distinguishes a serious navigation stack from a demonstration, it would not be accuracy. It would be knowing how accurate it currently is.
-A system that reports 'my position estimate has degraded and I no longer trust it' has given the operator something actionable. A system that keeps reporting a confident figure as its error grows has given them a trap. We design for the former, and we treat stated uncertainty as a output rather than an afterthought.
+A system that reports 'my position estimate has degraded and I no longer trust it' has given the operator something actionable. A system that keeps reporting a confident figure as its error grows has given them a trap. We design for the former, and we treat stated uncertainty as an output in its own right.
 Why we treat denial as normal
 A great many autonomous systems are built assuming satellite navigation is available, with a degraded fallback bolted on afterwards. We invert that: the system is designed to work without it, and treats a satellite fix as a useful corrective when it happens to be available and trustworthy.
 This is more expensive to build. It is also the only version that survives contact with an environment where someone is actively trying to make your system lost.
@@ -1823,10 +1876,10 @@ Our research
 ======================================================================
 URL: https://rewinddynamics.com/insights
 ======================================================================
-Insights | Perspectives on Defence Autonomy | Rewind Dynamics
+Insights on Defence Autonomy | Rewind Dynamics
 
 Home/Insights
-Insights
+Insights on defence autonomy
 Longer articles on autonomy and defence technology.
 About this section
 These articles set out our views on technical and policy questions, including ones that remain open.
@@ -1909,7 +1962,7 @@ Tell us about your firm and we will follow up. You can also write to investors@r
 ======================================================================
 URL: https://rewinddynamics.com/isr
 ======================================================================
-ISR | Autonomous Surveillance & Reconnaissance | Rewind Dynamics
+Autonomous ISR Systems | Rewind Dynamics
 
 Home/Applications/ISR
 Intelligence, surveillance and reconnaissance
@@ -1950,10 +2003,6 @@ Research and concepts
 Mother–child nano-drone architectures and autonomous surveillance concepts.
 Perception
 The detection and tracking that ISR depends on.
-Get in touch
-We share technical detail with programmes and evaluators under appropriate terms.
-Contact us
-All applications
 Frequently asked questions
 What does ISR stand for in defence?
 ISR stands for intelligence, surveillance and reconnaissance: the work of gathering information about an area or situation so that commanders can decide on the basis of fact. Surveillance is watching an area persistently over time; reconnaissance is going to answer a specific question about a specific place.
@@ -1965,6 +2014,10 @@ What is persistent surveillance?
 Persistent surveillance is sustained observation of an area over long periods, at a cost that makes continuous coverage realistic. It is fundamentally an endurance and attention problem before it is a sensing problem: the limiting factor was rarely how long something could stay aloft, but how much human attention its output consumed.
 Does Rewind Dynamics field ISR systems today?
 No. All our work is at research-and-development stage, framed conceptually, with no specifications or performance figures published. Our first end-to-end real-world mission test is planned for April 2027.
+Get in touch
+We share technical detail with programmes and evaluators under appropriate terms.
+Contact us
+All applications
 
 ======================================================================
 URL: https://rewinddynamics.com/locations
@@ -2018,7 +2071,7 @@ URL: https://rewinddynamics.com/machine-learning
 Machine Learning for Autonomous Systems | Rewind Dynamics
 
 Home/Artificial Intelligence/Machine Learning
-Machine learning
+Machine learning for autonomous systems
 How we prepare data, train models, reduce them to run on board and decide whether they are ready for release.
 The development pipeline
 Machine learning errors are often silent. A mislabelled batch, a test image used in training or a difference between laboratory and onboard processing can produce a model that appears to work.
@@ -2078,7 +2131,7 @@ URL: https://rewinddynamics.com/mission-software
 Mission Software for Unmanned Systems | Rewind Dynamics
 
 Home/Artificial Intelligence/Mission Software
-Mission software
+Mission software for unmanned systems
 Mission software lets an operator plan a task, supervise the platform while it is carried out and review the record afterwards.
 What it does
 An operator thinks in terms of outcomes, such as watching a road and reporting any vehicle that stops. Mission software turns that into tasks and limits for the platform, and shows the result for approval.
@@ -2172,10 +2225,6 @@ Unmanned aerial systems
 Where GPS-denied navigation matters most for us today.
 Glossary
 GNSS, SLAM, dead reckoning and the rest, defined.
-Get in touch
-We are interested in hearing from people who work on state estimation, SLAM or resilient positioning.
-Open roles
-All capabilities
 Frequently asked questions
 What is GPS-denied navigation?
 It is the ability of a system to know where it is and find its way when satellite navigation is jammed, spoofed or unavailable. Because satellite positioning is usually the first capability an adversary removes, a defence system that assumes it will always be present has a design flaw.
@@ -2187,6 +2236,10 @@ What is inertial dead reckoning?
 Using motion sensors, accelerometers and gyroscopes, to carry a position estimate forward without any outside reference. It is accurate over short intervals and completely immune to jamming, but it drifts steadily over time, which is why it is always paired with something that periodically corrects it.
 Why does stated uncertainty matter more than accuracy?
 A system that reports 'my estimate has degraded and I no longer trust it' gives the operator something actionable. A system that keeps reporting a confident figure as its error grows gives them a trap. The confidence of the estimate is reported with every position.
+Get in touch
+We are interested in hearing from people who work on state estimation, SLAM or resilient positioning.
+Open roles
+All capabilities
 
 ======================================================================
 URL: https://rewinddynamics.com/news-building-team
@@ -2231,7 +2284,7 @@ In the field, communications are contested. Links get jammed, degraded or simply
 Running the intelligence on the device itself removes that dependency. The system keeps sensing, deciding and acting whether or not it can talk to anyone.
 Latency and data both argue for the edge
 There are two more reasons. First, latency: round-tripping every decision to a server and back is too slow for something moving through the real world. Second, data: what a system sees can stay on the system, rather than being shipped elsewhere.
-Connectivity should be a bonus, never a crutch. A capable system earns its keep with the link down.
+Connectivity should be a bonus, never a crutch. A capable system keeps working when the link is down.
 What that demands of us
 Edge AI is harder to build. It means designing models and software that run in real time on small, low-power hardware, within tight limits on size, weight and power. That constraint shapes a lot of our engineering, and we think it's the right constraint to design around.
 — Rewind Dynamics · Newsroom
@@ -2257,7 +2310,7 @@ Why keep it in one place
 Keeping engineering, laboratory and test under one roof keeps us close to the work and the ecosystem we build within, and it is a base from which we serve defence and military users worldwide. Real capability isn't only about where a product is assembled; it's about where the understanding lives.
 Real capability is built by people who stay close to the systems, and keep improving them.
 We're hiring
-More space means more people. If you want to work on hard autonomy problems from the ground floor, take a look at our open roles.
+More space means more people. If you want to work on hard autonomy problems at an early stage, take a look at our open roles.
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Get in touch
@@ -2340,7 +2393,7 @@ In practice that means clear limits on what a system will and won't do, a person
 Trustworthy autonomy is autonomy you can predict, supervise and switch off.
 Assessment closes the loop
 Responsibility doesn't end when a run does. We keep records and assess every run (what went right, what went wrong, and why) then feed that back into the design. Accountability you can inspect after the fact is what makes autonomy something an institution can adopt.
-This isn't a constraint we tolerate; it's a principle we design toward. It's how autonomy earns its place.
+This isn't a constraint we tolerate; it's a principle we design toward. It is a condition of using autonomy at all.
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Get in touch
@@ -2351,7 +2404,7 @@ Our systems
 ======================================================================
 URL: https://rewinddynamics.com/news-indigenous-autonomy
 ======================================================================
-The case for trustworthy autonomy in defence | Rewind Dynamics
+Trustworthy Autonomy in Defence | Rewind Dynamics
 
 Home/Newsroom/Article
 Perspective18 August 2020
@@ -2387,7 +2440,7 @@ Big platforms get the attention, but some of the most useful autonomy is small e
 Extending the senses of a small team
 A tactical autonomous system can look around the next corner, watch a route, or hold an eye on an area, without putting a person in the exposed position to do it. That's a meaningful shift in risk and awareness for the people at the sharp end.
 The discipline of small
-Working at this scale is its own engineering discipline. Size, weight and power are all tightly limited, so every capability has to earn its place. Simplicity and ruggedness matter more than features; a system that's fiddly or fragile is worse than no system at all.
+Working at this scale is its own engineering discipline. Size, weight and power are all tightly limited, so every function has to justify its weight and power. Simplicity and ruggedness matter more than features; a system that's fiddly or fragile is worse than no system at all.
 At the tactical edge, dependable and simple beats clever and delicate every time.
 Where we fit
 Tactical miniature systems are one of the three families we develop, because the constraints are so demanding. Getting capable autonomy into a small, rugged, man-portable package is exactly the kind of hard problem we started Rewind Dynamics to work on.
@@ -2493,7 +2546,7 @@ URL: https://rewinddynamics.com/partners
 Partners & Programmes | Work With Rewind Dynamics
 
 Home/Partners
-Partners
+Partner with Rewind Dynamics
 We work with defence programmes, evaluators, integrators, suppliers and research institutions worldwide.
 Our position
 Our autonomy software is modular. It is designed to work with existing platforms, sensors and command systems.
@@ -2545,7 +2598,7 @@ URL: https://rewinddynamics.com/perception
 Perception & Sensor Fusion | Rewind Dynamics
 
 Home/Capabilities/Perception
-Perception
+Perception and sensor processing
 Perception turns raw camera and sensor data into information a system can act on: what is present, where it is and how it is moving.
 The task
 The output is a structured description of the surroundings, produced quickly enough to act on and with a stated level of confidence.
@@ -2658,10 +2711,6 @@ Navigation
 Positioning when satellite navigation is denied.
 Unmanned aerial systems
 The platform family sharing the same autonomy core.
-Get in touch
-We share technical detail with government programmes and evaluators, after an end-use assessment.
-Contact us
-All systems
 Frequently asked questions
 What is a precision-guided system?
 A system that uses guidance to reach a specific designated point with a far smaller margin of error than an unguided equivalent. That margin is normally expressed as circular error probable, or CEP: the radius within which half of all deliveries fall.
@@ -2673,6 +2722,10 @@ Does Rewind Dynamics build autonomous weapons?
 No. A person authorises every consequential action. We do not build systems that select and engage on their own authority, abort is always available, and a system unsure of its solution is designed not to proceed. This is a limit on what we will build, not a setting a customer can change.
 Do you publish specifications or performance figures?
 No. We explain publicly documented guidance principles at a conceptual level only. Designs, parameters and performance figures are never published, and technical material is shared with government programmes and evaluators only after end-use and end-user assessment.
+Get in touch
+We share technical detail with government programmes and evaluators, after an end-use assessment.
+Contact us
+All systems
 
 ======================================================================
 URL: https://rewinddynamics.com/press
@@ -2699,14 +2752,14 @@ Media Contact
 press@rewinddynamics.com
 We aim to respond to press enquiries promptly.
 Brand assets
-Please use our name and mark as provided, and don't alter the logo. On dark backgrounds, use the light mark.
+Please use our name and mark as provided, and don't alter the logo. On dark backgrounds, use the light mark. See the brand guidelines.
 Logo (SVG)Download mark ↓
 Icon (SVG)Download icon ↓
 Share cardDownload image ↓
 WordmarkRewind Dynamics
 Colour#15191B · accent #3C4F35
 Fast facts
-Legal nameRewind Dynamics
+Legal nameRewind Dynamics LLC
 Founded26 January 2020
 HeadquartersGlobal operations
 FocusAutonomous systems for defence
@@ -2841,10 +2894,10 @@ Partners
 ======================================================================
 URL: https://rewinddynamics.com/research
 ======================================================================
-Research | Nano-Drone Swarms, ISR & Autonomy | Rewind Dynamics
+Defence Autonomy Research | Rewind Dynamics
 
 Home/Research
-Research
+Defence autonomy research
 Our research directions in defence autonomy. These are concepts and open questions, not finished products.
 About this page
 Everything on this page is early-stage research, described at a high level. We discuss specifications and performance directly with partners, evaluators and armed forces, under appropriate terms.
@@ -2902,6 +2955,15 @@ People set the rules and stay responsible; machines carry out tasks.
 Restraint on detail
 We share the idea, not the sensitive specifics. Serious talk happens privately.
 Everything on this page describes research directions and concepts under active study at Rewind Dynamics. Nothing here is a product, specification, or claim of a fielded capability. All systems remain in research and development; our first real-world mission test is planned for April 2027.
+Frequently asked questions
+What is the mother–child nano-drone concept?
+A two-tier architecture in which a larger carrier platform, the 'mother', travels to an area and releases a group of very small, expendable 'child' drones to do the close-in work. The mother carries range, endurance, compute and communications; the children carry almost nothing but their sensors and autonomy, which is why they can go low, close and quiet where a larger aircraft cannot.
+What is a drone swarm?
+A group of autonomous systems that coordinate as one team: sharing what each sees, dividing a task between them, and continuing to function when individual members are lost. If one member is lost, the group continues with slightly less capability.
+Is this research fielded or theoretical?
+These are concept-level research directions, described publicly at a high level by design. They are not products. We share the shape of each idea and why it matters, and keep the engineering for the people who need it.
+Why describe research publicly at all?
+To explain our thinking to customers, partners and potential recruits, including on problems we have not solved. It also lets partners and researchers working on the same questions find us.
 Get in touch
 Detail is shared privately with partners and evaluators, under appropriate terms.
 Contact us
@@ -2915,20 +2977,11 @@ Mass, reimagined
 The economics behind small, numerous autonomous systems.
 Applications
 Where these research directions would be used.
-Frequently asked questions
-What is the mother–child nano-drone concept?
-A two-tier architecture in which a larger carrier platform, the 'mother', travels to an area and releases a group of very small, expendable 'child' drones to do the close-in work. The mother carries range, endurance, compute and communications; the children carry almost nothing but their sensors and autonomy, which is why they can go low, close and quiet where a larger aircraft cannot.
-What is a drone swarm?
-A group of autonomous systems that coordinate as one team: sharing what each sees, dividing a task between them, and continuing to function when individual members are lost. If one member is lost, the group continues with slightly less capability.
-Is this research fielded or theoretical?
-These are concept-level research directions, described publicly at a high level by design. They are not products. We share the shape of each idea and why it matters, and keep the engineering for the people who need it.
-Why describe research publicly at all?
-To explain our thinking to customers, partners and potential recruits, including on problems we have not solved. It also lets partners and researchers working on the same questions find us.
 
 ======================================================================
 URL: https://rewinddynamics.com/responsibility
 ======================================================================
-Responsible Autonomy | Human Always in Command | Rewind Dynamics
+Responsible Autonomy | Rewind Dynamics
 
 Home/Responsible Autonomy
 Responsible autonomy
@@ -3012,7 +3065,7 @@ Refusing work
 If a request falls outside what we may lawfully or responsibly do, we will say so plainly.
 Human command
 Our systems are built so a person remains in command. That is not a term we negotiate.
-Responsible disclosure. If you believe you have found a security vulnerability affecting Rewind Dynamics, please contact security@rewinddynamics.com with enough detail to reproduce it. Please give us a reasonable opportunity to investigate and remediate before disclosing publicly. We will acknowledge reports and keep you informed. This page describes our approach and is not a warranty or a statement of certification.
+Responsible disclosure. If you believe you have found a security vulnerability affecting Rewind Dynamics, please contact security@rewinddynamics.com with enough detail to reproduce it. Please give us a reasonable opportunity to investigate and remediate before disclosing publicly. We will acknowledge reports and keep you informed. Read the full vulnerability disclosure policy. This page describes our approach and is not a warranty or a statement of certification.
 Related pages
 Responsible autonomy
 Human command, safety limits, lawful use and accountability.
@@ -3031,7 +3084,7 @@ URL: https://rewinddynamics.com/sensor-fusion
 Multi-Sensor Fusion Explained | Rewind Dynamics
 
 Home/Capabilities/Sensor Fusion
-Sensor fusion
+Multi-sensor fusion
 Every sensor has conditions in which it performs poorly. Sensor fusion combines different types so that one covers for the weaknesses of another.
 The principle
 A second sensor of the same kind has the same blind spots as the first. A different kind of sensor covers conditions the first cannot.
@@ -3082,10 +3135,6 @@ Counter-UAS
 Where these trade-offs bite hardest, and the economics behind them.
 Navigation
 Fusing inertial and satellite navigation on the same principle.
-Get in touch
-We welcome contact from companies that build sensors, fusion or tracking.
-Contact us
-All capabilities
 Frequently asked questions
 Why can't one sensor do everything?
 Because every sensing method has a condition that defeats it: radar struggles with small radar cross-sections and ground clutter, radio-frequency hears nothing from a silent platform, electro-optical needs line of sight and light, acoustic is short-ranged. Adding a second sensor of the same kind gives more confidence and the same blind spots; adding one that fails differently gives coverage.
@@ -3095,6 +3144,10 @@ What is cross-cueing?
 Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a raw detection into a visual confirmation. This helps to resolve differences between sensors.
 What does 'track picture' mean?
 A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value, as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are.
+Get in touch
+We welcome contact from companies that build sensors, fusion or tracking.
+Contact us
+All capabilities
 
 ======================================================================
 URL: https://rewinddynamics.com/simulation
@@ -3152,7 +3205,7 @@ URL: https://rewinddynamics.com/suppliers
 Suppliers & Supply Chain | Rewind Dynamics
 
 Home/Company/Suppliers
-Suppliers
+Information for suppliers
 We develop autonomy software and buy in sensors, computers, propulsion, radios, structures and manufacturing.
 Our approach
 Component choices affect what a small system can do. We prefer to involve suppliers early in the design and not only when the specification is complete.
@@ -3248,7 +3301,7 @@ URL: https://rewinddynamics.com/swarming
 Swarm Autonomy | Many Systems, One Team | Rewind Dynamics
 
 Home/Research/Swarm Autonomy
-Swarm autonomy
+Swarm autonomy for unmanned systems
 A swarm is a group of autonomous systems that works as one team. Members divide a task, share what they detect and continue if some of them are lost.
 Concept
 If a single platform is lost, the mission stops. If one member of a group is lost, the group continues with slightly less capability.
@@ -3287,10 +3340,6 @@ Tactical miniature systems
 The small, low-cost platforms swarming depends on.
 Responsible autonomy
 How human command works when there are many systems.
-Get in touch
-We are interested in hearing from people who work on decentralised coordination or multi-agent systems.
-Open roles
-Our research
 Frequently asked questions
 What makes a group of drones a swarm?
 Coordination, not quantity. A hundred platforms each needing an operator is a staffing crisis, not a swarm. A genuine swarm divides a task between members, shares what each observes, reaches sensible collective behaviour without a central controller, and continues to function, with proportionate loss of capability, as members drop out.
@@ -3298,14 +3347,18 @@ Why is decentralised control important for a swarm?
 Because a central controller telling every member what to do becomes the single point of failure the swarm was meant to eliminate. Local decisions that add up to sensible group behaviour, surviving very limited and unreliable communication between members, are what make the idea robust.
 Is swarm autonomy fielded?
 No. It is a concept-level research direction at Rewind Dynamics, described here at a high level by design. The open engineering questions (tasking many as one, coordinating on almost no bandwidth, avoiding collisions in tight volumes, and keeping human command meaningful at scale) will decide whether it is practical.
+Get in touch
+We are interested in hearing from people who work on decentralised coordination or multi-agent systems.
+Open roles
+Our research
 
 ======================================================================
 URL: https://rewinddynamics.com/synthetic-data
 ======================================================================
-Synthetic Data & Sim-to-Real for Defence AI | Rewind Dynamics
+Synthetic Data for Defence AI | Rewind Dynamics
 
 Home/Artificial Intelligence/Synthetic Data
-Synthetic data
+Synthetic data for defence AI
 Some of the situations a defence system has to handle are rare and hard to record. Simulated data can cover part of that gap.
 Why use simulation
 Real data is expensive and sensitive, and rare events are seldom recorded. Synthetic scenes can be produced on demand, fully labelled, in any lighting and from any angle.
@@ -3399,10 +3452,10 @@ All capabilities
 ======================================================================
 URL: https://rewinddynamics.com/systems
 ======================================================================
-Systems | UAV, Guided & Tactical | Rewind Dynamics
+Autonomous Defence Systems | Rewind Dynamics
 
 Home/Systems
-Systems
+Autonomous defence systems
 We are developing three families of autonomous systems: unmanned aerial, precision-guided and tactical. All three use the same autonomy and perception software.
 Unmanned aerial
 Autonomous aerial systems for surveillance, reconnaissance and force protection.
@@ -3450,6 +3503,15 @@ Our technology
 Responsible by design
 Human oversight
 Our systems are designed so that a person supervises and can intervene. Machines carry out tasks; people set the rules and remain responsible. We treat safety, accountability and human oversight as design requirements, not afterthoughts.
+Frequently asked questions
+What systems does Rewind Dynamics build?
+Three families that share one autonomy core: unmanned aerial systems (UAVs) for intelligence, surveillance and reconnaissance and force protection; precision guidance for accurate, accountable effects; and tactical miniature systems for close-range, dismounted use.
+Why one autonomy core across three families?
+Because the hard part (autonomy, perception, edge intelligence and dependable engineering) is common to all three. With one core, an improvement made for one platform benefits every platform.
+Are any of these systems in service?
+No. All three families are under active research and development. Nothing has been fielded, we publish no specifications or performance figures, and our first end-to-end real-world mission test is planned for April 2027.
+Do your systems replace existing platforms?
+No: they are designed to integrate. The autonomy core is modular and is designed to work with existing platforms, sensors and command systems.
 Get in touch
 We share detail directly with partners, evaluators and armed forces.
 Contact us
@@ -3463,20 +3525,11 @@ Research and concepts
 Where the next generation of these systems is heading.
 Autonomy glossary
 UAV, ISR, SWaP and the rest, defined.
-Frequently asked questions
-What systems does Rewind Dynamics build?
-Three families that share one autonomy core: unmanned aerial systems (UAVs) for intelligence, surveillance and reconnaissance and force protection; precision guidance for accurate, accountable effects; and tactical miniature systems for close-range, dismounted use.
-Why one autonomy core across three families?
-Because the hard part (autonomy, perception, edge intelligence and dependable engineering) is common to all three. With one core, an improvement made for one platform benefits every platform.
-Are any of these systems in service?
-No. All three families are under active research and development. Nothing has been fielded, we publish no specifications or performance figures, and our first end-to-end real-world mission test is planned for April 2027.
-Do your systems replace existing platforms?
-No: they are designed to integrate. The autonomy core is modular and is designed to work with existing platforms, sensors and command systems.
 
 ======================================================================
 URL: https://rewinddynamics.com/tactical
 ======================================================================
-Tactical Miniature Systems | Man-Portable Autonomy | Rewind Dynamics
+Tactical Miniature Systems | Rewind Dynamics
 
 Home/Systems/Tactical Miniature
 Tactical miniature systems
@@ -3514,10 +3567,6 @@ Research and concepts
 Nano-drone architectures, swarming and GPS-denied navigation.
 Edge AI
 Running the intelligence on the platform, not in the cloud.
-Get in touch
-Contact us if you evaluate, procure or field small autonomous systems.
-Contact us
-All systems
 Frequently asked questions
 What is a tactical miniature system?
 A small, man-portable autonomous system for close-range and dismounted use: carried and deployed by one person alongside their existing equipment. When size, weight and power are tightly limited, simplicity and ruggedness matter more than anything else.
@@ -3527,14 +3576,18 @@ What does 'dismounted' mean?
 Operating on foot, away from a vehicle. Dismounted teams have the tightest constraints on what they can carry, which is why a tactical system has to be small, quick to deploy, light on logistics, and able to work without a constant communications link.
 Why is compute so hard on a small platform?
 A tactical system has to run capable perception and autonomy on hardware with a fraction of the power a larger platform can spare, drawing from the same small battery that also powers endurance and sensing. Every choice costs another, which is why edge-efficient intelligence is central to the problem.
+Get in touch
+Contact us if you evaluate, procure or field small autonomous systems.
+Contact us
+All systems
 
 ======================================================================
 URL: https://rewinddynamics.com/technology
 ======================================================================
-Technology | Our Autonomy Architecture | Rewind Dynamics
+Autonomy Technology & Architecture | Rewind Dynamics
 
 Home/Technology
-Technology
+Autonomy technology
 How our systems work: the control loop they run, the software layers involved and the way we develop and test them.
 Sense, decide, act
 Every system runs the same loop many times a second. It senses its surroundings, decides what to do and acts.
@@ -3599,6 +3652,15 @@ Explainable AI
 Reasons, not just results.
 Mission software
 Turning intent into bounded tasks.
+Frequently asked questions
+What is the sense–decide–act loop?
+The core loop every autonomous system runs, many times a second: take in the world through sensors, fuse it into an understanding, decide what to do within set limits, and act, then repeat. Making that loop fast, reliable and safe is the central engineering problem of autonomy.
+What does simulation-first development mean?
+Proving behaviour in software before it touches hardware. A single field test can take a day to set up and produce one noisy result; the same scenario can run thousands of times overnight in simulation with every variable controlled. Simulation is the filter, so that by the time something reaches hardware the obvious failures are already gone.
+What does the name Rewind Dynamics refer to?
+Our method. We test, we rewind the recording of what happened, assess it (what went right, what went wrong and why) and use that to make the next version better. Progress in autonomy comes from disciplined iteration, not a single flashy demonstration.
+Why build a layered, modular architecture?
+So each layer (compute, platform, perception, autonomy, mission) can be tested and improved on its own, and because the layers are shared across platform families, an improvement made for one benefits the others. Modularity also lets the autonomy integrate with existing platforms.
 Get in touch
 We share more with partners and evaluators under appropriate terms.
 Contact us
@@ -3612,20 +3674,11 @@ Quality and assurance
 Evidence over assertion: how we establish that a claim holds.
 Autonomy glossary
 The terms used across this page, defined.
-Frequently asked questions
-What is the sense–decide–act loop?
-The core loop every autonomous system runs, many times a second: take in the world through sensors, fuse it into an understanding, decide what to do within set limits, and act, then repeat. Making that loop fast, reliable and safe is the central engineering problem of autonomy.
-What does simulation-first development mean?
-Proving behaviour in software before it touches hardware. A single field test can take a day to set up and produce one noisy result; the same scenario can run thousands of times overnight in simulation with every variable controlled. Simulation is the filter, so that by the time something reaches hardware the obvious failures are already gone.
-What does the name Rewind Dynamics refer to?
-Our method. We test, we rewind the recording of what happened, assess it (what went right, what went wrong and why) and use that to make the next version better. Progress in autonomy comes from disciplined iteration, not a single flashy demonstration.
-Why build a layered, modular architecture?
-So each layer (compute, platform, perception, autonomy, mission) can be tested and improved on its own, and because the layers are shared across platform families, an improvement made for one benefits the others. Modularity also lets the autonomy integrate with existing platforms.
 
 ======================================================================
 URL: https://rewinddynamics.com/timeline
 ======================================================================
-Company Timeline | 2020 to 2026 | Rewind Dynamics
+Company Timeline, 2020 to 2027 | Rewind Dynamics
 
 Home/Company/Timeline
 Company timeline
@@ -3740,10 +3793,6 @@ Research and concepts
 Mother–child nano-drone autonomy, swarming and GPS-denied navigation.
 Responsible autonomy
 Why a person always stays in command of what our systems do.
-Get in touch
-We share technical detail with partners, evaluators and defence programmes under appropriate terms.
-Contact us
-All systems
 Frequently asked questions
 What is an unmanned aerial system (UAS)?
 A UAS is the whole system, not just the aircraft: the unmanned aerial vehicle (UAV) itself, its flight control system and navigation, the payload it carries, the datalink, and the ground control station an operator works from. The term UAV usually refers to the aircraft alone.
@@ -3755,3 +3804,106 @@ What is ISR, and how do UAVs support it?
 ISR stands for intelligence, surveillance and reconnaissance: finding out what is happening somewhere so decisions rest on fact. Autonomous UAVs help because they do not lose attention over long uneventful periods and can report what they find without streaming raw video for review.
 Are Rewind Dynamics UAVs in service?
 No. All our systems are under active research and development. Nothing has been fielded, and our first end-to-end real-world mission test is planned for April 2027.
+Get in touch
+We share technical detail with partners, evaluators and defence programmes under appropriate terms.
+Contact us
+All systems
+
+======================================================================
+URL: https://rewinddynamics.com/vulnerability-disclosure
+======================================================================
+Vulnerability Disclosure Policy | Rewind Dynamics
+
+Home/Security and compliance/Vulnerability disclosure policy
+Vulnerability disclosure policy
+How to report a security problem affecting Rewind Dynamics, and what you can expect from us.
+Reporting a vulnerability
+Send reports to security@rewinddynamics.com. We will acknowledge your report and keep you informed.
+Please give us a reasonable opportunity to investigate and correct the problem before you disclose it publicly.
+What to include
+Enough detail for us to reproduce the problem.
+LocationThe page, address or service affected.
+StepsWhat you did, in order, and what happened.
+EffectWhat someone could do by using the problem.
+ContactHow to reach you, if you would like a reply.
+Scope
+In scoperewinddynamics.com and its subdomains
+Out of scopeServices run by other companies
+Contactsecurity@rewinddynamics.com
+Machine-readablesecurity.txt
+What we ask
+Protect data
+Do not access, change or keep data that is not yours. Stop and report if you encounter any.
+Avoid disruption
+Do not degrade or interrupt a service.
+People and premises
+Do not use social engineering or physical intrusion.
+Stay within the law
+This policy does not authorise activity that breaks the law.
+Frequently asked questions
+Do you pay for vulnerability reports?
+No. We do not run a paid bug bounty programme.
+Can I report anonymously?
+Yes. We will still investigate, but we cannot reply or ask questions without a contact address.
+Related pages
+Security and compliance
+How we handle information security.
+Privacy policy
+What this website collects and why.
+Contact
+For all other enquiries.
+Get in touch
+Contact us if your question is not answered here.
+Contact us
+Security and compliance
+
+======================================================================
+URL: https://rewinddynamics.com/working-with-us
+======================================================================
+How to Work With Us | Rewind Dynamics
+
+Home/Partners/How to work with us
+How to work with us
+What to send, what we check first, and what to expect from a first conversation.
+Before you write
+We work with defence programmes, evaluators, integrators, suppliers and research institutions. A short, specific message is the best way to begin.
+Our systems are in research and development and none has been fielded. If you need a product that is available today, we will tell you that we are not the right supplier.
+What to include
+You do not need a formal document. These points let us give you a useful first reply.
+Your organisationWho you are, where you are based and your role.
+The problemWhat people do today, and what makes it difficult or dangerous.
+The settingThe general conditions the work takes place in, without sensitive detail.
+Your timescaleWhether you are exploring, planning an evaluation or working to a date.
+Where to write
+Programmespartnerships@rewinddynamics.com
+SuppliersSupplier information
+Investorsinvestors@rewinddynamics.com
+Presspress@rewinddynamics.com
+Generalinfo@rewinddynamics.com
+How it proceeds
+First reply
+We answer the question you asked, or say plainly that we cannot help.
+End-use review
+Before any engagement we assess who the customer is and what the work is for. Our position on end use.
+Terms
+Confidentiality and export-control requirements are settled before technical detail is shared.
+Technical discussion
+Engineers from both sides discuss the requirement and what evidence would be needed.
+Frequently asked questions
+Can I send classified or sensitive information through this website?
+No. Do not send classified, export-controlled or confidential information through the contact form or by ordinary email. Describe the subject in general terms and we will agree a suitable method.
+Do you publish specifications or prices?
+No. Our systems are in research and development, so we do not publish specifications, performance figures or prices.
+Do you work with private individuals?
+No. Our systems are developed for governments, armed forces and the organisations that support them.
+Related pages
+Partners
+Programmes, integrators and research institutions.
+Capability statement
+Company data and core competencies.
+Security and compliance
+Information security and export control.
+Get in touch
+Contact us if your question is not answered here.
+Contact us
+Partners
