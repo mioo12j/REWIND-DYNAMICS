@@ -34,6 +34,18 @@
     pause.setAttribute("aria-label", on ? "Pause background video" : "Play background video");
   }
   if (film && pause) {
+    /* Safari needs partial downloads, which the host does not offer. If the film
+       cannot start, fetch it whole and play it from memory. */
+    var whole = function () {
+      if (film.dataset.whole || film.readyState) return;
+      film.dataset.whole = "1";
+      fetch(innerWidth <= 820 ? "assets/video/range-720.mp4" : "assets/video/range-1080.mp4")
+        .then(function (r) { if (!r.ok) throw 0; return r.blob(); })
+        .then(function (b) { film.src = URL.createObjectURL(new Blob([b], { type: "video/mp4" })); film.load(); if (!held) play(true); })
+        .catch(function () {});
+    };
+    film.addEventListener("error", whole, true);
+    if (!calm) setTimeout(whole, film.networkState === 3 ? 0 : 6000);
     play(!held);
     pause.addEventListener("click", function () { held = !held; play(!held); });
   }

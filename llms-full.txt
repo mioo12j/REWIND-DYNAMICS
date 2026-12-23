@@ -897,20 +897,21 @@ Cookie Policy | Rewind Dynamics
 
 Home/Cookie Policy
 Cookie Policy
-The short version: this site sets no cookies and tracks nothing. Here is exactly what happens when you visit, and who is involved. Last updated 29 August 2026.
-No cookies, no tracking
-Rewind Dynamics LLC does not set any cookies on this website. We use no advertising cookies, no analytics, no tracking pixels, no fingerprinting and no cross-site profiling. There is nothing to accept or reject, which is why you will not see a cookie banner.
+The short version: this site sets no cookies and shows no advertising. Here is exactly what happens when you visit, and who is involved. Last updated 23 December 2026.
+No cookies
+Rewind Dynamics LLC does not set any cookies on this website. We use no advertising cookies, no tracking pixels, no fingerprinting and no cross-site profiling. Our host, Cloudflare, provides cookie-free visitor statistics. There is nothing to accept or reject, which is why you will not see a cookie banner.
 What actually happens when you visit
 A few technical things are unavoidable for any website to work. None of them identify or profile you:
 What | Why | Who | Cookie? |
 Server request logs (including your IP address, browser and time) | Serving the pages and protecting the site from abuse | Cloudflare Pages (our host) | No |
+Page visits and loading performance, collected by a small script | To see how many people visit and whether pages load properly | Cloudflare Web Analytics | No |
 Web font files are requested from Google's font servers | To render the site's typefaces | Google Fonts: receives your IP address to deliver the fonts | No |
 Contact/careers form submission | Only when you submit a form, to deliver it to our inbox | FormSubmit (our form relay) | No |
 The site does not use browser localStorage or sessionStorage to store anything about you either. Any motion effects run entirely in your browser and respect your "reduce motion" setting.
 A note on Google Fonts
 Because the fonts load from Google's servers, Google receives your IP address at the moment the fonts are fetched, purely to deliver the files. It is not a cookie and we do not receive that data. If you would prefer to avoid it entirely, most browsers and privacy tools let you block third-party requests.
 If this changes
-If we ever introduce analytics or any cookie, we will update this page and our
+If we ever introduce a cookie or another analytics service, we will update this page and our
 Privacy Policy first and, where the law requires it (for example under EU/UK ePrivacy rules), ask for your consent before setting anything non-essential.
 Questions
 Email info@rewinddynamics.com or see our
@@ -2780,7 +2781,7 @@ Privacy Policy | Rewind Dynamics
 
 Home/Privacy Policy
 Privacy Policy
-What we collect through this website, how we use it, and the rights you have: under the EU/UK GDPR and California privacy law. We keep data collection to the minimum. Last updated 29 August 2026.
+What we collect through this website, how we use it, and the rights you have: under the EU/UK GDPR and California privacy law. We keep data collection to the minimum. Last updated 23 December 2026.
 NOTE: This policy is written in good faith to describe our actual practices. It is not legal advice; please have qualified counsel review it for your jurisdiction before relying on it.
 1. Who we are
 2. What we collect
@@ -2801,9 +2802,11 @@ This website is operated by Rewind Dynamics LLC ("Rewind Dynamics", "we", "us", 
 We are the data controller for the information described in this policy.
 All complaints, notices and legal correspondence must be sent to us digitally, by email to info@rewinddynamics.com. We do not accept service of notices, complaints or legal process by post or other physical delivery: see section 13.
 2. Information We Collect
-We only collect what you choose to give us, plus the minimal technical data every website receives to function. We do not run advertising, analytics, tracking pixels or profiling.
+We only collect what you choose to give us, plus the minimal technical data every website receives to function. We do not run advertising, tracking pixels or profiling.
 Information you submit through our forms: your name, email address, phone number and organisation (where provided), the content of your message or job application, and the enquiry or role type you select.
 Basic technical data: your IP address, browser type and the time of the request, which are handled by our hosting provider as part of serving and securing the site. We do not use this to identify or profile you.
+Visitor statistics: page visits and loading performance, collected by Cloudflare Web
+Analytics without cookies.
 Please do not submit sensitive, export-controlled or classified information through this website. If a matter is sensitive, tell us it exists and we will arrange an appropriate secure channel.
 3. How & Why We Use It
 We use the information you provide to respond to your enquiry, evaluate job applications, and communicate with you about your request. We use technical data to operate, secure and troubleshoot the site.
@@ -2833,8 +2836,8 @@ You also have the right to lodge a complaint with your local data protection sup
 10. Your Rights — California / United States (CCPA/CPRA)
 If you are a California resident, you have the right to know what personal information we collect and how we use it, to request access to or deletion of it, to request correction, and to be free from discrimination for exercising these rights. We do not sell or "share" personal information as those terms are defined under the CCPA/CPRA, and we do not process it for cross-context behavioural advertising. To make a request, email info@rewinddynamics.com. Comparable rights may apply under other US state privacy laws; we honour equivalent requests wherever we can.
 11. Cookies
-This website sets no cookies and uses no advertising or analytics trackers. For the full detail, including the technical data our host logs and the web fonts we load, see our
-Cookie Policy. If we ever add analytics, we will update both pages and, where required, ask for your consent first.
+This website sets no cookies and shows no advertising. Our host, Cloudflare, provides cookie-free visitor statistics. For the full detail, including the technical data our host logs and the web fonts we load, see our
+Cookie Policy. If we ever add a cookie or another analytics service, we will update both pages and, where required, ask for your consent first.
 12. Children
 This website is intended for a professional audience and is not directed to children. We do not knowingly collect personal information from anyone under 16.
 13. Terms of Use
