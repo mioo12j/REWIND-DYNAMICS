@@ -4,8 +4,8 @@
   "description": "Global defence-technology company developing autonomous systems for defence and military applications.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#06080C",
-  "theme_color": "#06080C",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/assets/img/favicon.svg",

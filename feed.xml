@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Rewind Dynamics — Newsroom &amp; Insights</title>
+    <title>Rewind Dynamics: Newsroom &amp; Insights</title>
     <link>https://rewinddynamics.com/</link>
     <atom:link href="https://rewinddynamics.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Milestones and long-form perspectives on defence autonomy from Rewind Dynamics — autonomous unmanned aerial systems, precision guidance and tactical platforms.</description>
@@ -12,7 +12,7 @@
       <title>AI, automation, autonomy: three different things</title>
       <link>https://rewinddynamics.com/insight-ai-automation-autonomy</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-ai-automation-autonomy</guid>
-      <description>AI, automation and autonomy are used interchangeably, and it causes bad decisions. A plain-English guide to what each word means, how they overlap, and why the distinction matters in defence.</description>
+      <description>AI, automation and autonomy are often used as synonyms. They describe different properties of a machine, and the difference affects how a system should be tested and regulated.</description>
       <category>Explainer</category>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
     </item>
@@ -20,7 +20,7 @@
       <title>Seven questions to ask about any military AI claim</title>
       <link>https://rewinddynamics.com/insight-evaluating-ai-claims</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-evaluating-ai-claims</guid>
-      <description>Seven practical questions for evaluating AI claims in defence: what the accuracy figure measured, where the data came from, how the system fails, whether it needs a link, and who stays in command.</description>
+      <description>Demonstrations are easy to stage and hard to interpret. These are questions we would ask any supplier, and expect to be asked ourselves.</description>
       <category>Guide</category>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
     </item>
@@ -28,7 +28,7 @@
       <title>Preparing for our first mission test</title>
       <link>https://rewinddynamics.com/news-first-mission</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-first-mission</guid>
-      <description>Everything Rewind Dynamics has built so far has lived in development and simulation. In December 2026 we plan to put it to its first real-world mission test — a major milestone for the team. Here's what it means.</description>
+      <description>Our work so far has been in development and simulation. In December 2026 we plan to carry out our first real-world mission test.</description>
       <category>Programme</category>
       <pubDate>Wed, 05 Aug 2026 09:00:00 +0530</pubDate>
     </item>
@@ -36,7 +36,7 @@
       <title>The autonomy decade</title>
       <link>https://rewinddynamics.com/insight-autonomy-decade</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-autonomy-decade</guid>
-      <description>Defence advantage has historically been measured in hardware. That logic is breaking down: between two similar platforms, the decisive difference is increasingly what the platform can do on its own — and that lives in software. Rewind Dynamics on why the next decade of capability is a software question.</description>
+      <description>Defence capability increasingly depends on software. That affects how systems should be built, bought and maintained.</description>
       <category>Perspective</category>
       <pubDate>Tue, 14 Jul 2026 09:00:00 +0530</pubDate>
     </item>
@@ -44,7 +44,7 @@
       <title>Why the tactical edge belongs to autonomy</title>
       <link>https://rewinddynamics.com/news-tactical-edge</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-tactical-edge</guid>
-      <description>Small, autonomous systems change what a dismounted team can see and do. Rewind Dynamics' view on why the tactical edge — close, cluttered and contested — is where autonomy earns its keep.</description>
+      <description>How small autonomous systems can help dismounted teams.</description>
       <category>Perspective</category>
       <pubDate>Thu, 18 Jun 2026 09:00:00 +0530</pubDate>
     </item>
@@ -52,7 +52,7 @@
       <title>Mass, reimagined</title>
       <link>https://rewinddynamics.com/insight-mass-reimagined</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-mass-reimagined</guid>
-      <description>Small, numerous autonomous systems reopen one of the oldest questions in warfare: what mass is worth. Rewind Dynamics on the exchange-rate problem, why more drones is not a swarm, the two-tier mother–child architecture, and what human command means at scale.</description>
+      <description>Large numbers of inexpensive autonomous systems change which risks a force can accept. They are only useful if a small number of operators can direct them.</description>
       <category>Perspective</category>
       <pubDate>Thu, 21 May 2026 09:00:00 +0530</pubDate>
     </item>
@@ -60,7 +60,7 @@
       <title>Navigating without the sky</title>
       <link>https://rewinddynamics.com/insight-gps-denied</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-gps-denied</guid>
-      <description>Satellite positioning is the first capability an adversary removes, and spoofing is more dangerous than jamming because the system does not know it is wrong. Rewind Dynamics on visual odometry, relocalisation, inertial dead reckoning, and why honest uncertainty matters more than accuracy.</description>
+      <description>Satellite navigation is easily jammed or spoofed. We design on the assumption that it may not be available.</description>
       <category>Perspective</category>
       <pubDate>Wed, 11 Mar 2026 09:00:00 +0530</pubDate>
     </item>
@@ -68,7 +68,7 @@
       <title>The case for thinking at the edge</title>
       <link>https://rewinddynamics.com/insight-edge-intelligence</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-edge-intelligence</guid>
-      <description>Modern AI assumes a data centre; defence autonomy cannot. Rewind Dynamics on why intelligence must run on the platform — availability, latency, bandwidth and exposure — and the size, weight, power and determinism engineering that makes it possible.</description>
+      <description>Defence systems cannot assume a reliable network link, so processing has to run on the platform. That has consequences for the whole design.</description>
       <category>Perspective</category>
       <pubDate>Tue, 27 Jan 2026 09:00:00 +0530</pubDate>
     </item>
@@ -76,7 +76,7 @@
       <title>Command, not control</title>
       <link>https://rewinddynamics.com/insight-human-command</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-human-command</guid>
-      <description>Everyone says a human stays in the loop, but the phrase has stopped carrying information. Rewind Dynamics on the difference between in-the-loop, on-the-loop and in-command — and the specific engineering that meaningful human command actually requires, including at scale.</description>
+      <description>What human command requires in engineering terms, and how it applies when one person directs several systems.</description>
       <category>Perspective</category>
       <pubDate>Tue, 18 Nov 2025 09:00:00 +0530</pubDate>
     </item>
@@ -84,7 +84,7 @@
       <title>The cost curve problem</title>
       <link>https://rewinddynamics.com/insight-counter-uas-economics</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-counter-uas-economics</guid>
-      <description>Counter-UAS is an arithmetic problem before it is a technical one: you can win every engagement and still lose if each win costs more than the thing destroyed. Rewind Dynamics on detection of small, low, slow aircraft in clutter, discrimination, false alarms, and where autonomy helps.</description>
+      <description>Counter-UAS is usually discussed as a sensing problem. The cost of each engagement matters just as much.</description>
       <category>Perspective</category>
       <pubDate>Tue, 09 Sep 2025 09:00:00 +0530</pubDate>
     </item>
@@ -92,7 +92,7 @@
       <title>The attention problem</title>
       <link>https://rewinddynamics.com/insight-attention-isr</link>
       <guid isPermaLink="true">https://rewinddynamics.com/insight-attention-isr</guid>
-      <description>Surveillance rarely fails for lack of sensors — it fails for lack of attention. Rewind Dynamics on the vigilance problem, why autonomy inverts the ISR workflow, learning what normal looks like, and why false-alarm rate matters more than raw detection performance.</description>
+      <description>Cameras are inexpensive and can be placed almost anywhere. The limit on surveillance is the number of people available to look at what they produce.</description>
       <category>Perspective</category>
       <pubDate>Tue, 24 Jun 2025 09:00:00 +0530</pubDate>
     </item>
@@ -100,7 +100,7 @@
       <title>Expanding our engineering facility</title>
       <link>https://rewinddynamics.com/news-facility</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-facility</guid>
-      <description>More space, better test infrastructure and room to grow the team — an update on Rewind Dynamics' expanded engineering facility and why keeping the understanding in-house matters.</description>
+      <description>We have expanded our engineering facility, with more space and better test infrastructure.</description>
       <category>Company</category>
       <pubDate>Wed, 14 Feb 2024 09:00:00 +0530</pubDate>
     </item>
@@ -108,7 +108,7 @@
       <title>Autonomy, with a human always in command</title>
       <link>https://rewinddynamics.com/news-human-in-command</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-human-in-command</guid>
-      <description>Autonomy is powerful precisely because it acts on its own — which is exactly why a person must stay in command. How Rewind Dynamics designs for human oversight, safety and accountability in responsible autonomy.</description>
+      <description>Our position on responsible autonomy, and why a person must stay in command.</description>
       <category>Perspective</category>
       <pubDate>Thu, 24 Nov 2022 09:00:00 +0530</pubDate>
     </item>
@@ -116,7 +116,7 @@
       <title>Commencing development of our first unmanned aerial system</title>
       <link>https://rewinddynamics.com/news-uav-development</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-uav-development</guid>
-      <description>A milestone for the team: Rewind Dynamics has begun focused development on its first autonomous unmanned aerial system (UAV) — part of our simulation-first, human-in-command approach to defence autonomy.</description>
+      <description>We have begun development of our first autonomous unmanned aerial system.</description>
       <category>Programme</category>
       <pubDate>Mon, 16 May 2022 09:00:00 +0530</pubDate>
     </item>
@@ -124,7 +124,7 @@
       <title>Edge AI: why the intelligence has to live on the platform</title>
       <link>https://rewinddynamics.com/news-edge-ai</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-edge-ai</guid>
-      <description>For defence autonomy, running AI on the device rather than in the cloud isn't an optimisation — it's a requirement. How Rewind Dynamics thinks about edge intelligence, resilience and staying effective without a constant link.</description>
+      <description>Why our systems process data on the platform and do not depend on the cloud.</description>
       <category>Perspective</category>
       <pubDate>Thu, 30 Sep 2021 09:00:00 +0530</pubDate>
     </item>
@@ -132,7 +132,7 @@
       <title>Building the founding engineering team</title>
       <link>https://rewinddynamics.com/news-building-team</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-building-team</guid>
-      <description>Great autonomy comes from great engineers. An update on the founding team we're assembling at Rewind Dynamics and the disciplines — autonomy, perception, robotics, embedded systems — we're hiring for.</description>
+      <description>An update on the team and the disciplines we are recruiting for.</description>
       <category>Company</category>
       <pubDate>Mon, 22 Mar 2021 09:00:00 +0530</pubDate>
     </item>
@@ -140,7 +140,7 @@
       <title>The case for trustworthy autonomy in defence</title>
       <link>https://rewinddynamics.com/news-indigenous-autonomy</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-indigenous-autonomy</guid>
-      <description>Trustworthy autonomy is not a luxury — it is fast becoming a requirement. Our view on why defence forces should be able to inspect, adapt and own the autonomous systems they depend on, rather than treat them as sealed black boxes.</description>
+      <description>Our view on why defence forces should be able to understand and own the autonomous systems they depend on.</description>
       <category>Perspective</category>
       <pubDate>Tue, 18 Aug 2020 09:00:00 +0530</pubDate>
     </item>
@@ -148,7 +148,7 @@
       <title>Rewind Dynamics is founded</title>
       <link>https://rewinddynamics.com/news-founding</link>
       <guid isPermaLink="true">https://rewinddynamics.com/news-founding</guid>
-      <description>In 2020, Rewind Dynamics was founded to design and build autonomous systems — unmanned aerial, precision-guided and tactical — for defence and military needs. Why we started, and what we set out to build.</description>
+      <description>Rewind Dynamics has been founded to design and build autonomous systems for defence.</description>
       <category>Company</category>
       <pubDate>Sun, 26 Jan 2020 09:00:00 +0530</pubDate>
     </item>

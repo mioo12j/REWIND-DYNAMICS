@@ -5,12 +5,12 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 BASE="https://rewinddynamics.com/"; LASTMOD="2026-08-30"
 # Pages whose main content changed after LASTMOD. Only list real content changes:
 # crawlers stop trusting lastmod when it moves without one.
-UPDATED=dict.fromkeys("""index capabilities technology insights investors news-first-mission newsroom site-map about artificial-intelligence machine-learning computer-vision synthetic-data ai-assurance explainable-ai human-machine-teaming mission-software insight-ai-automation-autonomy insight-evaluating-ai-claims""".split(), "2026-12-22")
+UPDATED=dict.fromkeys((f[:-5] for f in glob.glob("*.html")), "2026-12-23")
 
 PRIORITY=[
  (r'^index\.html$', 1.0, 'weekly'),
  (r'^(systems|capabilities|applications|investors)\.html$', 0.9, 'monthly'),
- (r'^(uav|humanoid|tactical|isr|force-protection|counter-uas)\.html$', 0.9, 'monthly'),
+ (r'^(uav|tactical|isr|force-protection|counter-uas)\.html$', 0.9, 'monthly'),
  (r'^(artificial-intelligence)\.html$', 0.9, 'monthly'),
  (r'^(machine-learning|computer-vision|synthetic-data|ai-assurance|explainable-ai|human-machine-teaming|mission-software)\.html$', 0.8, 'monthly'),
  (r'^(about|technology|research|careers|contact)\.html$', 0.8, 'monthly'),

@@ -1,6 +1,6 @@
 # Rewind Dynamics — Website
 
-A fast, dark, animated marketing website for **Rewind Dynamics** — a global
+The website for **Rewind Dynamics** — a global
 defence-technology company (established **26 January 2020**, a global company) developing autonomous systems: unmanned aerial (UAV), precision-guided and tactical
 platforms for governments and armed forces worldwide. Everything is
 currently under **active research & development**; the first real-world mission
@@ -43,9 +43,6 @@ Careers · Contact · FAQ · Press · Glossary · Privacy · 404.
   pages on disk, so it can never drift out of sync.
 - `tools/build_pages.py` — page and article generator (shared head, nav,
   footer and section components). The footer is copied from `index.html`.
-- `python3 tools/pages_ai.py` — content and output of the Artificial Intelligence
-  section plus its two articles. Edit copy here, not in the generated HTML.
-- `python3 tools/gen_art.py` — schematic SVG illustrations in `assets/img/art/`.
 - `python3 tools/gen_search.py`, `gen_llms.py` — search index and `llms-full.txt`.
   Run both, plus `gen_sitemap.py`, after changing any page.
 
@@ -107,13 +104,14 @@ Static site — pick whichever is easiest:
 
 ## Brand & design
 
-- **Logo:** crisp SVG (`assets/img/logo-mark.svg`) — metallic "R" monogram with a
-  motion chevron and electric-blue streak. `favicon.svg` is the tab icon;
-  `og.png` is the social share card.
-- **Type:** Chakra Petch (display), Space Grotesk (body), JetBrains Mono (labels).
-- **Palette:** near-black `#06080C` + electric-blue `#2F7BFF`.
-- **Motion:** preloader + curtain wipe, scroll reveals, hero canvas mesh, an
-  orbital brand emblem, radar/schematic SVGs — all respect `prefers-reduced-motion`.
+- **Logo:** `assets/img/logo-ink.svg` on light backgrounds, `watermark.svg` on
+  dark. `favicon.svg` is the tab icon; `og.png` is the social share card.
+- **Type:** Libre Franklin throughout.
+- **Palette:** ink `#15191b` on white, dark `#171c1d`, olive `#3c4f35`.
+- **Imagery:** `nm-*.webp` are crops of real Copernicus Sentinel-2 scenes of New
+  Mexico, October 2025. Keep the "Contains modified Copernicus Sentinel data" credit.
+- **Style:** sentence case, plain descriptive headings, no animation, no icons
+  or decorative graphics. Use real photographs or nothing.
 - **CSS variables** live at the top of `assets/css/styles.css`.
 
 ### To finish setting up
@@ -125,23 +123,6 @@ Static site — pick whichever is easiest:
 *Autonomous systems for defence. Global — since 2020.*
 
 ---
-
-## Measured performance
-
-Served locally, fonts unavailable (worst case), 1350×940 viewport:
-
-| Metric | index.html | glossary.html | Google "good" |
-|---|---|---|---|
-| First Contentful Paint | 236 ms | 192 ms | < 1800 ms |
-| Largest Contentful Paint | 232 ms | 188 ms | < 2500 ms |
-| Cumulative Layout Shift | **0** | **0** | < 0.1 |
-| DOMContentLoaded | 100 ms | 85 ms | — |
-| Requests / transfer | 7 / 72 KB | 7 / 72 KB | — |
-
-How it stays fast: no framework and no build step; one 48 KB stylesheet and
-20 KB of vanilla JS loaded with `defer`; web fonts preloaded and swapped in
-without blocking first paint; every `<img>` carries intrinsic dimensions so
-nothing shifts while loading, with lazy loading below the fold.
 
 ## Machine-readable surface
 
