@@ -230,8 +230,8 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223c">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223c">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223d">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223d">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -289,7 +289,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223c" defer></script>
+<script src="assets/js/app.js?v=20261223d" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>
@@ -343,8 +343,8 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223c">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223c">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223d">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223d">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -428,7 +428,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223c" defer></script>
+<script src="assets/js/app.js?v=20261223d" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>

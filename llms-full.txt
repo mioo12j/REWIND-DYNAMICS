@@ -46,6 +46,12 @@ Under human command
 Our systems are designed to keep a person in command of consequential decisions, and to record what they do so that it can be reviewed.
 We work only with lawful customers and assess end use and end users before any engagement. All systems are in research and development, and none has been fielded.
 Responsible autonomy, human rights and security and compliance
+One route, forty runs
+The wind is different in every run, so the result is too. Drag the timeline to rewind to any moment, or drag the terrain to turn it.
+Pause
+Next run
+Illustration only. The terrain is real, with heights drawn at about twice their true scale. The routes and wind are invented and do not show a real flight or the performance of our systems. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
+How we use simulation
 News
 5 August 2026Preparing for our first mission test
 18 June 2026Why the tactical edge belongs to autonomy
@@ -3092,6 +3098,12 @@ Every sensor has conditions in which it performs poorly. Sensor fusion combines 
 The principle
 A second sensor of the same kind has the same blind spots as the first. A different kind of sensor covers conditions the first cannot.
 The small uncrewed aircraft problem illustrates it well, because it defeats each modality in a different way. This is why several sensor types are combined.
+One place, two sources
+An image shows what is on the ground but not how high it is. Elevation data shows the shape of the ground but not what covers it. Together they show both.
+Image
+Elevation
+Combined
+Illustration using public satellite data, not output from our sensors or software. Heights are drawn at about twice their true scale. Drag the terrain to turn it. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
 Sensor comparison
 Four sensing methods, with the main strengths and limits of each. This information is documented in the open literature.
 Radar
@@ -3163,6 +3175,11 @@ We test in simulation before moving to hardware. It is faster and safer than fie
 Method
 A single field test can take a day to set up. In simulation the same scenario can be run thousands of times with every variable controlled.
 That does not make simulation a substitute for reality: it makes it the filter. By the time something reaches hardware, the obvious failures are gone, and only the tests that need physical hardware remain.
+Repeat, compare, rewind
+One planned route, flown forty times in software with a different wind each time. Drag the timeline to go back to any moment and see where the runs separate.
+Pause
+Next run
+Illustration only. The terrain is real, with heights drawn at about twice their true scale. The routes and wind are invented and do not show a real flight or the performance of our systems. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
 The development cycle
 Every run, simulated or physical, is recorded, replayed and assessed. The company name refers to this process.
 SimulateRun the scenario in software, as many times and as many ways as needed.

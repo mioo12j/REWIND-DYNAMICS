@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223c">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223d">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/sensor-fusion">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -98,6 +98,22 @@
         <p class="lead">A second sensor of the same kind has the same blind spots as the first. A different kind of sensor covers conditions the first cannot.</p>
         <p>The small uncrewed aircraft problem illustrates it well, because it defeats each modality in a different way. This is why several sensor types are combined.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="terrain" data-terrain="layers">
+    <div class="container two">
+      <h2 class="big big--sub">One place, two sources</h2>
+      <div><p>An image shows what is on the ground but not how high it is. Elevation data shows the shape of the ground but not what covers it. Together they show both.</p></div>
+    </div>
+    <div class="terrain__view"><img src="assets/img/terrain-layers.webp" alt="Model of mountains in northern New Mexico combining a satellite image with elevation contours" width="1600" height="820" loading="lazy"><canvas aria-hidden="true"></canvas></div>
+    <div class="container">
+      <div class="terrain__bar" role="group" aria-label="Choose a source">
+        <button class="btn btn--line" type="button" data-layer="1" aria-pressed="true">Image</button>
+        <button class="btn btn--line" type="button" data-layer="2" aria-pressed="false">Elevation</button>
+        <button class="btn btn--line" type="button" data-layer="3" aria-pressed="false">Combined</button>
+      </div>
+      <p class="terrain__note">Illustration using public satellite data, not output from our sensors or software. Heights are drawn at about twice their true scale. Drag the terrain to turn it. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
     </div>
   </section>
 
@@ -220,7 +236,8 @@
   </div>
 </footer>
 
-<script src="assets/js/app.js?v=20261223c"></script>
+<script src="assets/js/app.js?v=20261223d"></script>
+<script src="assets/js/terrain.js?v=20261223d"></script>
 <script src="assets/js/form.js"></script>
 </body>
 </html>
