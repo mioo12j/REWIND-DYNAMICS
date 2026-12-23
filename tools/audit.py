@@ -115,7 +115,7 @@ ids = {f: set(re.findall(r'\sid="([^"]+)"', docs[f])) for f in pages}
 for f in pages:
     for href in re.findall(r'href="([^"]+)"', docs[f]):
         if href.startswith(("http", "mailto:", "tel:", "data:")): continue
-        tgt, _, frag = href.partition("#")
+        tgt, _, frag = href.partition("#"); tgt = tgt.partition("?")[0]
         if tgt.startswith("assets/"):
             if not os.path.exists(tgt): err(f, f"missing asset {tgt}")
             continue
@@ -130,10 +130,10 @@ for f in pages:
         if not os.path.exists(tgt): err(f, f"missing file {tgt}")
     for src in re.findall(r'<(?:img|script)[^>]+src="([^"]+)"', docs[f]):
         if src.startswith(("http", "data:")): continue
-        if not os.path.exists(src): err(f, f"missing src {src}")
+        if not os.path.exists(src.partition("?")[0]): err(f, f"missing src {src}")
     for hr in re.findall(r'<link[^>]+href="([^"]+)"', docs[f]):
         if hr.startswith(("http", "data:")): continue
-        if not os.path.exists(hr): err(f, f"missing linked file {hr}")
+        if not os.path.exists(hr.partition("?")[0]): err(f, f"missing linked file {hr}")
 
 # ---------------------------------------------------------------- sitemap
 sm = open("sitemap.xml", encoding="utf-8").read()
