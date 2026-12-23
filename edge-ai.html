@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223b">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/edge-ai">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -41,7 +41,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://rewinddynamics.com/#website", "name": "Rewind Dynamics", "alternateName": "Rewind Dynamics — Autonomous Systems for Defence", "url": "https://rewinddynamics.com/", "inLanguage": "en", "publisher": {"@id": "https://rewinddynamics.com/#organization"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is edge AI?", "acceptedAnswer": {"@type": "Answer", "text": "Edge AI means running artificial intelligence on the platform itself, the aircraft or device, without sending data to a remote server. Defence systems need it because an adversary will try to jam the communications link that a cloud service depends on."}}, {"@type": "Question", "name": "Why can't defence autonomy rely on the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "Four reasons, in order of severity: availability, because links are jammed, saturated or out of range; latency, because a control loop that waits for a network round trip is too slow to react; bandwidth, because raw sensor data is enormous and often impossible to send; and exposure, because every byte leaving the platform is a byte an adversary can intercept."}}, {"@type": "Question", "name": "What is the hard part of running AI at the edge?", "acceptedAnswer": {"@type": "Answer", "text": "Making capable intelligence fit. Onboard compute is bounded by weight, heat and power, and those are linked: more capable compute is heavier, draws more current and reduces endurance, and produces heat that must be removed. Every watt spent thinking is a watt not spent moving, and on a small platform that trade is brutal and constant."}}, {"@type": "Question", "name": "Why does determinism matter more than peak speed?", "acceptedAnswer": {"@type": "Answer", "text": "In a real system, perception, navigation, control and communications all compete for the same processor at once. What matters is not the best-case speed when nothing else is running, but whether the control loop still completes on schedule when everything runs together and the hardware is hot. A system that is usually fast and occasionally late is, for control purposes, unreliable."}}]}</script>
 </head>
-<body>
+<body class="has-hero">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -80,7 +80,8 @@
 
 <main class="page-wrap" id="main">
 
-  <section class="phero">
+  <section class="phero phero--img">
+    <img class="media" src="assets/img/foothills.webp" alt="" width="1920" height="1080" fetchpriority="high">
     <div class="container phero__in">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="capabilities">Capabilities</a><span class="sep">/</span><span>Edge AI</span></nav>
       <h1>Edge AI</h1>
@@ -145,7 +146,7 @@
 
   <section class="section--tight">
     <div class="container">
-      <p class="muted" style="max-width:70ch">Everything described here is under <strong>active research and development</strong>. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for <a href="news-first-mission">December 2026</a>. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: <a href="contact">get in touch</a>.</p>
+      <p class="muted" style="max-width:70ch">Everything described here is under <strong>active research and development</strong>. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for <a href="news-first-mission">April 2027</a>. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: <a href="contact">get in touch</a>.</p>
     </div>
   </section>
 
@@ -195,6 +196,7 @@
       <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
       <div class="footer__col"><h4>Contact</h4><a href="contact">Contact us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
     </div>
+    <p class="footer__credit">Landscape images are renderings of New Mexico terrain. They contain modified Copernicus Sentinel data (2025) and were produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
     <div class="footer__bar">
       <span>© <span data-year>2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
       <div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
@@ -202,7 +204,7 @@
   </div>
 </footer>
 
-<script src="assets/js/app.js?v=20261223" defer></script>
+<script src="assets/js/app.js?v=20261223b" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>

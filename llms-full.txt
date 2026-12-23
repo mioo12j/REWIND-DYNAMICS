@@ -11,16 +11,16 @@ Autonomous systems for defence
 Rewind Dynamics develops unmanned aerial systems, precision guidance and tactical platforms for governments and armed forces.
 View our systems
 What we do
-We develop the software and engineering that allow an unmanned system to sense its surroundings, navigate and carry out a task with limited supervision.
-The same autonomy software is used across all of our platforms. It runs on board, so a system can continue to operate when GPS or communications are degraded. A human operator sets the limits, approves consequential actions and can intervene at any time.
-Systems
+We develop the software and engineering that allow an unmanned system to sense its surroundings, navigate without GPS and carry out a task, with a person in command.
 Unmanned aerial systems
 Aircraft for intelligence, surveillance, reconnaissance and force protection.
+Learn more about unmanned aerial systems
 Precision guidance
 Navigation, seeker and decision software for guided systems.
+Learn more about precision guidance
 Tactical miniature systems
 Compact systems that can be carried and operated by a dismounted team.
-All systems are in research and development. None has been fielded. More about our systems
+Learn more about tactical miniature systems
 Capabilities
 Autonomy
 Onboard planning, decision-making and control.
@@ -33,17 +33,26 @@ Real-time processing within limited size, weight and power.
 Systems engineering
 Hardware and software integration, verification and test.
 All capabilities
-Rio Grande and Taos Plateau, New Mexico. Images on this page contain modified Copernicus Sentinel data (2025).
-Responsible use
-We work only with lawful customers and assess end use and end users before any engagement. Our systems are designed to keep a person in command of consequential decisions, and to record what they do so that it can be reviewed.
+Every run is recorded, replayed and assessed. It is how we develop, and where our name comes from.
+Simulate
+New behaviour is tried in software, where a scenario can be repeated as often as needed.
+Test
+What works in simulation moves to hardware. Our first real-world mission test is planned for April 2027.
+Rewind
+The recording is played back to establish what happened and why.
+Improve
+The result goes into the next version, and the cycle starts again.
+Under human command
+Our systems are designed to keep a person in command of consequential decisions, and to record what they do so that it can be reviewed.
+We work only with lawful customers and assess end use and end users before any engagement. All systems are in research and development, and none has been fielded.
 Responsible autonomy, human rights and security and compliance
 News
 5 August 2026Preparing for our first mission test
 18 June 2026Why the tactical edge belongs to autonomy
 9 April 2025Opening our precision-guidance programme
 Newsroom and insights
-Contact
-For programme, partnership and supplier enquiries, write to info@rewinddynamics.com or use the contact form. Information is also available for partners, investors and applicants.
+Work with us
+Contact usPartnersInvestorsCareers
 
 ======================================================================
 URL: https://rewinddynamics.com/about
@@ -52,13 +61,12 @@ About Rewind Dynamics | Global Defence Autonomy Company
 
 Home/Company
 About Rewind Dynamics
-Rewind Dynamics is a small engineering company developing autonomous systems for governments and armed forces. Our first real-world mission test is planned for December 2026.
-Rio Grande and Taos Plateau, New Mexico. Contains modified Copernicus Sentinel data (2025).
+Rewind Dynamics is a small engineering company developing autonomous systems for governments and armed forces. Our first real-world mission test is planned for April 2027.
 Background
 Autonomous systems are becoming important to defence around the world. We think the forces that rely on them should be able to understand and own them, and we started Rewind Dynamics to help build that capability.
 Our focus is the autonomy itself: the software and engineering that let a machine sense its surroundings, make decisions and move on its own. We're applying that to autonomous bodies: unmanned aerial, precision-guided and tactical platforms.
 Our name reflects how we intend to work. We record each test, rewind it, understand what happened, and use that to make the next version better. Progress in autonomy comes from disciplined iteration.
-We've been at this since 2020, building the foundations deliberately: the autonomy, the team and the engineering. Our priority has been getting the fundamentals right rather than rushing to announce finished products.
+We've been at this since 2020, building the foundations deliberately: the autonomy, the team and the engineering. We have concentrated on the fundamentals before announcing finished products.
 Mission
 Reducing risk to people
 To develop autonomous systems that can take on tasks which are dull, repetitive or dangerous, so that people can stay at a safer distance.
@@ -96,9 +104,9 @@ Opened a dedicated programme in precision guidance.
 Now
 Active R&D
 All three families are under active research and development. Nothing has been fielded yet: we are proving the fundamentals first.
-Dec 2026
+Apr 2027
 First mission test
-Our first real-world, end-to-end mission test is planned for December 2026.
+Our first real-world, end-to-end mission test is planned for April 2027.
 Get in touch
 See our open roles, or contact us about a programme or partnership.
 View careers
@@ -115,7 +123,7 @@ Founded26 January 2020
 HeadquartersGlobal operations
 SectorDefence autonomy & robotics
 StageR&D · actively raising
-MilestoneFirst mission test: Dec 2026
+MilestoneFirst mission test: Apr 2027
 Generalinfo@rewinddynamics.com
 Presspress@rewinddynamics.com
 Governance and policies
@@ -123,7 +131,7 @@ How decisions are made, what we will and will not build, and the standards we ap
 Capability statement
 Company data, core competencies, differentiators and compliance posture: the one page procurement teams ask for.
 Company timeline
-Every milestone from founding in 2020 to the mission test planned for December 2026.
+Every milestone from founding in 2020 to the mission test planned for April 2027.
 Locations
 Our engineering facility, and how we work with users worldwide.
 Governance
@@ -157,10 +165,10 @@ Accessibility
 This website should be usable by everyone, including people using only a keyboard, a screen reader or magnification. This page describes what we have done and what is still outstanding.
 Our aim
 We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at Level AA. We have built and tested the site against those criteria, but have not commissioned a formal audit or certification.
-The site uses no animation, and all of its content is readable without JavaScript.
+Pages use animation and background video. Both are switched off when your device asks for reduced motion, the video has a pause button, and all content is readable without JavaScript.
 Measures on this site
 Reduced motion is respected
-The site has no animation or autoplaying media.
+Animation and background video are switched off when your browser or operating system asks for reduced motion. The homepage video also has a pause button.
 Keyboard navigable
 Every interactive element can be reached and operated with a keyboard, and a skip-to-content link is the first thing focused on each page.
 Semantic structure
@@ -261,7 +269,6 @@ Applications | Where Our Autonomy Is Used | Rewind Dynamics
 Home/Applications
 Applications
 Our platforms are intended for tasks that are repetitive, dangerous or difficult for a small team to sustain.
-Badlands in the Chama basin, New Mexico. Contains modified Copernicus Sentinel data (2025).
 Our approach
 We start from a task where a person is exposed to risk, or where there are too few people to do the work, and assess whether autonomy would improve it.
 Every application below shares the same underlying core: autonomy, perception, edge intelligence and dependable engineering. That is deliberate. Improving the core improves every application at once, which is why we invest there.
@@ -284,7 +291,7 @@ Works without a link
 Useful without a constant communications link back.
 Human decision
 The system reports and recommends; a person judges and acts.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Our systems
 The three platform families these applications run on.
@@ -471,7 +478,7 @@ Explaining itself
 Recording enough about a decision that it can be reconstructed and understood afterwards.
 Real-time budgets
 Every decision competes for the same limited onboard compute, and the loop cannot be allowed to slow down.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Perception
 How the system builds its picture of the surroundings.
@@ -502,7 +509,6 @@ Capabilities | Autonomy, Perception & Edge AI | Rewind Dynamics
 Home/Capabilities
 Capabilities
 Autonomy draws on several engineering fields. These are the ones we work in. The technology page gives a general explanation.
-Rio Grande and Taos Plateau, New Mexico. Contains modified Copernicus Sentinel data (2025).
 Autonomy
 How a system plans a task, adapts to change and controls its movement with limited human input. This is the core of our work.
 PlanningWorking out routes and actions, and adjusting them as the situation changes.
@@ -615,7 +621,7 @@ Established26 January 2020
 HeadquartersGlobal operations
 OwnershipPrivate, actively raising
 StageResearch & development
-MilestoneFirst mission test: Dec 2026
+MilestoneFirst mission test: Apr 2027
 CustomersGovernments and armed forces
 Generalinfo@rewinddynamics.com
 Core competencies
@@ -881,7 +887,7 @@ DifficultySmall, low, slow, cluttered
 Multiple targetsMust handle more than one at a time
 ResponseDecided and directed by a person
 StageResearch & development
-Our work in this area concerns detection, tracking and identification: building an accurate picture so that people can decide what to do. Decisions about response rest with the human commanders responsible for them, in line with our responsible autonomy commitments. Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Our work in this area concerns detection, tracking and identification: building an accurate picture so that people can decide what to do. Decisions about response rest with the human commanders responsible for them, in line with our responsible autonomy commitments. Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Force protection
 The broader early-warning task counter-UAS sits within.
@@ -937,7 +943,7 @@ Lower exposure
 Less data leaving the platform means a smaller attack surface.
 Efficient use of bandwidth
 Send conclusions, not raw video.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Perception
 The workload that consumes most of the onboard compute budget.
@@ -1082,7 +1088,7 @@ Rewind Dynamics is a defence-technology company that designs and develops autono
 When was the company founded?
 Rewind Dynamics was founded on 26 January 2020.
 What stage are you at? Have your systems been tested or fielded?
-We are a research-and-development company. Our systems are under active development and have not been fielded or tested in the real world yet. Our first end-to-end mission test is planned for December 2026.
+We are a research-and-development company. Our systems are under active development and have not been fielded or tested in the real world yet. Our first end-to-end mission test is planned for April 2027.
 What systems are you building?
 Three families that share a common autonomy core: unmanned aerial systems (UAVs) for surveillance and force protection; precision guidance for accurate, accountable effects; and tactical miniature systems for close-range, dismounted use.
 Do you work internationally?
@@ -1137,7 +1143,7 @@ Low logistics burden
 It cannot demand more support than the watch it replaces.
 Predictable behaviour
 The team must know what the system will and will not do.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 ISR
 The closely related problem of persistent observation and reporting.
@@ -1538,7 +1544,7 @@ The uncomfortable part
 There is a version of this argument that becomes triumphalism about software eating defence. We would resist that. Hardware still decides what is physically possible; an autonomy stack cannot give an aircraft endurance it does not have. Systems engineering, ruggedness and manufacturing remain hard, and are where most promising prototypes die.
 The honest claim is narrower: the marginal advantage has moved. Between two competent platforms, the one that thinks better wins, and thinking is improvable in a way that airframes are not.
 Where we sit
-Rewind Dynamics was founded in 2020 on this thesis, and we have spent the years since building the core rather than rushing a product to market. Our systems remain in research and development; our first end-to-end mission test is planned for December 2026. We would rather state that plainly than imply more.
+Rewind Dynamics was founded in 2020 on this thesis, and we have spent the years since building the core rather than rushing a product to market. Our systems remain in research and development; our first end-to-end mission test is planned for April 2027. We would rather state that plainly than imply more.
 If the thesis is right, the next decade of defence capability will be decided by organisations that treat autonomy as something to own and improve continuously, not as a feature to purchase once. That is the bet we are making.
 — Rewind Dynamics · Perspective
 Back to Insights
@@ -1873,7 +1879,7 @@ Defence spending on autonomy and uncrewed systems is increasing worldwide.
 Early, foundational
 We are building the common software before scaling the platforms that use it.
 First mission test
-Our first real-world mission test is planned for December 2026.
+Our first real-world mission test is planned for April 2027.
 Use of capital
 Investment will fund the step from development and simulation to testing in the field.
 Engineering talentGrowing the team across autonomy, perception, robotics and embedded systems.
@@ -1885,7 +1891,7 @@ CompanyRewind Dynamics · Est. 2020
 BasedGlobal operations
 SectorDefence autonomy & robotics
 StageR&D · actively raising
-MilestoneFirst mission test: Dec 2026
+MilestoneFirst mission test: Apr 2027
 Contactinvestors@rewinddynamics.com
 Why Rewind Dynamics
 Focused
@@ -1936,7 +1942,7 @@ Bandwidth discipline
 There is rarely enough link to send everything, so the system must decide what is worth sending.
 Auditability
 Anything that informs a decision has to be reviewable afterwards.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Unmanned aerial systems
 The platform family most directly aimed at ISR.
@@ -1958,7 +1964,7 @@ A surveillance system that raises the alarm without cause trains its operators t
 What is persistent surveillance?
 Persistent surveillance is sustained observation of an area over long periods, at a cost that makes continuous coverage realistic. It is fundamentally an endurance and attention problem before it is a sensing problem: the limiting factor was rarely how long something could stay aloft, but how much human attention its output consumed.
 Does Rewind Dynamics field ISR systems today?
-No. All our work is at research-and-development stage, framed conceptually, with no specifications or performance figures published. Our first end-to-end real-world mission test is planned for December 2026.
+No. All our work is at research-and-development stage, framed conceptually, with no specifications or performance figures published. Our first end-to-end real-world mission test is planned for April 2027.
 
 ======================================================================
 URL: https://rewinddynamics.com/locations
@@ -2158,7 +2164,7 @@ Compute cost
 Vision-based navigation is expensive, and it competes with perception for the same hardware.
 Detecting navigation errors
 Recognising that the estimate has degraded past usefulness, and saying so, is a feature, not a failure.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Perception
 The vision stack that navigation draws on.
@@ -2267,12 +2273,13 @@ Preparing for our first mission test | Rewind Dynamics
 Home/Newsroom/Article
 Programme5 August 2026
 Preparing for our first mission test
-Our work so far has been in development and simulation. In December 2026 we plan to carry out our first real-world mission test.
+Our work so far has been in development and simulation. In April 2027 we plan to carry out our first real-world mission test.
+Updated 23 December 2026: the test was first planned for December 2026 and is now planned for April 2027.
 We want to be plain about where we are. In six years, Rewind Dynamics has not fielded, deployed or proven an autonomous system in the real world. Everything we have built so far lives in development and in simulation. That has been deliberate.
 Why we've taken our time
 Autonomy for defence is not a place to cut corners. We have spent our time on the fundamentals (the autonomy core, perception and the systems engineering underneath) and proving behaviour in software, where a difficult scenario can be repeated a thousand times at no risk. We would rather earn confidence slowly than claim it early.
 What the first mission test is
-This December, for the first time, we plan to take that work out of simulation and into a first end-to-end mission test: an autonomous system attempting a representative task in the real world, start to finish, under our supervision.
+In April 2027, for the first time, we plan to take that work out of simulation and into a first end-to-end mission test: an autonomous system attempting a representative task in the real world, start to finish, under our supervision.
 We're calling it what it is: a test. The point is not a polished demonstration; it is to find out what holds up outside the model and what doesn't. Some of it will work. Some of it will send us back to the bench. Both are the job.
 We don't test to prove we're right. We test to find out where we're wrong, while it's still cheap to fix.
 How we'll go about it
@@ -2490,7 +2497,7 @@ Partners
 We work with defence programmes, evaluators, integrators, suppliers and research institutions worldwide.
 Our position
 Our autonomy software is modular. It is designed to work with existing platforms, sensors and command systems.
-That makes us a natural partner rather than a competitor to most of the defence supply chain. If you build airframes, sensors, radios or ground systems, our work is meant to make yours more capable, not to lock anyone into a closed stack.
+We therefore complement most of the defence supply chain and rarely compete with it. If you build airframes, sensors, radios or ground systems, our work is meant to make yours more capable, not to lock anyone into a closed stack.
 Types of partnership
 Defence programmes and evaluators
 Armed forces, procurement bodies and evaluation teams assessing autonomous capability. We share technical detail privately, under appropriate terms, and welcome structured evaluation.
@@ -2569,7 +2576,7 @@ Reported confidence
 Reporting uncertainty properly is more useful than a confident guess.
 Consistency over time
 Stable tracking matters more than a perfect single frame.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Edge AI
 Why processing runs on the platform.
@@ -2683,11 +2690,11 @@ Defence autonomy
 Autonomous systems & robotics.
 Stage
 R&D
-First mission test planned Dec 2026.
+First mission test planned Apr 2027.
 About Rewind Dynamics
 Short: Rewind Dynamics is a defence technology company developing autonomous systems.
 Long: Rewind Dynamics is a defence-technology company founded in 2020. It designs and develops autonomous systems (unmanned aerial, precision-guided and tactical platforms) for defence and military applications, built on a common core of autonomy, perception and dependable systems engineering. Its systems are under active research and development, with a first real-world mission test planned for
-December 2026.
+April 2027.
 Media Contact
 press@rewinddynamics.com
 We aim to respond to press enquiries promptly.
@@ -2704,7 +2711,7 @@ Founded26 January 2020
 HeadquartersGlobal operations
 FocusAutonomous systems for defence
 SystemsUnmanned aerial · Precision guidance · Tactical
-StageActive R&D · first mission test planned Dec 2026
+StageActive R&D · first mission test planned Apr 2027
 Websiterewinddynamics.com
 Media enquiries
 Get in touch
@@ -2818,7 +2825,7 @@ Recorded failures
 A run that went wrong is more valuable than one that went right, and it is kept.
 Open to review
 Evaluators are welcome to examine our approach under appropriate terms.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Systems engineering
 The engineering discipline quality assurance sits on top of.
@@ -2894,7 +2901,7 @@ Human in command
 People set the rules and stay responsible; machines carry out tasks.
 Restraint on detail
 We share the idea, not the sensitive specifics. Serious talk happens privately.
-Everything on this page describes research directions and concepts under active study at Rewind Dynamics. Nothing here is a product, specification, or claim of a fielded capability. All systems remain in research and development; our first real-world mission test is planned for December 2026.
+Everything on this page describes research directions and concepts under active study at Rewind Dynamics. Nothing here is a product, specification, or claim of a fielded capability. All systems remain in research and development; our first real-world mission test is planned for April 2027.
 Get in touch
 Detail is shared privately with partners and evaluators, under appropriate terms.
 Contact us
@@ -3110,7 +3117,7 @@ Development
 Primary environmentSimulation
 HardwareOnce software is sound
 Every runRecorded and reviewable
-First mission testPlanned December 2026
+First mission testPlanned April 2027
 StageResearch & development
 What we test
 We concentrate on faults and unusual conditions, where problems are most likely.
@@ -3126,10 +3133,10 @@ Repeatability
 Whether the same input reliably produces the same behaviour.
 Hand-off
 Transferring control between autonomy and operator without confusion.
-Our systems have not been fielded. Everything to date has lived in development and simulation; our first end-to-end real-world mission test is planned for December 2026.
+Our systems have not been fielded. Everything to date has lived in development and simulation; our first end-to-end real-world mission test is planned for April 2027.
 Related pages
 First mission test
-What our December 2026 milestone involves and why it matters.
+What our April 2027 milestone involves and why it matters.
 Systems engineering
 Turning tested software into dependable hardware.
 Responsible autonomy
@@ -3272,7 +3279,7 @@ Cost per unit
 Individual members have to be inexpensive.
 Accountability at scale
 Keeping human command meaningful when the group is large.
-Swarm autonomy is a concept-level research direction at Rewind Dynamics, described here at a high level by design. Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Swarm autonomy is a concept-level research direction at Rewind Dynamics, described here at a high level by design. Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Research and concepts
 The mother–child nano-drone architecture and our other research directions.
@@ -3376,7 +3383,7 @@ Record everything
 Every run is captured so it can be rewound, reviewed and learned from.
 Modularity
 Clean interfaces so a subsystem can be improved without destabilising the rest.
-Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+Everything described here is under active research and development. Nothing has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Technical detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 Simulation and test
 How we prove behaviour in software before it reaches hardware.
@@ -3397,14 +3404,13 @@ Systems | UAV, Guided & Tactical | Rewind Dynamics
 Home/Systems
 Systems
 We are developing three families of autonomous systems: unmanned aerial, precision-guided and tactical. All three use the same autonomy and perception software.
-Sangre de Cristo Mountains, New Mexico. Contains modified Copernicus Sentinel data (2025).
 Unmanned aerial
 Autonomous aerial systems for surveillance, reconnaissance and force protection.
 Precision guidance
 Navigation, perception and decision software for accurate, accountable effects.
 Tactical miniature
 Compact, man-portable systems for close-range and dismounted use.
-All three families are currently under active research and development: nothing has been fielded, and our first real-world mission test is planned for December 2026. We share the shape of what we're building here; detailed specifications are shared directly with partners, evaluators and the armed forces under appropriate terms, contact us to discuss.
+All three families are currently under active research and development: nothing has been fielded, and our first real-world mission test is planned for April 2027. We share the shape of what we're building here; detailed specifications are shared directly with partners, evaluators and the armed forces under appropriate terms, contact us to discuss.
 Unmanned aerial systems
 Autonomous aircraft for intelligence, surveillance and reconnaissance (ISR) and for force protection, designed to need minimal operator workload.
 Our engineering emphasis is on autonomy that holds up in the field: reliable navigation, useful onboard perception, and graceful behaviour when conditions or communications turn difficult.
@@ -3414,7 +3420,7 @@ Resilient by designSensible behaviour when the link is degraded or the picture i
 Explore unmanned aerial systems
 Precision guidance
 Navigation, perception and decision software for accurate guidance, operating under human authority.
-Guidance is a chain: inertial navigation that cannot be jammed, satellite navigation that bounds its drift, and a terminal seeker that looks at the actual scene rather than trusting coordinates. Our contribution is the software layer across all three.
+Guidance is a chain: inertial navigation that cannot be jammed, satellite navigation that bounds its drift, and a terminal seeker that senses the scene directly. Our contribution is the software layer across all three.
 Coupled INS/GNSS navigationInertial and satellite navigation fused so neither one's weakness becomes the system's.
 Terminal perceptionRecognising the designated aimpoint in poor conditions: a perception problem first.
 Human authorisationNothing selects or engages on its own authority. Abort is always available.
@@ -3463,7 +3469,7 @@ Three families that share one autonomy core: unmanned aerial systems (UAVs) for 
 Why one autonomy core across three families?
 Because the hard part (autonomy, perception, edge intelligence and dependable engineering) is common to all three. With one core, an improvement made for one platform benefits every platform.
 Are any of these systems in service?
-No. All three families are under active research and development. Nothing has been fielded, we publish no specifications or performance figures, and our first end-to-end real-world mission test is planned for December 2026.
+No. All three families are under active research and development. Nothing has been fielded, we publish no specifications or performance figures, and our first end-to-end real-world mission test is planned for April 2027.
 Do your systems replace existing platforms?
 No: they are designed to integrate. The autonomy core is modular and is designed to work with existing platforms, sensors and command systems.
 
@@ -3500,7 +3506,7 @@ Ruggedness
 Small things get dropped, knocked and rained on. Surviving ordinary handling is a hard requirement.
 Simplicity under stress
 The interface has to make sense to someone who is tired, busy and not thinking about your product.
-This system is under active research and development. Nothing described here has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+This system is under active research and development. Nothing described here has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 The tactical edge
 Our view on why small autonomous systems change what a dismounted team can do.
@@ -3530,7 +3536,6 @@ Technology | Our Autonomy Architecture | Rewind Dynamics
 Home/Technology
 Technology
 How our systems work: the control loop they run, the software layers involved and the way we develop and test them.
-Badlands in the Chama basin, New Mexico. Contains modified Copernicus Sentinel data (2025).
 Sense, decide, act
 Every system runs the same loop many times a second. It senses its surroundings, decides what to do and acts.
 Sense
@@ -3627,7 +3632,7 @@ Company timeline
 The main events in the development of Rewind Dynamics.
 Overview
 We have concentrated on architecture, simulation and test before announcing products. Decisions such as onboard processing and human command are expensive to change later.
-So the timeline below is mostly a record of foundations: a position taken, a team assembled, a programme opened, an architecture settled. The milestone that matters most is the one still ahead: our first real-world mission test, planned for December 2026.
+So the timeline below is mostly a record of foundations: a position taken, a team assembled, a programme opened, an architecture settled. The milestone that matters most is the one still ahead: our first real-world mission test, planned for April 2027.
 Milestones
 Founded
 Rewind Dynamics is established with a single objective: build autonomous systems that defence and military users can trust.
@@ -3649,16 +3654,16 @@ The tactical edge thesis
 We set out why small autonomous systems change what a dismounted team can see and do.
 First real-world mission test
 Planned: our first end-to-end mission test, moving from simulation into the physical world.
-Dates reflect company milestones and published positions. Our systems remain in active research and development; nothing has been fielded. The December 2026 mission test is planned, not completed.
+Dates reflect company milestones and published positions. Our systems remain in active research and development; nothing has been fielded. The April 2027 mission test is planned, not completed.
 Related pages
 Newsroom
 Every announcement and perspective in full.
 About the company
 Story, mission and how we work.
 First mission test
-What our December 2026 milestone involves.
+What our April 2027 milestone involves.
 Get in touch
-Our first end-to-end mission test is planned for December 2026.
+Our first end-to-end mission test is planned for April 2027.
 Contact us
 Newsroom
 
@@ -3672,7 +3677,7 @@ Unmanned aerial systems
 We develop autonomous aircraft for intelligence, surveillance and reconnaissance (ISR) and for force protection. The aircraft flies the mission and the operator supervises.
 Overview
 A conventional drone still needs a trained pilot for every aircraft. With onboard autonomy, the aircraft handles the flying and the operator makes the decisions.
-Our emphasis is on the part that is hard: autonomy that holds up when the picture is incomplete. Reliable navigation, useful onboard perception, and sensible behaviour when conditions, weather or communications turn difficult. An aircraft that only works on a clear day with a strong link is not an aircraft you can plan around.
+We concentrate on autonomy that still works when information is incomplete. Reliable navigation, useful onboard perception, and sensible behaviour when conditions, weather or communications turn difficult.
 What it does
 The usefulness of an unmanned aircraft depends largely on its software: how it plans, what it detects and how it responds to a fault.
 Autonomous flight & navigationPlan, fly and adjust a route without a person on the sticks, including where satellite navigation is unreliable.
@@ -3727,7 +3732,7 @@ TransitCoupled INS/GNSS navigation
 On taskOnboard perception and reporting
 Link lossPre-defined lost-link routine
 RecoveryAutonomous return and landing
-This system is under active research and development. Nothing described here has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for December 2026. Detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
+This system is under active research and development. Nothing described here has been fielded, and we do not publish specifications or performance figures. Our first end-to-end mission test is planned for April 2027. Detail is shared directly with partners, evaluators and the armed forces under appropriate terms: get in touch.
 Related pages
 The autonomy core
 The sense–decide–act loop and layered stack every platform runs on.
@@ -3749,4 +3754,4 @@ A defined lost-link routine takes over, chosen before the flight. Depending on t
 What is ISR, and how do UAVs support it?
 ISR stands for intelligence, surveillance and reconnaissance: finding out what is happening somewhere so decisions rest on fact. Autonomous UAVs help because they do not lose attention over long uneventful periods and can report what they find without streaming raw video for review.
 Are Rewind Dynamics UAVs in service?
-No. All our systems are under active research and development. Nothing has been fielded, and our first end-to-end real-world mission test is planned for December 2026.
+No. All our systems are under active research and development. Nothing has been fielded, and our first end-to-end real-world mission test is planned for April 2027.

@@ -31,7 +31,7 @@ Autonomous systems and precision guidance for defence.
 Rewind Dynamics is a defence-technology company building autonomy that
 governments and armed forces can trust — unmanned aerial systems, precision
 guidance and tactical platforms on one shared core. Founded 2020.
-All systems in active R&D; first mission test December 2026.
+All systems in active R&D; first mission test April 2027.
 
 ## Long description (Crunchbase / directories, ~900 chars)
 
@@ -48,7 +48,7 @@ every consequential action; we do not build systems that select and engage on
 their own authority.
 
 The company is at research-and-development stage. Nothing has been fielded, and
-our first end-to-end real-world mission test is planned for December 2026. We
+our first end-to-end real-world mission test is planned for April 2027. We
 work with governments, armed forces, primes and integrators worldwide, subject
 to end-use assessment and export-control screening.
 

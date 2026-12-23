@@ -1,6 +1,6 @@
 # Rewind Dynamics
 
-> Rewind Dynamics is a global defence-technology company established on 26 January 2020. We build autonomous systems and precision guidance for governments and armed forces — unmanned aerial systems (UAV), precision-guided systems and tactical platforms — united by one autonomy core. All systems are under active research and development; our first real-world mission test is planned for December 2026. We are actively raising investment.
+> Rewind Dynamics is a global defence-technology company established on 26 January 2020. We build autonomous systems and precision guidance for governments and armed forces — unmanned aerial systems (UAV), precision-guided systems and tactical platforms — united by one autonomy core. All systems are under active research and development; our first real-world mission test is planned for April 2027. We are actively raising investment.
 
 ## Machine-readable resources
 
@@ -18,7 +18,7 @@
 - Applications: ISR, force protection, counter-UAS, tactical edge support
 - Research: mother-child nano-drone architecture, swarm autonomy
 - Approach: simulation-first, honest after-action assessment, human always in command
-- Status: research and development; nothing fielded; first mission test planned December 2026
+- Status: research and development; nothing fielded; first mission test planned April 2027
 - Contact: info@ / investors@ / careers@ / partnerships@ / press@ / ethics@ / security@ rewinddynamics.com
 
 ## Company & governance
@@ -111,7 +111,7 @@
 - [Building the founding engineering team](https://rewinddynamics.com/news-building-team): Great autonomy comes from great engineers. An update on the founding team we're assembling at Rewind Dynamics and the disciplines — autonomy, perception, robotics, embedded systems — we're…
 - [Edge AI: intelligence on the platform](https://rewinddynamics.com/news-edge-ai): For defence autonomy, running AI on the device rather than in the cloud isn't an optimisation — it's a requirement. How Rewind Dynamics thinks about edge intelligence, resilience and…
 - [Expanding our engineering facility](https://rewinddynamics.com/news-facility): More space, better test infrastructure and room to grow the team — an update on Rewind Dynamics' expanded engineering facility and why keeping the understanding in-house matters.
-- [Preparing for our first mission test](https://rewinddynamics.com/news-first-mission): Everything Rewind Dynamics has built so far has lived in development and simulation. In December 2026 we plan to put it to its first real-world mission test — a major milestone for the team.…
+- [Preparing for our first mission test](https://rewinddynamics.com/news-first-mission): Everything Rewind Dynamics has built so far has lived in development and simulation. In April 2027 we plan to put it to its first real-world mission test — a major milestone for the team.…
 - [Rewind Dynamics is founded](https://rewinddynamics.com/news-founding): In 2020, Rewind Dynamics was founded to design and build autonomous systems — unmanned aerial, precision-guided and tactical — for defence and military needs. Why…
 - [Autonomy, with a human always in command](https://rewinddynamics.com/news-human-in-command): Autonomy is powerful precisely because it acts on its own — which is exactly why a person must stay in command. How Rewind Dynamics designs for human oversight, safety and accountability in…
 - [The case for trustworthy autonomy in defence](https://rewinddynamics.com/news-indigenous-autonomy): Trustworthy autonomy is not a luxury — it is fast becoming a requirement. Our view on why defence forces should be able to inspect, adapt and own the autonomous systems they depend on,…

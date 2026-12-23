@@ -251,7 +251,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.png">
 {lds}
 </head>
-<body>
+<body{' class="has-hero"' if hero.get("image") else ''}>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -275,7 +275,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 <main class="page-wrap" id="main">
 
-  <section class="phero{'' if hero.get("art") else ''}">
+  <section class="phero{' phero--img' if hero.get("image") else ''}">{('<img class="media" src="assets/img/%s.webp" alt="" width="1920" height="1080" fetchpriority="high">' % hero["image"]) if hero.get("image") else ''}
     <div class="container phero__in">
       <nav class="crumbs" aria-label="Breadcrumb">{crumb_html}</nav>
       <h1 class="display">{hero["h1"]}</h1>
@@ -390,7 +390,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 </div>
 
 <main class="page-wrap" id="main">
-  <section class="phero" style="padding-bottom:0">
+  <section class="phero">
     <div class="container phero__in">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="{parent_file}">{parent_name}</a><span class="sep">/</span><span>Feature</span></nav>
       <div class="article article__head" style="margin-bottom:0">

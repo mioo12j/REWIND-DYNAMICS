@@ -4,7 +4,7 @@ The website for **Rewind Dynamics** — a global
 defence-technology company (established **26 January 2020**, a global company) developing autonomous systems: unmanned aerial (UAV), precision-guided and tactical
 platforms for governments and armed forces worldwide. Everything is
 currently under **active research & development**; the first real-world mission
-test is planned for **December 2026**.
+test is planned for **April 2027**.
 
 Dependency-free static site — pure HTML, CSS and vanilla JavaScript. No build
 step, no framework, deploys anywhere.
@@ -107,11 +107,18 @@ Static site — pick whichever is easiest:
 - **Logo:** `assets/img/logo-ink.svg` on light backgrounds, `watermark.svg` on
   dark. `favicon.svg` is the tab icon; `og.png` is the social share card.
 - **Type:** Libre Franklin throughout.
-- **Palette:** ink `#15191b` on white, dark `#171c1d`, olive `#3c4f35`.
-- **Imagery:** `nm-*.webp` are crops of real Copernicus Sentinel-2 scenes of New
-  Mexico, October 2025. Keep the "Contains modified Copernicus Sentinel data" credit.
-- **Style:** sentence case, plain descriptive headings, no animation, no icons
-  or decorative graphics. Use real photographs or nothing.
+- **Palette:** ink `#15191b` on white, black `#0a0d0e`, olive `#3c4f35`.
+- **Imagery and video:** `assets/video/*` and `range`, `ridge`, `summit`,
+  `foothills`, `canyon`, `plateau` (`.webp`) are renderings of real New Mexico
+  terrain from Copernicus DEM and Sentinel-2 data, with height exaggerated.
+  `nm-*.webp` are plain satellite crops. The credit in the footer is a licence
+  condition: keep it.
+- **Motion:** scroll-linked effects live in `assets/js/app.js`, the rest in the
+  "motion" part of the stylesheet. Reduced motion and no-JavaScript visitors get
+  a still version of every page. The footage in the "Rewind" section really does
+  run backwards on that step.
+- **Page headers:** `<body class="has-hero">` with `<section class="phero phero--img">`
+  gives a full-width picture; without them a page gets a plain light header.
 - **CSS variables** live at the top of `assets/css/styles.css`.
 
 ### To finish setting up
