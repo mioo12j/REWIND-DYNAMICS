@@ -517,6 +517,7 @@ Brand guidelines
 How to use the Rewind Dynamics name, logo and colours in articles, presentations and partner material.
 Name and logo
 Use the files provided and do not redraw the mark.
+The markAn R whose lower half forms the rewind symbol. Every angle is 45 degrees.
 NameWrite “Rewind Dynamics” in full, as two words with capital initials. Do not shorten it to “Rewind” or “RD”.
 Legal nameUse “Rewind Dynamics LLC” in contracts and legal notices.
 Clear spaceLeave space around the mark of at least half its height.

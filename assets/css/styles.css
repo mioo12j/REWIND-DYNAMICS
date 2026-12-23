@@ -39,7 +39,8 @@ body{ padding-top:var(--nav-h); }
 .has-hero .nav:not(.solid):not(.open) .btn:hover{ color:var(--ink); }
 .nav__inner{ max-width:var(--container); margin-inline:auto; padding-inline:var(--gutter); height:var(--nav-h); display:flex; align-items:center; gap:28px; }
 .brand{ display:flex; align-items:center; gap:10px; flex:none; }
-.brand__mark{ width:44px; height:auto; }
+.brand__mark{ width:33px; height:auto; transition:transform .5s var(--ease); }
+.brand:hover .brand__mark{ transform:translateX(-4px); }
 .brand__word{ font-weight:600; font-size:1.06rem; letter-spacing:-.01em; white-space:nowrap; }
 .nav__links{ display:flex; gap:26px; margin-left:auto; }
 .nav__links a{ font-size:.95rem; padding:26px 0 23px; border-bottom:3px solid transparent; white-space:nowrap; }
@@ -303,6 +304,11 @@ article.card:hover h3{ text-decoration:none; }
 .footer__credit{ color:#8f9893; font-size:.78rem; line-height:1.5; max-width:110ch; padding-bottom:22px; }
 .footer__bar{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 32px; padding:20px 0 26px; border-top:1px solid #3a4242; color:#a7afaa; font-size:.88rem; }
 .footer__legal{ display:flex; flex-wrap:wrap; gap:6px 20px; }
+
+.marks{ display:grid; grid-template-columns:1fr 1fr; }
+.marks div{ display:grid; place-items:center; padding:clamp(48px,9vw,120px) 20px; background:var(--bg-1); }
+.marks div + div{ background:var(--black); }
+.marks img{ width:clamp(80px,15vw,190px); height:auto; }
 
 /* ---- interactive terrain ---- */
 .terrain{ background:var(--black); color:#fff; padding:clamp(80px,13vh,150px) 0 clamp(48px,8vh,84px); }

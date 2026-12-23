@@ -220,18 +220,18 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <title>{et}</title>
 <meta name="description" content="{ed}">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223d">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223d">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223e">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223e">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -257,7 +257,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="brand" href="/" aria-label="Rewind Dynamics — home">
-      <img class="brand__mark" src="assets/img/logo-ink.svg" alt="">
+      <img class="brand__mark" src="assets/img/logo-ink.svg?v=2" alt="">
       <span class="brand__word">Rewind Dynamics</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
@@ -289,7 +289,7 @@ def build(fn, title, desc, crumbs, hero, sections, extra_ld=None, active=None):
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223d" defer></script>
+<script src="assets/js/app.js?v=20261223e" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>
@@ -333,18 +333,18 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <title>{et}</title>
 <meta name="description" content="{ed}">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223d">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223d">
+<link rel="preload" as="style" href="assets/css/styles.css?v=20261223e">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223e">
 <!-- seo:rd -->
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -373,7 +373,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="brand" href="/" aria-label="Rewind Dynamics — home">
-      <img class="brand__mark" src="assets/img/logo-ink.svg" alt="">
+      <img class="brand__mark" src="assets/img/logo-ink.svg?v=2" alt="">
       <span class="brand__word">Rewind Dynamics</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
@@ -428,7 +428,7 @@ def build_article(fn, title, desc, category, date_iso, date_human, h1, lead,
 
 {FOOTER}
 
-<script src="assets/js/app.js?v=20261223d" defer></script>
+<script src="assets/js/app.js?v=20261223e" defer></script>
 <script src="assets/js/form.js" defer></script>
 </body>
 </html>
