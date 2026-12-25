@@ -40,7 +40,7 @@ Careers · Contact · FAQ · Press · Glossary · Privacy · 404.
   `assets/js/figures.js`), documents with a contents list (policies), articles,
   and index pages.
 - `assets/film/` holds the 80 frames of the aircraft that comes apart on the home
-  page (`l/` desktop, `s/` phone) and `track.json`, the position of each label.
+  page, packed into one file each (`l.bin` desktop, `s.bin` phone), and `track.json`, the position of each label.
 - Aircraft and equipment pictures are computer-generated concept illustrations.
   Keep the footer note that says so.
 

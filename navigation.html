@@ -14,7 +14,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261226b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226c">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/navigation">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -82,7 +82,7 @@
 
 <section class="sec sheet"><div class="wrap"><div class="top"><h2>Methods</h2><div><p class="lead">No single method replaces satellite navigation. We combine several independent ones into one estimate.</p></div></div><ul class="ledger"><li><b>Visual odometry</b><span>Estimating movement by tracking how the world shifts across the camera between frames.</span></li><li><b>Mapping &amp; relocalisation</b><span>Building a map of the surroundings while working out your position within it, and recognising places already seen.</span></li><li><b>Inertial dead reckoning</b><span>Using motion sensors to carry the estimate forward through gaps: accurate over short intervals, drifting over long ones.</span></li><li><b>Fused estimation</b><span>Weighting every source by how much it can currently be trusted, and flagging when the estimate is degrading.</span></li></ul><div class="specs specs--strip"><h3>Navigation</h3><dl><div><dt>Assumes</dt><dd>Satellite positioning unavailable</dd></div><div><dt>Primary sources</dt><dd>Vision and inertial sensing</dd></div><div><dt>Key property</dt><dd>Stated confidence estimate</dd></div><div><dt>Failure mode</dt><dd>Degrade, never silently drift</dd></div><div><dt>Stage</dt><dd>Research &amp; development</dd></div></dl></div></div></section>
 
-<div class="band wipe"><img class="media drift" src="assets/img/rings.webp" srcset="assets/img/rings-m.webp 1000w, assets/img/rings.webp 1920w" sizes="100vw" alt="Concept rendering of a three-axis test rig for motion sensors" width="1920" height="1080" loading="lazy" decoding="async"></div>
+<div class="band wipe"><img class="media drift" src="assets/img/rings.webp" srcset="assets/img/rings-m.webp 1280w, assets/img/rings.webp 1920w" sizes="100vw" alt="Concept rendering of a three-axis test rig for motion sensors" width="1920" height="1080" loading="lazy" decoding="async"></div>
 
 <section class="sec night"><div class="wrap"><div class="top"><h2>Failure modes</h2><div><p class="lead">Navigation errors accumulate over time. These are the main sources and how they are managed.</p></div></div><div class="matrix"><div><h3>Drift</h3><p>Every dead-reckoned estimate accumulates error over time. The question is how fast, and how you correct it.</p></div><div><h3>Featureless environments</h3><p>Open water, desert, snow and darkness give vision very little to work with.</p></div><div><h3>Spoofing</h3><p>A false satellite fix is worse than none, because the system does not know it is wrong. Detecting that is its own problem.</p></div><div><h3>Repetitive scenes</h3><p>Places that look identical to each other cause confident relocalisation to the wrong one.</p></div><div><h3>Compute cost</h3><p>Vision-based navigation is expensive, and it competes with perception for the same hardware.</p></div><div><h3>Detecting navigation errors</h3><p>Recognising that the estimate has degraded past usefulness, and saying so, is a feature, not a failure.</p></div></div></div></section>
 
@@ -119,7 +119,7 @@
 </footer>
 
 <script src="assets/js/form.js" defer></script>
-<script src="assets/js/figures.js?v=20261226b" defer></script>
-<script src="assets/js/app.js?v=20261226b" defer></script>
+<script src="assets/js/figures.js?v=20261226c" defer></script>
+<script src="assets/js/app.js?v=20261226c" defer></script>
 </body>
 </html>

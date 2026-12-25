@@ -14,7 +14,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261226b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226c">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/autonomy">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -82,7 +82,7 @@
 
 <section class="sec sheet"><div class="wrap"><div class="top"><h2>Main functions</h2><div><p class="lead">The autonomy layer sits between perception and the mission. It turns a stated objective into a sequence of actions the platform can carry out.</p></div></div><ul class="ledger"><li><b>Mission reasoning</b><span>Turning a high-level objective (cover this area, follow this route, watch this point) into an executable plan.</span></li><li><b>Planning &amp; replanning</b><span>Choosing a course of action, then revising it when the world turns out differently from the plan.</span></li><li><b>Behaviour arbitration</b><span>Deciding what matters most right now when several objectives compete for the same platform.</span></li><li><b>Bounded discretion</b><span>Operating freely inside limits a person has set, and stopping at the edge of them.</span></li></ul><div class="specs specs--strip"><h3>Autonomy layer</h3><dl><div><dt>Input</dt><dd>Mission goal + world model</dd></div><div><dt>Output</dt><dd>Actions the platform executes</dd></div><div><dt>Runs</dt><dd>Continuously, many times a second</dd></div><div><dt>Bounded by</dt><dd>Operator-set rules and limits</dd></div><div><dt>Stage</dt><dd>Research &amp; development</dd></div></dl></div></div></section>
 
-<div class="band wipe"><img class="media drift" src="assets/img/fleet.webp" srcset="assets/img/fleet-m.webp 1000w, assets/img/fleet.webp 1920w" sizes="100vw" alt="Concept rendering of a group of unmanned aircraft over the sea" width="1920" height="1080" loading="lazy" decoding="async"></div>
+<div class="band wipe"><img class="media drift" src="assets/img/fleet.webp" srcset="assets/img/fleet-m.webp 1280w, assets/img/fleet.webp 1920w" sizes="100vw" alt="Concept rendering of a group of unmanned aircraft over the sea" width="1920" height="1080" loading="lazy" decoding="async"></div>
 
 <section class="sec night"><div class="wrap"><div class="top"><h2>Technical challenges</h2><div><p class="lead">Following waypoints on a clear day is well understood. These are the areas that need more work.</p></div></div><div class="matrix"><div><h3>Acting under uncertainty</h3><p>The world model is never complete or perfectly correct. Good autonomy behaves sensibly anyway, and knows how confident it should be.</p></div><div><h3>Stopping conditions</h3><p>Recognising that a situation has moved outside what the system should handle alone, and handing back to a person cleanly.</p></div><div><h3>Predictability</h3><p>A system that is brilliant but unpredictable is unusable. Operators need to be able to anticipate what it will do.</p></div><div><h3>Graceful degradation</h3><p>Losing a sensor or a link should reduce capability, not produce nonsense.</p></div><div><h3>Explaining itself</h3><p>Recording enough about a decision that it can be reconstructed and understood afterwards.</p></div><div><h3>Real-time budgets</h3><p>Every decision competes for the same limited onboard compute, and the loop cannot be allowed to slow down.</p></div></div></div></section>
 
@@ -121,7 +121,7 @@
 </footer>
 
 <script src="assets/js/form.js" defer></script>
-<script src="assets/js/figures.js?v=20261226b" defer></script>
-<script src="assets/js/app.js?v=20261226b" defer></script>
+<script src="assets/js/figures.js?v=20261226c" defer></script>
+<script src="assets/js/app.js?v=20261226c" defer></script>
 </body>
 </html>
