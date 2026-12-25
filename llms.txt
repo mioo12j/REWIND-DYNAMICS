@@ -111,6 +111,7 @@
 ## Newsroom
 
 - [Newsroom — News, Milestones & Perspectives](https://rewinddynamics.com/newsroom): News from Rewind Dynamics: company announcements, programme milestones and perspectives, including our first mission test in April 2027.
+- [World news](https://rewinddynamics.com/world-news): Short summaries of reports by other organisations on uncrewed systems, defence, space, navigation and AI, each linked to its source.
 - [Building the founding engineering team](https://rewinddynamics.com/news-building-team): An update on the founding engineering team at Rewind Dynamics and the roles we are hiring for in autonomy, perception and robotics.
 - [Edge AI: intelligence on the platform](https://rewinddynamics.com/news-edge-ai): Why Rewind Dynamics runs AI on the platform: a faster response, data that stays on the system, and operation without a network link.
 - [Expanding our engineering facility](https://rewinddynamics.com/news-facility): Rewind Dynamics has expanded its engineering facility, adding space, better test infrastructure and room for the team to grow.

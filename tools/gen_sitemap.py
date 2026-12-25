@@ -5,7 +5,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 BASE="https://rewinddynamics.com/"; LASTMOD="2026-08-30"
 # Pages whose main content changed after LASTMOD. Only list real content changes:
 # crawlers stop trusting lastmod when it moves without one.
-UPDATED=dict.fromkeys((f[:-5] for f in glob.glob("*.html")), "2026-12-23")
+UPDATED=dict.fromkeys((f[:-5] for f in glob.glob("*.html")), "2026-12-25")
 
 PRIORITY=[
  (r'^index\.html$', 1.0, 'weekly'),
@@ -16,9 +16,10 @@ PRIORITY=[
  (r'^(about|technology|research|careers|contact)\.html$', 0.8, 'monthly'),
  (r'^(autonomy|perception|edge-ai|navigation|systems-engineering|swarming|simulation)\.html$', 0.8, 'monthly'),
  (r'^(partners|suppliers|security-compliance|quality|timeline)\.html$', 0.7, 'monthly'),
- (r'^(newsroom|insights)\.html$', 0.8, 'weekly'),
+ (r'^(newsroom|insights|world-news)\.html$', 0.8, 'weekly'),
  (r'^(glossary|responsibility|faq|press)\.html$', 0.7, 'monthly'),
  (r'^insight-', 0.6, 'yearly'),
+ (r'^world-news-', 0.6, 'monthly'),
  (r'^news-', 0.5, 'yearly'),
 ]
 def rank(f):

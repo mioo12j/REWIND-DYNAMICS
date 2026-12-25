@@ -65,6 +65,33 @@ Opening our precision-guidance programme
 Programme
 9 April 2025
 NewsroomInsights
+World news
+What else is happening in uncrewed systems, defence, space and AI. Reports by other organisations, summarised by us.
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+18 NovemberNavigation
+AI detects false GPS from motion alone
+Researchers at East Texas A&M studied 96 drone flights. Pretrained models were best at flagging unreliable positions without using the GPS readings.
+DroneLife
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberSpace
+China plans an uncrewed Moon landing test in 2027
+The mission includes a launch from the surface, a key step before sending a crew.
+SpaceNews
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+All world news
 Work with us
 We share technical detail with partners, evaluators and defence programmes under appropriate terms.
 Contact usPartnersInvestorsCareers
@@ -120,6 +147,24 @@ All three families are under active research and development. Nothing has been f
 Apr 2027
 First mission test
 Our first real-world, end-to-end mission test is planned for April 2027.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+10 NovemberUncrewed systems
+Up to $450 million loan for US drone manufacturing
+The Pentagon's Office of Strategic Capital made a conditional commitment to Neros for production of small drones and parts.
+DroneLife
 Get in touch
 See our open roles, or contact us about a programme or partnership.
 View careersContact us
@@ -272,6 +317,24 @@ Seven questions to ask about any AI claim
 A short checklist for evaluators.
 Explainable AI
 Evidence an operator can use in the moment.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
 Get in touch
 We welcome contact from organisations that evaluate autonomous systems.
 Contact usQuality
@@ -323,6 +386,24 @@ Why is counter-UAS considered an economics problem?
 Because a small uncrewed aircraft can be produced very cheaply while the established means of countering one can cost orders of magnitude more. A defender can win every engagement and still lose the exchange. Our work concentrates on the sensing half: detecting, tracking and identifying reliably enough to be trusted.
 Who does Rewind Dynamics work with?
 Governments, armed forces, defence programmes, primes and integrators, component suppliers and research institutions: worldwide, subject to sanctions screening, export-control obligations and end-use assessment.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
 Get in touch
 Contact us to discuss a requirement, including one that is not listed here.
 Contact usOur systems
@@ -390,6 +471,24 @@ Responsible autonomy
 The commitments that sit above every model we build.
 Technology
 The architecture these components plug into.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
+8 DecemberAI and cyber
+Space industry group calls for stronger AI security
+Space ISAC recommended continuous testing of autonomous systems used in critical satellite operations.
+SpaceNews
+4 DecemberAI and cyber
+Three firms to connect military space centres
+Anduril, Leonardo DRS and Snowflake will work on Project Hydra, which aims to join operations centres without replacing their ground systems.
+SpaceNews
 Get in touch
 Contact us about data, testing or evaluation.
 Contact usPartners
@@ -455,6 +554,24 @@ What are the levels of autonomy?
 Autonomy is better described along three axes: how complex the mission is, how difficult the operating environment is, and how much human involvement is required. Two systems can be assigned the same 'level' and mean completely different things if those axes differ.
 What is the difference between human-in-the-loop and on-the-loop?
 Human-in-the-loop means the system cannot take a significant action until a person approves it: maximum control, but it does not scale. Human-on-the-loop means the system acts within set limits while a person supervises continuously and can intervene at any moment. Our own framing is 'human in command': people set the rules and remain accountable.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+18 DecemberDefence
+Japan adds space defence to its national strategy
+The document calls for ways to disrupt an enemy's use of space while protecting Japanese satellites.
+SpaceNews
+25 NovemberDefence
+New UK trade group for autonomous systems
+Autonomous UK launched with 16 founding members to work on barriers to testing, procurement and production.
+DroneLife
+18 NovemberDefence
+Seven laser systems chosen for counter-drone trial
+The live test in Utah was planned for mid-December and could lead directly to orders.
+DroneLife
 Get in touch
 Contact us if you are writing requirements for an autonomous system.
 Contact usAll capabilities
@@ -515,6 +632,24 @@ What is bounded discretion?
 Operating freely inside limits a person has set and stopping when they are reached. It is how we reconcile useful autonomy with human command: the system has real freedom to pursue an objective, but only within a boundary a person defined and can change.
 Does the system ever act without a person?
 No consequential action is taken on the system's own authority. Autonomy absorbs the parts of a job that consume attention without needing judgement; a person sets the rules, defines the limits, and remains accountable for the outcome.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+9 NovemberUncrewed systems
+First long-range drone authorisation over the Gulf
+Skyways will fly from a Shell site in Louisiana to an offshore platform, combining a pipeline inspection with a simulated delivery.
+DroneLife
+6 NovemberUncrewed systems
+Axon invests $1.2 billion in Skydio
+The deal gives Axon a 37 percent stake and exclusive rights to sell Skydio drones to public safety agencies in the US and Canada.
+DroneLife
+5 NovemberUncrewed systems
+Zipline raises $1.5 billion
+The funding values the drone delivery company at $21.5 billion and pays for manufacturing, hiring and sites across the United States.
+DroneLife
+3 NovemberUncrewed systems
+Satellite links for drones move closer to wide use
+Galaxy 1 Communications and Viasat agreed to expand commercial support for the Velaris service after two years of testing.
+DroneLife
 Get in touch
 We share architecture and approach with partners and evaluators under appropriate terms.
 Contact usAll capabilities
@@ -658,6 +793,24 @@ What is perception in an autonomous system?
 Turning raw camera and sensor data into a usable understanding of the environment: what is there, where it is, whether it matters, and how confident the system should be about all of that. Many autonomy projects have difficulty here, because software that works on clear daytime footage may fail in rain, dust or low light.
 What is systems engineering, and why does it matter?
 The discipline that turns autonomy software into a dependable machine: integration, reliability, environmental ruggedness, repeatable verification and configuration control. Much of the work between a prototype and a fielded system is of this kind.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
 Get in touch
 Contact us to discuss a requirement.
 Contact usOur technology
@@ -757,6 +910,24 @@ Systems
 The three platform families and what each is for.
 Press kit
 Boilerplate, fast facts and brand assets.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+24 DecemberRules
+155 more UK defence sites become drone-free zones
+Restricted airspace was introduced on 24 December to protect bases from hostile drones.
+GOV.UK
+23 DecemberRules
+US bans sales of XAG farm drones
+The restriction also covers rebranded DJI products, including equipment that was approved earlier.
+DroneLife
+21 DecemberRules
+US eases export rules on spacecraft parts
+More than a dozen components and services leave the arms regulations, which should help US companies compete.
+SpaceNews
 Get in touch
 Tell us what your programme requires and we will prepare suitable material.
 Contact usPartners
@@ -822,6 +993,24 @@ Send your details and an example of something you have built.
 Prefer email?
 careers@rewinddynamics.com
 Attach your CV or portfolio directly: we read every one.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+27 OctoberUncrewed systems
+Sweden to patrol the Baltic with uncrewed vessels
+Four Saildrone Voyagers will operate for 360 days each to watch territorial waters and the economic zone.
+DroneLife
+8 OctoberUncrewed systems
+Cargo drones serve turbines at a North Sea wind farm
+Ørsted and Skyports flew maintenance kits of up to 65 kilograms at Hornsea 2 during a four-week trial.
+DroneLife
+7 OctoberUncrewed systems
+UK to get a national drone testing centre
+The Satellite Applications Catapult will build it at Westcott in Buckinghamshire, so that companies can collect safety evidence under repeatable conditions.
+DroneLife
+30 SeptemberUncrewed systems
+US Navy to buy 30 robotic ships
+The vessels are expected to cost $40 million each on average. The news came days after the service set up a centre for robotic and autonomous warfare.
+DefenseScoop
 
 ======================================================================
 URL: https://rewinddynamics.com/computer-vision
@@ -879,6 +1068,24 @@ Multi-sensor fusion
 What radar, radio-frequency, infrared and acoustic sensing each contribute.
 ISR
 Where vision meets a real surveillance workload.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+3 DecemberSafety and rescue
+Drones that respond to car crashes by themselves
+The University of California, Riverside, received $3.8 million in federal funds to link crash detection, drones and medical supplies.
+DroneLife
+3 DecemberSafety and rescue
+Rome hospitals exchange samples by drone at night
+Three round trips on a 5.5 kilometre route carried items including blood bags, a cornea and a compact heart-lung support system.
+sUAS News
+30 NovemberSafety and rescue
+Drone-delivered defibrillator helps save a life in Sweden
+A man in Askim survived a cardiac arrest at home after a drone was sent with the device.
+DroneLife
 Get in touch
 We welcome contact from sensor makers, researchers and evaluators.
 Contact usPerception
@@ -925,6 +1132,24 @@ Sending something sensitive?
 Please do not send classified, export-controlled or proprietary material through this site. Tell us it exists and we will arrange an appropriate channel. How we handle it
 Investor enquiries
 We are actively raising. Register interest or write directly to investors@rewinddynamics.com. Investors
+From the world news
+Reports by other organisations, summarised by us. See all world news
+29 SeptemberUncrewed systems
+$100 million challenge for low-cost surveillance aircraft
+The Defense Innovation Unit invited US and international makers to compete, with up to $250 million more planned for development and production.
+DroneLife
+29 SeptemberUncrewed systems
+Matternet shows a rooftop delivery system
+The M3 combines a new aircraft, a dock and a drop box, so that a shop or hospital can send items without staff on the roof. Service is planned for late 2027.
+DroneLife
+17 SeptemberUncrewed systems
+North Dakota shows medical and farm flights on one network
+State aviation officials watched live demonstrations on Vantis, a statewide system for flights beyond the pilot's line of sight.
+DroneLife
+15 SeptemberUncrewed systems
+How robotic wingmen might be used in Europe
+The head of US Air Forces in Europe gave reporters examples of how the new uncrewed aircraft could support operations there.
+DefenseScoop
 
 ======================================================================
 URL: https://rewinddynamics.com/cookies
@@ -999,6 +1224,24 @@ Can you detect an autonomous drone that isn't transmitting?
 Radio-frequency methods intercept the command link and can locate the operator, but they hear nothing from a platform that flies autonomously and radiates little or nothing. Detecting a radio-silent drone therefore falls to radar, electro-optical/infrared and acoustic sensing. Each of these has its own limits, which is why several are combined.
 What is the difference between detecting and defeating a drone?
 Detection, tracking and identification build the picture; defeat is the decision and action taken against a threat. We build the picture. What happens after identification is a decision for the human commanders responsible for it, in line with our position that a person is always in command.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+29 NovemberSafety and rescue
+Air ambulance pilots can see nearby drones
+Everdrone and Avincis tested equipment in Sweden that shows emergency drones on a helicopter's existing navigation display.
+DroneLife
+19 NovemberSafety and rescue
+Drones that perch on power lines to recharge
+Munich's Nomadic raised $6 million. Its aircraft land on live lines, charge from them and look for weak points.
+DroneLife
+3 NovemberSafety and rescue
+Flexible drone survives collisions
+ETH Zurich's FlexiQuad can hit an obstacle and keep flying, which could help searches in confined spaces.
+DroneLife
+19 OctoberSafety and rescue
+Heavy-lift drone evacuates a wounded soldier in Ukraine
+Ukrainian forces reported the first documented rescue of this kind. It points to a possible use where ground rescue is too dangerous.
+DroneLife
 Get in touch
 Contact us if you have a counter-UAS requirement.
 Contact usAll applications
@@ -1054,6 +1297,24 @@ What is the hard part of running AI at the edge?
 Making capable intelligence fit. Onboard compute is bounded by weight, heat and power, and those are linked: more capable compute is heavier, draws more current and reduces endurance, and produces heat that must be removed. Every watt spent thinking is a watt not spent moving, and on a small platform that trade is brutal and constant.
 Why does determinism matter more than peak speed?
 In a real system, perception, navigation, control and communications all compete for the same processor at once. What matters is not the best-case speed when nothing else is running, but whether the control loop still completes on schedule when everything runs together and the hardware is hot. A system that is usually fast and occasionally late is, for control purposes, unreliable.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+1 NovemberAI and cyber
+Google runs an AI model on a chip in orbit
+A Planet Labs spacecraft demonstrated the company's data-centre processor in space.
+SpaceNews
+7 OctoberAI and cyber
+Pentagon tries AI for handling sensitive information
+A pilot programme will test whether software can speed up classification and declassification, which a memo called outdated.
+DefenseScoop
+14 SeptemberAI and cyber
+Pentagon sets rules for software written with AI
+Guidance on AI-assisted development was signed on 31 August and took effect on 8 September.
+DefenseScoop
+31 AugustAI and cyber
+Two more chatbots join the Pentagon's AI portal
+Grok and ChatGPT were added next to Gemini in the department's shared generative AI service.
+DefenseScoop
 Get in touch
 We are interested in hearing from people who work on efficient models, embedded computing and real-time systems.
 Open rolesAll capabilities
@@ -1116,6 +1377,24 @@ Responsible autonomy
 The commitments governing what our systems are allowed to do.
 Governance
 How decisions are made and who is accountable for them.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+17 DecemberRules
+US Congress passes helicopter safety act
+The ROTOR Act passed the House by 413 votes to 9. It expands aircraft tracking and strengthens collision avoidance.
+DroneLife
+15 DecemberRules
+US long-range drone rule may slip to 2027
+A press report said objections from the Pentagon could delay the regulation further.
+DroneLife
+15 DecemberRules
+US drone imports fall while professional use grows
+FAA figures show import volumes down nearly 75 percent in 2025, with commercial registrations and pilot certificates still rising.
+sUAS News
+14 DecemberRules
+UK sets out new powers against hostile drones
+The government says the measures will strengthen security at defence sites and improve support for service personnel.
+GOV.UK
 Get in touch
 Concerns are read and answered, whether they come from inside or outside the company.
 Contact usSecurity & compliance
@@ -1169,6 +1448,24 @@ Command, not control
 What meaningful human authority requires.
 AI assurance
 The evidence gathered before use.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+11 AugustAI and cyber
+US Air Force looks to AI to predict aircraft faults
+Officials described early work on tools that spot failures before they happen. One general said the service has its foot in the pool but needs to go deeper.
+DefenseScoop
 Get in touch
 We welcome contact from people with operational experience.
 Contact usResponsibility
@@ -1204,6 +1501,24 @@ Yes. We're building the founding engineering team across autonomy, perception, r
 Where are you based, and how do we reach you?
 We operate globally. For general enquiries, email info@rewinddynamics.com or use the contact form.
 Still haven't found it? Browse the full site map for every page on this site, check the autonomy glossary for terminology, or contact us directly and we'll answer.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+8 DecemberRules
+Deadline passes without a US long-range drone rule
+The industry association AUVSI urged the administration to finish the regulation, known as Part 108.
+DroneLife
+7 DecemberRules
+Two more drones exempted from US restricted list
+Regulators granted conditional approval to two models from xCraft as part of a plan to move production to the United States.
+DroneLife
+3 DecemberRules
+Portugal approves drone deliveries over dense city areas
+Speedbird can fly hospital goods beyond line of sight over populated districts, which is described as a first under the European framework.
+DroneLife
+1 DecemberRules
+US long-range drone rule nears its deadline
+The FAA had until 7 December to finish its rule on flights beyond the pilot's line of sight, which was still under review.
+DroneLife
 Get in touch
 If your question is not answered here, contact us.
 Contact usOur systems
@@ -1257,6 +1572,24 @@ How does autonomy help with force protection?
 An autonomous system can maintain watch on approaches and perimeters indefinitely within its endurance, provide earlier warning, extend awareness beyond line of sight, and involve a person only when something merits attention: returning people to their primary task instead of tying them up on watch.
 Why is it a good fit for autonomy?
 Because it is the classic vigilance task: long stretches of nothing punctuated by moments that matter enormously. Humans are poorly suited to that pattern and machines are well suited to it, which makes force protection one of the clearest cases for autonomy in the whole field.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+2 OctoberSafety and rescue
+Drone incursions at wildfires rise sharply in 2026
+US data shows more interrupted firefighting flights during an unusually severe season, and more enforcement action as a result.
+DroneLife
+2 OctoberSafety and rescue
+Forest sensors and drones win wildfire award
+Berlin's Dryad Networks received $800,000 after its sensor network and drones detected, checked and suppressed test fires in Alaska.
+DroneLife
+24 SeptemberSafety and rescue
+Wildfire prize for a ten-minute detection chain
+Fire Foresight, a Tasmanian company, won $500,000 from XPRIZE after linking fixed cameras, AI and drones to detect, verify and act on fires in Alaska.
+DroneLife
+22 SeptemberSafety and rescue
+Firefighting aircraft diverted at California's Timber Fire
+Unauthorised drones in restricted airspace again interrupted aerial work, this time in the Big Sur area.
+DroneLife
 Get in touch
 Contact us to discuss an operational requirement.
 Contact usAll applications
@@ -1422,6 +1755,24 @@ Responsible autonomy
 The commitments that constrain what we will build.
 Quality and assurance
 How a claim becomes evidence.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+20 NovemberRules
+US adopts new rules for drone links and detection
+A unanimous vote on 19 November opened spectrum for drone communications, detection systems and aviation broadband.
+DroneLife
+9 NovemberRules
+US agencies agree how to stop drones safely
+A new memorandum covers action against unauthorised drones without putting civil aviation at risk.
+DefenseScoop
+29 OctoberRules
+More mobile spectrum opened to drones in the US
+Regulators lifted a decades-old limit on using the 800 MHz cellular band in the air, which frees 50 MHz.
+DroneLife
+23 OctoberRules
+Draft standards for vertiports published
+The FAA updated its guidance on landing areas, charging and airport links for aircraft that take off vertically.
+DroneLife
 Get in touch
 Investors, partners and evaluators can contact us with questions about governance.
 Contact usInvestors
@@ -1475,6 +1826,24 @@ Swarm autonomy
 Where one-to-many control becomes unavoidable.
 Mission software
 The tools an operator uses.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+31 OctoberDefence
+UK tightens terms for foreign defence bidders
+A new offset policy could ask overseas contractors to generate British industrial benefits worth up to the full value of a large contract.
+SpaceNews
+13 OctoberDefence
+US Army sets up a command for autonomy
+A three-star general will lead it, and its first work will be on corps-level systems. The Army did not say who will hold the post.
+DefenseScoop
+2 OctoberDefence
+US tests counter-drone equipment with local police
+The Department of Homeland Security gave first responders hands-on time with commercial systems before they decide what to buy.
+DroneLife
+30 SeptemberDefence
+US creates an Autonomous Warfare Command
+The new organisation is meant to bring military drone work together. It was announced in a speech at Quantico, Virginia, on 30 September.
+DefenseScoop
 Get in touch
 Contact us if you research, train or evaluate operators.
 Contact usPartners
@@ -1528,6 +1897,24 @@ Ethics and business conduct
 Our conduct standards and how to raise a concern.
 Suppliers
 What we source and what we expect from suppliers.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+19 OctoberRules
+China revises its drone export controls
+Updated technical criteria for certain drones and parts take effect on 18 November, with a simpler process for exports that qualify.
+DroneLife
+16 OctoberRules
+New drone limits along the US–Mexico border
+Three federal departments announced airspace restrictions aimed at unauthorised flights. Civilian operators near the border are affected too.
+DroneLife
+9 OctoberRules
+29 US governors ask for more counter-drone training
+The bipartisan group wants places for police, corrections officers and the National Guard as states take on new legal powers.
+DroneLife
+5 OctoberRules
+FAA funds 19 drone research projects
+The $12 million covers detect-and-avoid, communications, traffic management and identity checks for uncrewed aircraft.
+DroneLife
 Get in touch
 Contact us with any human rights concern related to our work.
 Contact usResponsible autonomy
@@ -1580,6 +1967,24 @@ Can a system be autonomous without AI?
 Yes. Autonomous behaviour can be built with classical planning, control and estimation methods. AI is most useful where rules are hard to write, such as recognising objects in images.
 Is an autopilot autonomous?
 A basic autopilot is automation: it holds a heading or follows stored waypoints. It becomes part of an autonomous system when something above it chooses and changes the route to meet an objective.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
+8 DecemberAI and cyber
+Space industry group calls for stronger AI security
+Space ISAC recommended continuous testing of autonomous systems used in critical satellite operations.
+SpaceNews
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsContact
@@ -1624,6 +2029,24 @@ Perception
 Detection, tracking and stated confidence.
 Force protection
 The same vigilance problem, applied to protecting people and sites.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+21 SeptemberSafety and rescue
+Drones halt flights at Luxembourg Airport
+Nineteen incoming flights were diverted on the night of 18 September after unidentified drones were seen near and over the airport.
+DroneLife
+27 AugustSafety and rescue
+Japanese drone teams spend ten days on earthquake response
+After the Kumamoto earthquake, teams searched indoors, mapped two towns from the air and combined radar satellite data with AI to give responders one shared picture.
+DroneLife
+26 AugustSafety and rescue
+Stray drones ground firefighting aircraft in Oregon
+Five unauthorised flights over the Wrights Spring Fire stopped aerial work. Crews in the western United States say the problem keeps coming back.
+DroneLife
+21 AugustSafety and rescue
+Cat-like claws help a drone land on steep ice
+Researchers at the Université de Sherbrooke in Canada built the Ice Dart, a multirotor with retractable claws that hold on to steep, uneven ice.
+DroneLife
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1669,6 +2092,24 @@ Our technology
 The sense–decide–act loop and layered autonomy stack behind this thesis.
 Investors
 Why we think the autonomy core is the thing worth backing.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+25 SeptemberDefence
+Next US counter-drone demonstration will be in a city
+Northern Command's recurring joint tests move to an urban area for the first time.
+DefenseScoop
+23 SeptemberDefence
+Counter-drone exercise adds a shared command platform
+An autonomous command-and-control system brought something new to US Northern Command's Falcon Peak series.
+DefenseScoop
+16 SeptemberDefence
+"Hunted by autonomous systems": a warning from the top US officer
+General Dan Caine said forces must now assume they will be tracked in real time, jammed across the spectrum and pursued by machines.
+DefenseScoop
+27 AugustDefence
+Drone parts printed at sea aboard a US Navy ship
+Firestorm Labs made more than 1,000 components during a two-week voyage on the USS Essex, to test whether spares and airframes can be produced on board.
+DroneLife
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1715,6 +2156,24 @@ Perception
 Detecting small, distant objects in clutter with few false alarms.
 Mass, reimagined
 The offensive side of the same economics.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+21 SeptemberRules
+Beijing drone owners sell up before citywide ban
+New rules stop private ownership and storage of drones in the Chinese capital from 15 November.
+DroneLife
+15 SeptemberRules
+Nationwide test of mobile networks for drones cleared
+A temporary waiver lets the US Department of Transportation measure phone coverage in the air for control links, collision avoidance and identification.
+DroneLife
+8 SeptemberRules
+US security agency asks drone industry about long-range rules
+The TSA planned technical roundtables on how companies' existing security practice could meet the requirements of the coming Part 108 rule.
+DroneLife
+4 SeptemberRules
+Public comments run heavily against US "military-grade" drone rule
+An analysis by Pilot Institute found that 3,770 of 3,824 readable filings opposed the proposal as written.
+DroneLife
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1758,6 +2217,24 @@ Tactical miniature systems
 Where the power and weight constraints bite hardest.
 Why edge AI matters
 Our earlier note on the same architectural decision.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+4 DecemberAI and cyber
+Three firms to connect military space centres
+Anduril, Leonardo DRS and Snowflake will work on Project Hydra, which aims to join operations centres without replacing their ground systems.
+SpaceNews
+1 NovemberAI and cyber
+Google runs an AI model on a chip in orbit
+A Planet Labs spacecraft demonstrated the company's data-centre processor in space.
+SpaceNews
+7 OctoberAI and cyber
+Pentagon tries AI for handling sensitive information
+A pilot programme will test whether software can speed up classification and declassification, which a memo called outdated.
+DefenseScoop
+14 SeptemberAI and cyber
+Pentagon sets rules for software written with AI
+Guidance on AI-assisted development was signed on 31 August and took effect on 8 September.
+DefenseScoop
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1800,6 +2277,24 @@ Explainable AI
 What an operator should be shown.
 Command, not control
 Why human in the loop is not enough on its own.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+31 AugustAI and cyber
+Two more chatbots join the Pentagon's AI portal
+Grok and ChatGPT were added next to Gemini in the department's shared generative AI service.
+DefenseScoop
+11 AugustAI and cyber
+US Air Force looks to AI to predict aircraft faults
+Officials described early work on tools that spot failures before they happen. One general said the service has its foot in the pool but needs to go deeper.
+DefenseScoop
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 Contact usAll insights
@@ -1846,6 +2341,24 @@ Perception
 The vision stack that GPS-denied navigation depends on.
 Glossary
 GNSS, SLAM and dead reckoning, defined.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 NovemberNavigation
+AI detects false GPS from motion alone
+Researchers at East Texas A&M studied 96 drone flights. Pretrained models were best at flagging unreliable positions without using the GPS readings.
+DroneLife
+6 NovemberNavigation
+Warning on civil risk from military jamming tests
+The head of the GPS Innovation Alliance raised concerns after a fatal aircraft crash near a military test range.
+DefenseScoop
+30 OctoberNavigation
+India launches a navigation satellite
+The spacecraft is meant to restore the country's regional positioning system.
+SpaceNews
+20 OctoberNavigation
+Xona launches six satellites for commercial navigation
+A cluster of four will test positioning that does not depend on GPS, for civil and defence customers.
+SpaceNews
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1894,6 +2407,24 @@ Autonomy
 Bounded discretion and how decisions are made.
 Human always in command
 When we first formalised the principle, in 2022.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+24 AugustDefence
+US military prepares a ground robot demonstration
+GroundBreaker 1, an event for uncrewed ground vehicles, was scheduled for mid-October at Camp Grafton in North Dakota.
+DefenseScoop
+21 AugustDefence
+US plans a directed-energy "shoot-off" against drones
+Officials leading the government's counter-drone task force gave new details of a pilot programme to compare directed-energy systems side by side.
+DefenseScoop
+14 AugustDefence
+US commander repeats warning on drone defences at home
+A senior officer at US Northern Command said drone swarms are in daily use around the world and that the country is not yet ready to deal with them.
+DefenseScoop
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1941,6 +2472,24 @@ Research and concepts
 The mother–child nano-drone architecture in more detail.
 Counter-UAS
 The defensive side of the same economics.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+14 SeptemberUncrewed systems
+US Air Force plans 500 robotic wingmen by 2032
+The first two types now have names: the General Atomics FQ-42A Vengeance and the Anduril FQ-44A Fury.
+DefenseScoop
+2 SeptemberUncrewed systems
+A denser battery cell for long-endurance drones
+Amprius Technologies introduced a silicon-anode cell that it says delivers 500 watt-hours per kilogram at a one-hour discharge rate.
+DroneLife
+1 SeptemberUncrewed systems
+US Navy starts looking for its first uncrewed wingman
+A request for information asks for a carrier-capable aircraft that could be demonstrated and certified within three years of an award.
+DefenseScoop
+28 AugustUncrewed systems
+Kansas farms to get a long-range drone network
+Thales and Kelly Hills Unmanned Systems will support spraying, seeding and crop scouting beyond the pilot's line of sight.
+DroneLife
 Get in touch
 Write to info@rewinddynamics.com with questions or comments about this article.
 All insightsOur research
@@ -1982,6 +2531,24 @@ Research and concepts
 The ideas we're actively working on.
 Glossary
 The vocabulary of defence autonomy, defined.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
 Get in touch
 We welcome comments and corrections.
 Contact usOur research
@@ -2028,6 +2595,24 @@ Mission-driven
 A team that takes the responsibility of building for defence seriously.
 Register interest
 Tell us about your firm and we will follow up. You can also write to investors@rewinddynamics.com.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+25 AugustUncrewed systems
+India's Airbound raises $37 million for light delivery drones
+The Bengaluru company also signed an agreement with the state of Andhra Pradesh, where it plans 10,000 flights a day.
+DroneLife
+19 AugustUncrewed systems
+Saildrone opens a European headquarters in Copenhagen
+The maker of uncrewed surface vessels announced three build contracts with yards in Northern Europe, including one in the Netherlands.
+DroneLife
+17 AugustUncrewed systems
+US Air Force tests ground control for robotic wingmen
+Prototypes of a command and control enclave were tried out. The system is meant to manage the uncrewed aircraft that will fly alongside crewed fighters.
+DefenseScoop
+17 AugustUncrewed systems
+Uber and Zipline aim for a million drone deliveries a day
+The two companies plan to start with Uber Eats customers in existing US markets later in 2026, and to reach the million mark by 2029.
+DroneLife
 
 ======================================================================
 URL: https://rewinddynamics.com/isr
@@ -2086,6 +2671,24 @@ What is persistent surveillance?
 Persistent surveillance is sustained observation of an area over long periods, at a cost that makes continuous coverage realistic. It is fundamentally an endurance and attention problem before it is a sensing problem: the limiting factor was rarely how long something could stay aloft, but how much human attention its output consumed.
 Does Rewind Dynamics field ISR systems today?
 No. All our work is at research-and-development stage, framed conceptually, with no specifications or performance figures published. Our first end-to-end real-world mission test is planned for April 2027.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+3 DecemberSafety and rescue
+Drones that respond to car crashes by themselves
+The University of California, Riverside, received $3.8 million in federal funds to link crash detection, drones and medical supplies.
+DroneLife
+20 AugustSafety and rescue
+Thermal drones find hidden hotspots on English moorland
+United Utilities is searching for heat left underground after summer fires in the north-west, so that crews can deal with it before it reignites.
+DroneLife
+10 AugustSafety and rescue
+Drones to carry whole blood to trauma scenes in Florida
+Hillsborough County's programme aims to bring blood to first responders in under three minutes. The fire service, a hospital and a blood bank are working on it together.
+DroneLife
 Get in touch
 We share technical detail with programmes and evaluators under appropriate terms.
 Contact usAll applications
@@ -2131,6 +2734,24 @@ Partners and programmes
 How defence programmes and integrators engage with us.
 Facility expansion
 When and why we expanded our engineering facility.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberSpace
+China plans an uncrewed Moon landing test in 2027
+The mission includes a launch from the surface, a key step before sending a crew.
+SpaceNews
+21 DecemberSpace
+Starship booster caught on 16th flight
+SpaceX called it a key step towards a rocket that can be fully reused.
+SpaceNews
+18 DecemberSpace
+NASA gives more detail on its Moon base
+An updated architecture report describes the goals, while the first elements face delays.
+SpaceNews
+18 DecemberSpace
+US Senate passes a NASA authorisation act
+It is the first standalone law of its kind in nearly a decade and now goes to the president.
+SpaceNews
 Get in touch
 Visits are by arrangement. Tell us who you are and what you would like to discuss.
 Contact usAbout the company
@@ -2192,6 +2813,24 @@ AI assurance
 How a trained model is challenged before release.
 Edge AI
 The size, weight and power budget models must fit.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+8 DecemberAI and cyber
+Space industry group calls for stronger AI security
+Space ISAC recommended continuous testing of autonomous systems used in critical satellite operations.
+SpaceNews
+4 DecemberAI and cyber
+Three firms to connect military space centres
+Anduril, Leonardo DRS and Snowflake will work on Project Hydra, which aims to join operations centres without replacing their ground systems.
+SpaceNews
+1 NovemberAI and cyber
+Google runs an AI model on a chip in orbit
+A Planet Labs spacecraft demonstrated the company's data-centre processor in space.
+SpaceNews
+7 OctoberAI and cyber
+Pentagon tries AI for handling sensitive information
+A pilot programme will test whether software can speed up classification and declassification, which a memo called outdated.
+DefenseScoop
 Get in touch
 See our open roles, or contact us about machine learning.
 Open rolesAI overview
@@ -2248,6 +2887,24 @@ Simulation and test
 Where missions are rehearsed.
 Human–machine teaming
 The person using the tool.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+14 SeptemberAI and cyber
+Pentagon sets rules for software written with AI
+Guidance on AI-assisted development was signed on 31 August and took effect on 8 September.
+DefenseScoop
+31 AugustAI and cyber
+Two more chatbots join the Pentagon's AI portal
+Grok and ChatGPT were added next to Gemini in the department's shared generative AI service.
+DefenseScoop
+11 AugustAI and cyber
+US Air Force looks to AI to predict aircraft faults
+Officials described early work on tools that spot failures before they happen. One general said the service has its foot in the pool but needs to go deeper.
+DefenseScoop
 Get in touch
 We welcome contact from prime contractors and integrators.
 Contact usPartners
@@ -2310,6 +2967,24 @@ What is inertial dead reckoning?
 Using motion sensors, accelerometers and gyroscopes, to carry a position estimate forward without any outside reference. It is accurate over short intervals and completely immune to jamming, but it drifts steadily over time, which is why it is always paired with something that periodically corrects it.
 Why does stated uncertainty matter more than accuracy?
 A system that reports 'my estimate has degraded and I no longer trust it' gives the operator something actionable. A system that keeps reporting a confident figure as its error grows gives them a trap. The confidence of the estimate is reported with every position.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+14 OctoberNavigation
+Start-up shows navigation signals in a new band
+TrustPoint demonstrated C-band signals with a Calian antenna. It is building a low-orbit network intended to complement GPS.
+SpaceNews
+13 OctoberNavigation
+Position from phone masts when GPS is jammed
+Israeli company Elsight announced a system that combines mobile network measurements with other sources and flags false satellite signals.
+DroneLife
+25 SeptemberNavigation
+Helping drones navigate without GPS
+Massachusetts company Skyline Nav AI uses cameras and sensors to guide aircraft when satellite signals are blocked or disrupted.
+DroneLife
+8 SeptemberNavigation
+Quantum sensor guides a jet over the Pacific
+The Defense Innovation Unit and Honeywell flew a magnetic navigation system on an Embraer 170 between Seattle and southern Alaska. It finds position from the Earth's magnetic field.
+DefenseScoop
 Get in touch
 We are interested in hearing from people who work on state estimation, SLAM or resilient positioning.
 Open rolesAll capabilities
@@ -2340,6 +3015,24 @@ The people who join now will shape both the technology and the company. If that 
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 An update on the team and the disciplines we are recruiting for.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+10 NovemberUncrewed systems
+Up to $450 million loan for US drone manufacturing
+The Pentagon's Office of Strategic Capital made a conditional commitment to Neros for production of small drones and parts.
+DroneLife
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2367,6 +3060,24 @@ Edge AI is harder to build. It means designing models and software that run in r
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Why our systems process data on the platform and do not depend on the cloud.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2393,6 +3104,24 @@ More space means more people. If you want to work on hard autonomy problems at a
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 We have expanded our engineering facility, with more space and better test infrastructure.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+9 NovemberUncrewed systems
+First long-range drone authorisation over the Gulf
+Skyways will fly from a Shell site in Louisiana to an offshore platform, combining a pipeline inspection with a simulated delivery.
+DroneLife
+6 NovemberUncrewed systems
+Axon invests $1.2 billion in Skydio
+The deal gives Axon a 37 percent stake and exclusive rights to sell Skydio drones to public safety agencies in the US and Canada.
+DroneLife
+5 NovemberUncrewed systems
+Zipline raises $1.5 billion
+The funding values the drone delivery company at $21.5 billion and pays for manufacturing, hiring and sites across the United States.
+DroneLife
+3 NovemberUncrewed systems
+Satellite links for drones move closer to wide use
+Galaxy 1 Communications and Viasat agreed to expand commercial support for the Velaris service after two years of testing.
+DroneLife
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2423,6 +3152,24 @@ A first mission test is a beginning, not a finish line. It marks the point where
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Our work so far has been in development and simulation. In April 2027 we plan to carry out our first real-world mission test.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+27 OctoberUncrewed systems
+Sweden to patrol the Baltic with uncrewed vessels
+Four Saildrone Voyagers will operate for 360 days each to watch territorial waters and the economic zone.
+DroneLife
+8 OctoberUncrewed systems
+Cargo drones serve turbines at a North Sea wind farm
+Ørsted and Skyports flew maintenance kits of up to 65 kilograms at Hornsea 2 during a four-week trial.
+DroneLife
+7 OctoberUncrewed systems
+UK to get a national drone testing centre
+The Satellite Applications Catapult will build it at Westcott in Buckinghamshire, so that companies can collect safety evidence under repeatable conditions.
+DroneLife
+30 SeptemberUncrewed systems
+US Navy to buy 30 robotic ships
+The vessels are expected to cost $40 million each on average. The news came days after the service set up a centre for robotic and autonomous warfare.
+DefenseScoop
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2455,6 +3202,24 @@ We are at the very beginning, and there is a great deal to do. If you are an eng
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Rewind Dynamics has been founded to design and build autonomous systems for defence.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 DecemberDefence
+Japan adds space defence to its national strategy
+The document calls for ways to disrupt an enemy's use of space while protecting Japanese satellites.
+SpaceNews
+25 NovemberDefence
+New UK trade group for autonomous systems
+Autonomous UK launched with 16 founding members to work on barriers to testing, procurement and production.
+DroneLife
+18 NovemberDefence
+Seven laser systems chosen for counter-drone trial
+The live test in Utah was planned for mid-December and could lead directly to orders.
+DroneLife
+31 OctoberDefence
+UK tightens terms for foreign defence bidders
+A new offset policy could ask overseas contractors to generate British industrial benefits worth up to the full value of a large contract.
+SpaceNews
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2482,6 +3247,24 @@ This isn't a constraint we tolerate; it's a principle we design toward. It is a 
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Our position on responsible autonomy, and why a person must stay in command.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+13 OctoberDefence
+US Army sets up a command for autonomy
+A three-star general will lead it, and its first work will be on corps-level systems. The Army did not say who will hold the post.
+DefenseScoop
+2 OctoberDefence
+US tests counter-drone equipment with local police
+The Department of Homeland Security gave first responders hands-on time with commercial systems before they decide what to buy.
+DroneLife
+30 SeptemberDefence
+US creates an Autonomous Warfare Command
+The new organisation is meant to bring military drone work together. It was announced in a speech at Quantico, Virginia, on 30 September.
+DefenseScoop
+25 SeptemberDefence
+Next US counter-drone demonstration will be in a city
+Northern Command's recurring joint tests move to an urban area for the first time.
+DefenseScoop
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2510,6 +3293,24 @@ We're glad to be one of them.
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 Our view on why defence forces should be able to understand and own the autonomous systems they depend on.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 SeptemberDefence
+Counter-drone exercise adds a shared command platform
+An autonomous command-and-control system brought something new to US Northern Command's Falcon Peak series.
+DefenseScoop
+16 SeptemberDefence
+"Hunted by autonomous systems": a warning from the top US officer
+General Dan Caine said forces must now assume they will be tracked in real time, jammed across the spectrum and pursued by machines.
+DefenseScoop
+27 AugustDefence
+Drone parts printed at sea aboard a US Navy ship
+Firestorm Labs made more than 1,000 components during a two-week voyage on the USS Essex, to test whether spares and airframes can be produced on board.
+DroneLife
+24 AugustDefence
+US military prepares a ground robot demonstration
+GroundBreaker 1, an event for uncrewed ground vehicles, was scheduled for mid-October at Camp Grafton in North Dakota.
+DefenseScoop
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2537,6 +3338,24 @@ To discuss our work in this area, please reach out.
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 How small autonomous systems can help dismounted teams.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+29 SeptemberUncrewed systems
+$100 million challenge for low-cost surveillance aircraft
+The Defense Innovation Unit invited US and international makers to compete, with up to $250 million more planned for development and production.
+DroneLife
+29 SeptemberUncrewed systems
+Matternet shows a rooftop delivery system
+The M3 combines a new aircraft, a dock and a drop box, so that a shop or hospital can send items without staff on the roof. Service is planned for late 2027.
+DroneLife
+17 SeptemberUncrewed systems
+North Dakota shows medical and farm flights on one network
+State aviation officials watched live demonstrations on Vantis, a statewide system for flights beyond the pilot's line of sight.
+DroneLife
+15 SeptemberUncrewed systems
+How robotic wingmen might be used in Europe
+The head of US Air Forces in Europe gave reporters examples of how the new uncrewed aircraft could support operations there.
+DefenseScoop
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2566,6 +3385,24 @@ This is the start of a long, careful process, and we'll be deliberate about what
 — Rewind Dynamics · Newsroom
 Back to Newsroom
 We have begun development of our first autonomous unmanned aerial system.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+14 SeptemberUncrewed systems
+US Air Force plans 500 robotic wingmen by 2032
+The first two types now have names: the General Atomics FQ-42A Vengeance and the Anduril FQ-44A Fury.
+DefenseScoop
+2 SeptemberUncrewed systems
+A denser battery cell for long-endurance drones
+Amprius Technologies introduced a silicon-anode cell that it says delivers 500 watt-hours per kilogram at a one-hour discharge rate.
+DroneLife
+1 SeptemberUncrewed systems
+US Navy starts looking for its first uncrewed wingman
+A request for information asks for a carrier-capable aircraft that could be demonstrated and certified within three years of an award.
+DefenseScoop
+28 AugustUncrewed systems
+Kansas farms to get a long-range drone network
+Thales and Kelly Hills Unmanned Systems will support spraying, seeding and crop scouting beyond the pilot's line of sight.
+DroneLife
 Get in touch
 For more information, write to press@rewinddynamics.com.
 Contact usOur systems
@@ -2620,6 +3457,49 @@ Press and media kit
 Boilerplate, fast facts and brand assets for journalists.
 Research and concepts
 The ideas we're actively working on.
+World news
+Short summaries of reports by other organisations, each linked to its source.
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+24 DecemberRules
+155 more UK defence sites become drone-free zones
+Restricted airspace was introduced on 24 December to protect bases from hostile drones.
+GOV.UK
+24 DecemberSpace
+China plans an uncrewed Moon landing test in 2027
+The mission includes a launch from the surface, a key step before sending a crew.
+SpaceNews
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+23 DecemberRules
+US bans sales of XAG farm drones
+The restriction also covers rebranded DJI products, including equipment that was approved earlier.
+DroneLife
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+21 DecemberSpace
+Starship booster caught on 16th flight
+SpaceX called it a key step towards a rocket that can be fully reused.
+SpaceNews
+All 145 stories
 
 ======================================================================
 URL: https://rewinddynamics.com/partners
@@ -2658,6 +3538,24 @@ Investorsinvestors@rewinddynamics.com
 Presspress@rewinddynamics.com
 BasedWorking worldwide
 Please do not send sensitive, classified or export-controlled material through this website or by unsecured email. Tell us that you have something to discuss and we will arrange an appropriate channel. See our privacy notice for how we handle what you send.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+25 AugustUncrewed systems
+India's Airbound raises $37 million for light delivery drones
+The Bengaluru company also signed an agreement with the state of Andhra Pradesh, where it plans 10,000 flights a day.
+DroneLife
+19 AugustUncrewed systems
+Saildrone opens a European headquarters in Copenhagen
+The maker of uncrewed surface vessels announced three build contracts with yards in Northern Europe, including one in the Netherlands.
+DroneLife
+17 AugustUncrewed systems
+US Air Force tests ground control for robotic wingmen
+Prototypes of a command and control enclave were tried out. The system is meant to manage the uncrewed aircraft that will fly alongside crewed fighters.
+DefenseScoop
+17 AugustUncrewed systems
+Uber and Zipline aim for a million drone deliveries a day
+The two companies plan to start with Uber Eats customers in existing US markets later in 2026, and to reach the million mark by 2029.
+DroneLife
 Get in touch
 Tell us about your organisation and what you are working on.
 Contact usAbout the company
@@ -2719,6 +3617,24 @@ Autonomy
 What the system does with the picture perception produces.
 Navigation
 Using what the system sees to work out where it is.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+3 DecemberSafety and rescue
+Rome hospitals exchange samples by drone at night
+Three round trips on a 5.5 kilometre route carried items including blood bags, a cornea and a compact heart-lung support system.
+sUAS News
+30 NovemberSafety and rescue
+Drone-delivered defibrillator helps save a life in Sweden
+A man in Askim survived a cardiac arrest at home after a drone was sent with the device.
+DroneLife
+29 NovemberSafety and rescue
+Air ambulance pilots can see nearby drones
+Everdrone and Avincis tested equipment in Sweden that shows emergency drones on a helicopter's existing navigation display.
+DroneLife
+19 NovemberSafety and rescue
+Drones that perch on power lines to recharge
+Munich's Nomadic raised $6 million. Its aircraft land on live lines, charge from them and look for weak points.
+DroneLife
 Get in touch
 See our open roles, or contact us about research collaboration.
 Open rolesAll capabilities
@@ -2839,6 +3755,24 @@ Share cardDownload image ↓
 WordmarkRewind Dynamics
 Colour#15191B · accent #3C4F35
 Fast facts
+From the world news
+Reports by other organisations, summarised by us. See all world news
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+18 DecemberDefence
+Japan adds space defence to its national strategy
+The document calls for ways to disrupt an enemy's use of space while protecting Japanese satellites.
+SpaceNews
+21 AugustDefence
+US plans a directed-energy "shoot-off" against drones
+Officials leading the government's counter-drone task force gave new details of a pilot programme to compare directed-energy systems side by side.
+DefenseScoop
+14 AugustDefence
+US commander repeats warning on drone defences at home
+A senior officer at US Northern Command said drone swarms are in daily use around the world and that the country is not yet ready to deal with them.
+DefenseScoop
 Get in touch
 Media enquiries
 We can help with facts, background and interviews.
@@ -2966,6 +3900,24 @@ Simulation and test
 How behaviour is proven before it reaches hardware.
 Security and compliance
 Our security, export-control and conduct obligations.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+3 SeptemberRules
+US and European regulators compare notes on long-range flights
+Officials from the FAA and EASA said their rulebooks differ, but that risk, data and crowded low-level airspace are problems they share.
+DroneLife
+2 SeptemberRules
+California moves to keep drones 400 feet from concerts
+The State Assembly passed a bill covering ticketed outdoor events and amusement parks. Lawyers question whether a state can set such limits on airspace.
+DroneLife
+20 AugustRules
+US rule could require drone makers to disclose what is inside
+A proposal published on 7 August would ask manufacturers for detailed information about hardware and software. Farm and commercial drones could be affected.
+DroneLife
+17 AugustRules
+FAA sets out what comes after NextGen
+A new fact sheet says the main parts of the airspace modernisation programme are working, and begins to describe how drones and new aircraft types will fit in.
+DroneLife
 Get in touch
 Evaluators and programme partners can review our approach under appropriate terms.
 Contact usPartners
@@ -3045,6 +3997,24 @@ Is this research fielded or theoretical?
 These are concept-level research directions, described publicly at a high level by design. They are not products. We share the shape of each idea and why it matters, and keep the engineering for the people who need it.
 Why describe research publicly at all?
 To explain our thinking to customers, partners and potential recruits, including on problems we have not solved. It also lets partners and researchers working on the same questions find us.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 NovemberNavigation
+AI detects false GPS from motion alone
+Researchers at East Texas A&M studied 96 drone flights. Pretrained models were best at flagging unreliable positions without using the GPS readings.
+DroneLife
+6 NovemberNavigation
+Warning on civil risk from military jamming tests
+The head of the GPS Innovation Alliance raised concerns after a fatal aircraft crash near a military test range.
+DefenseScoop
+30 OctoberNavigation
+India launches a navigation satellite
+The spacecraft is meant to restore the country's regional positioning system.
+SpaceNews
+20 OctoberNavigation
+Xona launches six satellites for commercial navigation
+A cluster of four will test positioning that does not depend on GPS, for civil and defence customers.
+SpaceNews
 Get in touch
 Detail is shared privately with partners and evaluators, under appropriate terms.
 Contact usOur technology
@@ -3095,6 +4065,24 @@ BoundsClear limits on what a system will do
 InterveneSupervise and stop at any time
 RecordEvery decision logged and reviewable
 AssessThorough after-action review, every run
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+14 AugustRules
+New US tariffs on imported drones and parts
+A proclamation dated 13 August sets rates from 25 to 100 percent after a national security investigation. Qualifying allied supply chains pay less, and US manufacturing receives incentives.
+DroneLife
+10 AugustRules
+DJI says a "military-grade" label could catch civilian drones
+The Chinese manufacturer told US operators that a proposal by the Federal Communications Commission could reach aircraft used in farming, inspection and public safety, not only military models.
+DroneLife
+7 AugustRules
+FAA proposes $289,215 penalty over unlicensed crop flights
+The US aviation regulator alleges that a Washington state company, Gorge Drones, flew agricultural drone jobs in early 2025 without the certification they require. The case covers 15 flights.
+DroneLife
 Get in touch
 Contact us with questions about responsible autonomy.
 Contact usOur technology
@@ -3158,6 +4146,24 @@ Partners
 How we engage, and what we expect from those we work with.
 Quality and assurance
 How we establish that a system does what we say it does.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 DecemberRules
+155 more UK defence sites become drone-free zones
+Restricted airspace was introduced on 24 December to protect bases from hostile drones.
+GOV.UK
+23 DecemberRules
+US bans sales of XAG farm drones
+The restriction also covers rebranded DJI products, including equipment that was approved earlier.
+DroneLife
+21 DecemberRules
+US eases export rules on spacecraft parts
+More than a dozen components and services leave the arms regulations, which should help US companies compete.
+SpaceNews
+17 DecemberRules
+US Congress passes helicopter safety act
+The ROTOR Act passed the House by 413 votes to 9. It expands aircraft tracking and strengthens collision avoidance.
+DroneLife
 Get in touch
 Contact us with a compliance, security or export control question.
 Contact usAbout the company
@@ -3236,6 +4242,24 @@ What is cross-cueing?
 Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a raw detection into a visual confirmation. This helps to resolve differences between sensors.
 What does 'track picture' mean?
 A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value, as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+14 OctoberNavigation
+Start-up shows navigation signals in a new band
+TrustPoint demonstrated C-band signals with a Calian antenna. It is building a low-orbit network intended to complement GPS.
+SpaceNews
+13 OctoberNavigation
+Position from phone masts when GPS is jammed
+Israeli company Elsight announced a system that combines mobile network measurements with other sources and flags false satellite signals.
+DroneLife
+25 SeptemberNavigation
+Helping drones navigate without GPS
+Massachusetts company Skyline Nav AI uses cameras and sensors to guide aircraft when satellite signals are blocked or disrupted.
+DroneLife
+8 SeptemberNavigation
+Quantum sensor guides a jet over the Pacific
+The Defense Innovation Unit and Honeywell flew a magnetic navigation system on an Embraer 170 between Seattle and southern Alaska. It finds position from the Earth's magnetic field.
+DefenseScoop
 Get in touch
 We welcome contact from companies that build sensors, fusion or tracking.
 Contact usAll capabilities
@@ -3292,6 +4316,24 @@ Systems engineering
 Turning tested software into dependable hardware.
 Responsible autonomy
 Thorough after-action assessment as a standing commitment.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+3 NovemberSafety and rescue
+Flexible drone survives collisions
+ETH Zurich's FlexiQuad can hit an obstacle and keep flying, which could help searches in confined spaces.
+DroneLife
+19 OctoberSafety and rescue
+Heavy-lift drone evacuates a wounded soldier in Ukraine
+Ukrainian forces reported the first documented rescue of this kind. It points to a possible use where ground rescue is too dangerous.
+DroneLife
+2 OctoberSafety and rescue
+Drone incursions at wildfires rise sharply in 2026
+US data shows more interrupted firefighting flights during an unusually severe season, and more enforcement action as a result.
+DroneLife
+2 OctoberSafety and rescue
+Forest sensors and drones win wildfire award
+Berlin's Dryad Networks received $800,000 after its sensor network and drones detected, checked and suppressed test fires in Alaska.
+DroneLife
 Get in touch
 See our open roles in simulation and test.
 Open rolesOur technology
@@ -3346,6 +4388,24 @@ Security and compliance
 Screening, export control and how we handle information.
 Systems engineering
 How components become one dependable machine.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+15 DecemberRules
+US long-range drone rule may slip to 2027
+A press report said objections from the Pentagon could delay the regulation further.
+DroneLife
+15 DecemberRules
+US drone imports fall while professional use grows
+FAA figures show import volumes down nearly 75 percent in 2025, with commercial registrations and pilot certificates still rising.
+sUAS News
+14 DecemberRules
+UK sets out new powers against hostile drones
+The government says the measures will strengthen security at defence sites and improve support for service personnel.
+GOV.UK
+8 DecemberRules
+Deadline passes without a US long-range drone rule
+The industry association AUVSI urged the administration to finish the regulation, known as Part 108.
+DroneLife
 Get in touch
 Tell us what you make and where it could be used.
 Contact usPartners
@@ -3396,6 +4456,24 @@ Ethics and business conduct
 How we expect our people and partners to behave.
 Human rights
 Our position on human rights and our supply chain.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+24 SeptemberSafety and rescue
+Wildfire prize for a ten-minute detection chain
+Fire Foresight, a Tasmanian company, won $500,000 from XPRIZE after linking fixed cameras, AI and drones to detect, verify and act on fires in Alaska.
+DroneLife
+22 SeptemberSafety and rescue
+Firefighting aircraft diverted at California's Timber Fire
+Unauthorised drones in restricted airspace again interrupted aerial work, this time in the Big Sur area.
+DroneLife
+21 SeptemberSafety and rescue
+Drones halt flights at Luxembourg Airport
+Nineteen incoming flights were diverted on the night of 18 September after unidentified drones were seen near and over the airport.
+DroneLife
+27 AugustSafety and rescue
+Japanese drone teams spend ten days on earthquake response
+After the Kumamoto earthquake, teams searched indoors, mapped two towns from the air and combined radar satellite data with AI to give responders one shared picture.
+DroneLife
 Get in touch
 Tell us if something here is wrong or missing.
 Contact usResponsible autonomy
@@ -3454,6 +4532,24 @@ Why is decentralised control important for a swarm?
 Because a central controller telling every member what to do becomes the single point of failure the swarm was meant to eliminate. Local decisions that add up to sensible group behaviour, surviving very limited and unreliable communication between members, are what make the idea robust.
 Is swarm autonomy fielded?
 No. It is a concept-level research direction at Rewind Dynamics, described here at a high level by design. The open engineering questions (tasking many as one, coordinating on almost no bandwidth, avoiding collisions in tight volumes, and keeping human command meaningful at scale) will decide whether it is practical.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+10 NovemberUncrewed systems
+Up to $450 million loan for US drone manufacturing
+The Pentagon's Office of Strategic Capital made a conditional commitment to Neros for production of small drones and parts.
+DroneLife
 Get in touch
 We are interested in hearing from people who work on decentralised coordination or multi-agent systems.
 Open rolesOur research
@@ -3507,6 +4603,24 @@ Machine learning
 Where synthetic data enters the pipeline.
 AI assurance
 How the result is judged.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
+8 DecemberAI and cyber
+Space industry group calls for stronger AI security
+Space ISAC recommended continuous testing of autonomous systems used in critical satellite operations.
+SpaceNews
+4 DecemberAI and cyber
+Three firms to connect military space centres
+Anduril, Leonardo DRS and Snowflake will work on Project Hydra, which aims to join operations centres without replacing their ground systems.
+SpaceNews
+1 NovemberAI and cyber
+Google runs an AI model on a chip in orbit
+A Planet Labs spacecraft demonstrated the company's data-centre processor in space.
+SpaceNews
 Get in touch
 We welcome contact from simulation specialists and research groups.
 Contact usPartners
@@ -3553,6 +4667,24 @@ Responsible autonomy
 Safety limits, oversight and thorough after-action assessment.
 Security and compliance
 How we handle security, information and export-control obligations.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+17 DecemberSpace
+Germany orders missile-warning satellites
+Airbus and OHB will build a pair of heat-sensing spacecraft, a capability that few countries have.
+SpaceNews
+17 DecemberSpace
+US weather agency expects no satellite gap
+A senior NOAA official told a hearing that he is confident coverage can be maintained.
+SpaceNews
+15 DecemberSpace
+Europe backs a start on its own human spaceflight plans
+Members of the European Space Agency agreed to redirect 260 million euros, ahead of larger decisions in two years.
+SpaceNews
+11 DecemberSpace
+Ten nations discuss space security in Oslo
+The UK joined partners in the Combined Space Operations Initiative.
+GOV.UK
 Get in touch
 See our open roles in systems engineering.
 Open rolesAll capabilities
@@ -3621,6 +4753,24 @@ Are any of these systems in service?
 No. All three families are under active research and development. Nothing has been fielded, we publish no specifications or performance figures, and our first end-to-end real-world mission test is planned for April 2027.
 Do your systems replace existing platforms?
 No: they are designed to integrate. The autonomy core is modular and is designed to work with existing platforms, sensors and command systems.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+9 NovemberUncrewed systems
+First long-range drone authorisation over the Gulf
+Skyways will fly from a Shell site in Louisiana to an offshore platform, combining a pipeline inspection with a simulated delivery.
+DroneLife
+6 NovemberUncrewed systems
+Axon invests $1.2 billion in Skydio
+The deal gives Axon a 37 percent stake and exclusive rights to sell Skydio drones to public safety agencies in the US and Canada.
+DroneLife
+5 NovemberUncrewed systems
+Zipline raises $1.5 billion
+The funding values the drone delivery company at $21.5 billion and pays for manufacturing, hiring and sites across the United States.
+DroneLife
+3 NovemberUncrewed systems
+Satellite links for drones move closer to wide use
+Galaxy 1 Communications and Viasat agreed to expand commercial support for the Velaris service after two years of testing.
+DroneLife
 Get in touch
 We share detail directly with partners, evaluators and armed forces.
 Contact usCapabilities
@@ -3685,6 +4835,24 @@ What does 'dismounted' mean?
 Operating on foot, away from a vehicle. Dismounted teams have the tightest constraints on what they can carry, which is why a tactical system has to be small, quick to deploy, light on logistics, and able to work without a constant communications link.
 Why is compute so hard on a small platform?
 A tactical system has to run capable perception and autonomy on hardware with a fraction of the power a larger platform can spare, drawing from the same small battery that also powers endurance and sensing. Every choice costs another, which is why edge-efficient intelligence is central to the problem.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+27 OctoberUncrewed systems
+Sweden to patrol the Baltic with uncrewed vessels
+Four Saildrone Voyagers will operate for 360 days each to watch territorial waters and the economic zone.
+DroneLife
+8 OctoberUncrewed systems
+Cargo drones serve turbines at a North Sea wind farm
+Ørsted and Skyports flew maintenance kits of up to 65 kilograms at Hornsea 2 during a four-week trial.
+DroneLife
+7 OctoberUncrewed systems
+UK to get a national drone testing centre
+The Satellite Applications Catapult will build it at Westcott in Buckinghamshire, so that companies can collect safety evidence under repeatable conditions.
+DroneLife
+30 SeptemberUncrewed systems
+US Navy to buy 30 robotic ships
+The vessels are expected to cost $40 million each on average. The news came days after the service set up a centre for robotic and autonomous warfare.
+DefenseScoop
 Get in touch
 Contact us if you evaluate, procure or field small autonomous systems.
 Contact usAll systems
@@ -3771,6 +4939,24 @@ What does the name Rewind Dynamics refer to?
 Our method. We test, we rewind the recording of what happened, assess it (what went right, what went wrong and why) and use that to make the next version better. Progress in autonomy comes from disciplined iteration, not a single flashy demonstration.
 Why build a layered, modular architecture?
 So each layer (compute, platform, perception, autonomy, mission) can be tested and improved on its own, and because the layers are shared across platform families, an improvement made for one benefits the others. Modularity also lets the autonomy integrate with existing platforms.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+18 NovemberNavigation
+AI detects false GPS from motion alone
+Researchers at East Texas A&M studied 96 drone flights. Pretrained models were best at flagging unreliable positions without using the GPS readings.
+DroneLife
 Get in touch
 We share more with partners and evaluators under appropriate terms.
 Contact usCapabilities
@@ -3824,6 +5010,24 @@ About the company
 Story, mission and how we work.
 First mission test
 What our April 2027 milestone involves.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+25 NovemberDefence
+New UK trade group for autonomous systems
+Autonomous UK launched with 16 founding members to work on barriers to testing, procurement and production.
+DroneLife
+18 NovemberDefence
+Seven laser systems chosen for counter-drone trial
+The live test in Utah was planned for mid-December and could lead directly to orders.
+DroneLife
+31 OctoberDefence
+UK tightens terms for foreign defence bidders
+A new offset policy could ask overseas contractors to generate British industrial benefits worth up to the full value of a large contract.
+SpaceNews
+13 OctoberDefence
+US Army sets up a command for autonomy
+A three-star general will lead it, and its first work will be on corps-level systems. The Army did not say who will hold the post.
+DefenseScoop
 Get in touch
 Our first end-to-end mission test is planned for April 2027.
 Contact usNewsroom
@@ -3915,6 +5119,24 @@ What is ISR, and how do UAVs support it?
 ISR stands for intelligence, surveillance and reconnaissance: finding out what is happening somewhere so decisions rest on fact. Autonomous UAVs help because they do not lose attention over long uneventful periods and can report what they find without streaming raw video for review.
 Are Rewind Dynamics UAVs in service?
 No. All our systems are under active research and development. Nothing has been fielded, and our first end-to-end real-world mission test is planned for April 2027.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+29 SeptemberUncrewed systems
+$100 million challenge for low-cost surveillance aircraft
+The Defense Innovation Unit invited US and international makers to compete, with up to $250 million more planned for development and production.
+DroneLife
+29 SeptemberUncrewed systems
+Matternet shows a rooftop delivery system
+The M3 combines a new aircraft, a dock and a drop box, so that a shop or hospital can send items without staff on the roof. Service is planned for late 2027.
+DroneLife
+17 SeptemberUncrewed systems
+North Dakota shows medical and farm flights on one network
+State aviation officials watched live demonstrations on Vantis, a statewide system for flights beyond the pilot's line of sight.
+DroneLife
+15 SeptemberUncrewed systems
+How robotic wingmen might be used in Europe
+The head of US Air Forces in Europe gave reporters examples of how the new uncrewed aircraft could support operations there.
+DefenseScoop
 Get in touch
 We share technical detail with partners, evaluators and defence programmes under appropriate terms.
 Contact usAll systems
@@ -3967,6 +5189,24 @@ Privacy policy
 What this website collects and why.
 Contact
 For all other enquiries.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+7 OctoberAI and cyber
+Pentagon tries AI for handling sensitive information
+A pilot programme will test whether software can speed up classification and declassification, which a memo called outdated.
+DefenseScoop
+14 SeptemberAI and cyber
+Pentagon sets rules for software written with AI
+Guidance on AI-assisted development was signed on 31 August and took effect on 8 September.
+DefenseScoop
+31 AugustAI and cyber
+Two more chatbots join the Pentagon's AI portal
+Grok and ChatGPT were added next to Gemini in the department's shared generative AI service.
+DefenseScoop
+11 AugustAI and cyber
+US Air Force looks to AI to predict aircraft faults
+Officials described early work on tools that spot failures before they happen. One general said the service has its foot in the pool but needs to go deeper.
+DefenseScoop
 Get in touch
 Contact us if your question is not answered here.
 Contact usSecurity and compliance
@@ -4022,6 +5262,817 @@ Capability statement
 Company data and core competencies.
 Security and compliance
 Information security and export control.
+From the world news
+Reports by other organisations, summarised by us. See all world news
+2 OctoberDefence
+US tests counter-drone equipment with local police
+The Department of Homeland Security gave first responders hands-on time with commercial systems before they decide what to buy.
+DroneLife
+30 SeptemberDefence
+US creates an Autonomous Warfare Command
+The new organisation is meant to bring military drone work together. It was announced in a speech at Quantico, Virginia, on 30 September.
+DefenseScoop
+25 SeptemberDefence
+Next US counter-drone demonstration will be in a city
+Northern Command's recurring joint tests move to an urban area for the first time.
+DefenseScoop
+23 SeptemberDefence
+Counter-drone exercise adds a shared command platform
+An autonomous command-and-control system brought something new to US Northern Command's Falcon Peak series.
+DefenseScoop
 Get in touch
 Contact us if your question is not answered here.
 Contact usPartners
+
+======================================================================
+URL: https://rewinddynamics.com/world-news-2026-08
+======================================================================
+World news, August 2026 | Rewind Dynamics
+
+Home/Newsroom/World news/August 2026
+August 2026
+22 stories from the month, newest first.
+Stories
+AllUncrewed systemsRulesDefenceAI and cyberSpaceSafety and rescue
+31 AugustAI and cyber
+Two more chatbots join the Pentagon's AI portal
+Grok and ChatGPT were added next to Gemini in the department's shared generative AI service.
+DefenseScoop
+28 AugustUncrewed systems
+Kansas farms to get a long-range drone network
+Thales and Kelly Hills Unmanned Systems will support spraying, seeding and crop scouting beyond the pilot's line of sight.
+DroneLife
+27 AugustDefence
+Drone parts printed at sea aboard a US Navy ship
+Firestorm Labs made more than 1,000 components during a two-week voyage on the USS Essex, to test whether spares and airframes can be produced on board.
+DroneLife
+27 AugustSafety and rescue
+Japanese drone teams spend ten days on earthquake response
+After the Kumamoto earthquake, teams searched indoors, mapped two towns from the air and combined radar satellite data with AI to give responders one shared picture.
+DroneLife
+26 AugustSafety and rescue
+Stray drones ground firefighting aircraft in Oregon
+Five unauthorised flights over the Wrights Spring Fire stopped aerial work. Crews in the western United States say the problem keeps coming back.
+DroneLife
+25 AugustUncrewed systems
+India's Airbound raises $37 million for light delivery drones
+The Bengaluru company also signed an agreement with the state of Andhra Pradesh, where it plans 10,000 flights a day.
+DroneLife
+24 AugustDefence
+US military prepares a ground robot demonstration
+GroundBreaker 1, an event for uncrewed ground vehicles, was scheduled for mid-October at Camp Grafton in North Dakota.
+DefenseScoop
+21 AugustDefence
+US plans a directed-energy "shoot-off" against drones
+Officials leading the government's counter-drone task force gave new details of a pilot programme to compare directed-energy systems side by side.
+DefenseScoop
+21 AugustSafety and rescue
+Cat-like claws help a drone land on steep ice
+Researchers at the Université de Sherbrooke in Canada built the Ice Dart, a multirotor with retractable claws that hold on to steep, uneven ice.
+DroneLife
+20 AugustRules
+US rule could require drone makers to disclose what is inside
+A proposal published on 7 August would ask manufacturers for detailed information about hardware and software. Farm and commercial drones could be affected.
+DroneLife
+20 AugustSafety and rescue
+Thermal drones find hidden hotspots on English moorland
+United Utilities is searching for heat left underground after summer fires in the north-west, so that crews can deal with it before it reignites.
+DroneLife
+19 AugustUncrewed systems
+Saildrone opens a European headquarters in Copenhagen
+The maker of uncrewed surface vessels announced three build contracts with yards in Northern Europe, including one in the Netherlands.
+DroneLife
+17 AugustUncrewed systems
+US Air Force tests ground control for robotic wingmen
+Prototypes of a command and control enclave were tried out. The system is meant to manage the uncrewed aircraft that will fly alongside crewed fighters.
+DefenseScoop
+17 AugustRules
+FAA sets out what comes after NextGen
+A new fact sheet says the main parts of the airspace modernisation programme are working, and begins to describe how drones and new aircraft types will fit in.
+DroneLife
+17 AugustUncrewed systems
+Uber and Zipline aim for a million drone deliveries a day
+The two companies plan to start with Uber Eats customers in existing US markets later in 2026, and to reach the million mark by 2029.
+DroneLife
+14 AugustDefence
+US commander repeats warning on drone defences at home
+A senior officer at US Northern Command said drone swarms are in daily use around the world and that the country is not yet ready to deal with them.
+DefenseScoop
+14 AugustRules
+New US tariffs on imported drones and parts
+A proclamation dated 13 August sets rates from 25 to 100 percent after a national security investigation. Qualifying allied supply chains pay less, and US manufacturing receives incentives.
+DroneLife
+13 AugustSpace
+Five companies picked to show links for a military space network
+The US Space Force chose Amazon, Lockheed Martin, Northrop Grumman, Rocket Lab and York Space Systems to demonstrate connections for its planned Space Data Network.
+DefenseScoop
+11 AugustAI and cyber
+US Air Force looks to AI to predict aircraft faults
+Officials described early work on tools that spot failures before they happen. One general said the service has its foot in the pool but needs to go deeper.
+DefenseScoop
+10 AugustRules
+DJI says a "military-grade" label could catch civilian drones
+The Chinese manufacturer told US operators that a proposal by the Federal Communications Commission could reach aircraft used in farming, inspection and public safety, not only military models.
+DroneLife
+10 AugustSafety and rescue
+Drones to carry whole blood to trauma scenes in Florida
+Hillsborough County's programme aims to bring blood to first responders in under three minutes. The fire service, a hospital and a blood bank are working on it together.
+DroneLife
+7 AugustRules
+FAA proposes $289,215 penalty over unlicensed crop flights
+The US aviation regulator alleges that a Washington state company, Gorge Drones, flew agricultural drone jobs in early 2025 without the certification they require. The case covers 15 flights.
+DroneLife
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.
+September 2026All months
+
+======================================================================
+URL: https://rewinddynamics.com/world-news-2026-09
+======================================================================
+World news, September 2026 | Rewind Dynamics
+
+Home/Newsroom/World news/September 2026
+September 2026
+24 stories from the month, newest first.
+Stories
+AllUncrewed systemsRulesDefenceAI and cyberNavigationSafety and rescue
+30 SeptemberUncrewed systems
+US Navy to buy 30 robotic ships
+The vessels are expected to cost $40 million each on average. The news came days after the service set up a centre for robotic and autonomous warfare.
+DefenseScoop
+30 SeptemberDefence
+US creates an Autonomous Warfare Command
+The new organisation is meant to bring military drone work together. It was announced in a speech at Quantico, Virginia, on 30 September.
+DefenseScoop
+29 SeptemberUncrewed systems
+$100 million challenge for low-cost surveillance aircraft
+The Defense Innovation Unit invited US and international makers to compete, with up to $250 million more planned for development and production.
+DroneLife
+29 SeptemberUncrewed systems
+Matternet shows a rooftop delivery system
+The M3 combines a new aircraft, a dock and a drop box, so that a shop or hospital can send items without staff on the roof. Service is planned for late 2027.
+DroneLife
+25 SeptemberDefence
+Next US counter-drone demonstration will be in a city
+Northern Command's recurring joint tests move to an urban area for the first time.
+DefenseScoop
+25 SeptemberNavigation
+Helping drones navigate without GPS
+Massachusetts company Skyline Nav AI uses cameras and sensors to guide aircraft when satellite signals are blocked or disrupted.
+DroneLife
+24 SeptemberSafety and rescue
+Wildfire prize for a ten-minute detection chain
+Fire Foresight, a Tasmanian company, won $500,000 from XPRIZE after linking fixed cameras, AI and drones to detect, verify and act on fires in Alaska.
+DroneLife
+23 SeptemberDefence
+Counter-drone exercise adds a shared command platform
+An autonomous command-and-control system brought something new to US Northern Command's Falcon Peak series.
+DefenseScoop
+22 SeptemberSafety and rescue
+Firefighting aircraft diverted at California's Timber Fire
+Unauthorised drones in restricted airspace again interrupted aerial work, this time in the Big Sur area.
+DroneLife
+21 SeptemberRules
+Beijing drone owners sell up before citywide ban
+New rules stop private ownership and storage of drones in the Chinese capital from 15 November.
+DroneLife
+21 SeptemberSafety and rescue
+Drones halt flights at Luxembourg Airport
+Nineteen incoming flights were diverted on the night of 18 September after unidentified drones were seen near and over the airport.
+DroneLife
+17 SeptemberUncrewed systems
+North Dakota shows medical and farm flights on one network
+State aviation officials watched live demonstrations on Vantis, a statewide system for flights beyond the pilot's line of sight.
+DroneLife
+16 SeptemberDefence
+"Hunted by autonomous systems": a warning from the top US officer
+General Dan Caine said forces must now assume they will be tracked in real time, jammed across the spectrum and pursued by machines.
+DefenseScoop
+15 SeptemberUncrewed systems
+How robotic wingmen might be used in Europe
+The head of US Air Forces in Europe gave reporters examples of how the new uncrewed aircraft could support operations there.
+DefenseScoop
+15 SeptemberRules
+Nationwide test of mobile networks for drones cleared
+A temporary waiver lets the US Department of Transportation measure phone coverage in the air for control links, collision avoidance and identification.
+DroneLife
+14 SeptemberUncrewed systems
+US Air Force plans 500 robotic wingmen by 2032
+The first two types now have names: the General Atomics FQ-42A Vengeance and the Anduril FQ-44A Fury.
+DefenseScoop
+14 SeptemberAI and cyber
+Pentagon sets rules for software written with AI
+Guidance on AI-assisted development was signed on 31 August and took effect on 8 September.
+DefenseScoop
+8 SeptemberNavigation
+Quantum sensor guides a jet over the Pacific
+The Defense Innovation Unit and Honeywell flew a magnetic navigation system on an Embraer 170 between Seattle and southern Alaska. It finds position from the Earth's magnetic field.
+DefenseScoop
+8 SeptemberRules
+US security agency asks drone industry about long-range rules
+The TSA planned technical roundtables on how companies' existing security practice could meet the requirements of the coming Part 108 rule.
+DroneLife
+4 SeptemberRules
+Public comments run heavily against US "military-grade" drone rule
+An analysis by Pilot Institute found that 3,770 of 3,824 readable filings opposed the proposal as written.
+DroneLife
+3 SeptemberRules
+US and European regulators compare notes on long-range flights
+Officials from the FAA and EASA said their rulebooks differ, but that risk, data and crowded low-level airspace are problems they share.
+DroneLife
+2 SeptemberUncrewed systems
+A denser battery cell for long-endurance drones
+Amprius Technologies introduced a silicon-anode cell that it says delivers 500 watt-hours per kilogram at a one-hour discharge rate.
+DroneLife
+2 SeptemberRules
+California moves to keep drones 400 feet from concerts
+The State Assembly passed a bill covering ticketed outdoor events and amusement parks. Lawyers question whether a state can set such limits on airspace.
+DroneLife
+1 SeptemberUncrewed systems
+US Navy starts looking for its first uncrewed wingman
+A request for information asks for a carrier-capable aircraft that could be demonstrated and certified within three years of an award.
+DefenseScoop
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.
+August 2026October 2026All months
+
+======================================================================
+URL: https://rewinddynamics.com/world-news-2026-10
+======================================================================
+World news, October 2026 | Rewind Dynamics
+
+Home/Newsroom/World news/October 2026
+October 2026
+27 stories from the month, newest first.
+Stories
+AllUncrewed systemsRulesDefenceAI and cyberSpaceNavigationSafety and rescue
+31 OctoberDefence
+UK tightens terms for foreign defence bidders
+A new offset policy could ask overseas contractors to generate British industrial benefits worth up to the full value of a large contract.
+SpaceNews
+30 OctoberNavigation
+India launches a navigation satellite
+The spacecraft is meant to restore the country's regional positioning system.
+SpaceNews
+29 OctoberRules
+More mobile spectrum opened to drones in the US
+Regulators lifted a decades-old limit on using the 800 MHz cellular band in the air, which frees 50 MHz.
+DroneLife
+29 OctoberSpace
+Vietnam signs the Artemis Accords
+It is the 78th country to do so in six years.
+SpaceNews
+27 OctoberUncrewed systems
+Sweden to patrol the Baltic with uncrewed vessels
+Four Saildrone Voyagers will operate for 360 days each to watch territorial waters and the economic zone.
+DroneLife
+24 OctoberSpace
+NASA's Swift telescope ends its mission
+The spacecraft was shut down in a decaying orbit after an attempt to raise it with a commercial vehicle failed.
+SpaceNews
+23 OctoberRules
+Draft standards for vertiports published
+The FAA updated its guidance on landing areas, charging and airport links for aircraft that take off vertically.
+DroneLife
+22 OctoberSpace
+Where else could people land on the Moon?
+A study recommended four sites beyond the south pole, including a farside crater and an Apollo landing site.
+SpaceNews
+20 OctoberSpace
+Uzbekistan joins the Artemis Accords
+It became the 77th country to sign the principles for peaceful space exploration.
+SpaceNews
+20 OctoberNavigation
+Xona launches six satellites for commercial navigation
+A cluster of four will test positioning that does not depend on GPS, for civil and defence customers.
+SpaceNews
+19 OctoberRules
+China revises its drone export controls
+Updated technical criteria for certain drones and parts take effect on 18 November, with a simpler process for exports that qualify.
+DroneLife
+19 OctoberSafety and rescue
+Heavy-lift drone evacuates a wounded soldier in Ukraine
+Ukrainian forces reported the first documented rescue of this kind. It points to a possible use where ground rescue is too dangerous.
+DroneLife
+19 OctoberSpace
+Japan launches a mission to bring back samples from Phobos
+It is the first attempt to return material from a moon of Mars.
+SpaceNews
+19 OctoberSpace
+Artemis 2 heat shield performed as expected
+Engineering studies found none of the unexpected erosion that was seen on the uncrewed Artemis 1 flight.
+SpaceNews
+16 OctoberRules
+New drone limits along the US–Mexico border
+Three federal departments announced airspace restrictions aimed at unauthorised flights. Civilian operators near the border are affected too.
+DroneLife
+14 OctoberSpace
+Rocket Lab's Neutron slips to 2027
+The company blamed problems with producing carbon composite parts for the new rocket.
+SpaceNews
+14 OctoberNavigation
+Start-up shows navigation signals in a new band
+TrustPoint demonstrated C-band signals with a Calian antenna. It is building a low-orbit network intended to complement GPS.
+SpaceNews
+13 OctoberDefence
+US Army sets up a command for autonomy
+A three-star general will lead it, and its first work will be on corps-level systems. The Army did not say who will hold the post.
+DefenseScoop
+13 OctoberNavigation
+Position from phone masts when GPS is jammed
+Israeli company Elsight announced a system that combines mobile network measurements with other sources and flags false satellite signals.
+DroneLife
+9 OctoberRules
+29 US governors ask for more counter-drone training
+The bipartisan group wants places for police, corrections officers and the National Guard as states take on new legal powers.
+DroneLife
+8 OctoberUncrewed systems
+Cargo drones serve turbines at a North Sea wind farm
+Ørsted and Skyports flew maintenance kits of up to 65 kilograms at Hornsea 2 during a four-week trial.
+DroneLife
+7 OctoberAI and cyber
+Pentagon tries AI for handling sensitive information
+A pilot programme will test whether software can speed up classification and declassification, which a memo called outdated.
+DefenseScoop
+7 OctoberUncrewed systems
+UK to get a national drone testing centre
+The Satellite Applications Catapult will build it at Westcott in Buckinghamshire, so that companies can collect safety evidence under repeatable conditions.
+DroneLife
+5 OctoberRules
+FAA funds 19 drone research projects
+The $12 million covers detect-and-avoid, communications, traffic management and identity checks for uncrewed aircraft.
+DroneLife
+2 OctoberDefence
+US tests counter-drone equipment with local police
+The Department of Homeland Security gave first responders hands-on time with commercial systems before they decide what to buy.
+DroneLife
+2 OctoberSafety and rescue
+Drone incursions at wildfires rise sharply in 2026
+US data shows more interrupted firefighting flights during an unusually severe season, and more enforcement action as a result.
+DroneLife
+2 OctoberSafety and rescue
+Forest sensors and drones win wildfire award
+Berlin's Dryad Networks received $800,000 after its sensor network and drones detected, checked and suppressed test fires in Alaska.
+DroneLife
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.
+September 2026November 2026All months
+
+======================================================================
+URL: https://rewinddynamics.com/world-news-2026-11
+======================================================================
+World news, November 2026 | Rewind Dynamics
+
+Home/Newsroom/World news/November 2026
+November 2026
+31 stories from the month, newest first.
+Stories
+AllUncrewed systemsRulesDefenceAI and cyberSpaceNavigationSafety and rescue
+30 NovemberSafety and rescue
+Drone-delivered defibrillator helps save a life in Sweden
+A man in Askim survived a cardiac arrest at home after a drone was sent with the device.
+DroneLife
+30 NovemberSpace
+NASA works on a Voyager 1 communications fault
+The problem has kept the distant probe from sending data, and overshadowed a mission milestone.
+SpaceNews
+29 NovemberSafety and rescue
+Air ambulance pilots can see nearby drones
+Everdrone and Avincis tested equipment in Sweden that shows emergency drones on a helicopter's existing navigation display.
+DroneLife
+27 NovemberSpace
+US reopens $13 billion satellite services programme
+New companies can now bid. SpaceX accounts for about 96 percent of recorded spending so far.
+SpaceNews
+25 NovemberDefence
+New UK trade group for autonomous systems
+Autonomous UK launched with 16 founding members to work on barriers to testing, procurement and production.
+DroneLife
+25 NovemberSpace
+White House asks for up to $2 billion more for Artemis
+The request to Congress gave few details of how the money would be spent.
+SpaceNews
+20 NovemberRules
+US adopts new rules for drone links and detection
+A unanimous vote on 19 November opened spectrum for drone communications, detection systems and aviation broadband.
+DroneLife
+19 NovemberSafety and rescue
+Drones that perch on power lines to recharge
+Munich's Nomadic raised $6 million. Its aircraft land on live lines, charge from them and look for weak points.
+DroneLife
+18 NovemberNavigation
+AI detects false GPS from motion alone
+Researchers at East Texas A&M studied 96 drone flights. Pretrained models were best at flagging unreliable positions without using the GPS readings.
+DroneLife
+18 NovemberDefence
+Seven laser systems chosen for counter-drone trial
+The live test in Utah was planned for mid-December and could lead directly to orders.
+DroneLife
+18 NovemberSpace
+NATO sets up a marketplace for satellite data
+The alliance is adapting US Space Force technology and plans to give members access to hundreds of commercial suppliers.
+SpaceNews
+17 NovemberSpace
+US auditors say space industry is stretched thin
+The Government Accountability Office recommended that the Pentagon manage its space suppliers across the whole department.
+DefenseScoop
+15 NovemberSpace
+Vulcan launch of Amazon satellites fails
+The rocket did not reach orbit on 15 November, in its first flight for nine months.
+SpaceNews
+14 NovemberSpace
+Electron reaches 100 launches
+Rocket Lab's small rocket passed the mark faster than any other commercial launcher.
+SpaceNews
+13 NovemberSpace
+Lunar spacesuit passes its critical design review
+Axiom Space is also working on a simpler version for the first Artemis landings.
+SpaceNews
+13 NovemberSpace
+China's Jupiter mission to attempt a landing on Callisto
+A call for instruments revealed that Tianwen-4 will carry a lander.
+SpaceNews
+13 NovemberSpace
+Starship's 15th test flies without a booster catch
+SpaceX had hoped to recover both stages for the first time, but called off the attempt on the booster.
+SpaceNews
+11 NovemberSpace
+China launches pathfinder for space science missions
+Four satellites will test instruments for later projects, including a radio array in lunar orbit.
+SpaceNews
+11 NovemberSpace
+Study to join commercial and military satellite networks
+The Space Development Agency awarded SpaceX a contract of nearly $10 million to look at laser links with missile-warning satellites.
+SpaceNews
+10 NovemberUncrewed systems
+Up to $450 million loan for US drone manufacturing
+The Pentagon's Office of Strategic Capital made a conditional commitment to Neros for production of small drones and parts.
+DroneLife
+9 NovemberRules
+US agencies agree how to stop drones safely
+A new memorandum covers action against unauthorised drones without putting civil aviation at risk.
+DefenseScoop
+9 NovemberUncrewed systems
+First long-range drone authorisation over the Gulf
+Skyways will fly from a Shell site in Louisiana to an offshore platform, combining a pipeline inspection with a simulated delivery.
+DroneLife
+7 NovemberSpace
+NASA awards new lunar lander contracts
+The awards cover a new generation of landers and transport for some missions to the planned base.
+SpaceNews
+6 NovemberNavigation
+Warning on civil risk from military jamming tests
+The head of the GPS Innovation Alliance raised concerns after a fatal aircraft crash near a military test range.
+DefenseScoop
+6 NovemberUncrewed systems
+Axon invests $1.2 billion in Skydio
+The deal gives Axon a 37 percent stake and exclusive rights to sell Skydio drones to public safety agencies in the US and Canada.
+DroneLife
+6 NovemberSpace
+Three companies to work on replacing NASA's relay satellites
+The next phase aims at a commercial successor to the agency's ageing data-relay network.
+SpaceNews
+5 NovemberUncrewed systems
+Zipline raises $1.5 billion
+The funding values the drone delivery company at $21.5 billion and pays for manufacturing, hiring and sites across the United States.
+DroneLife
+4 NovemberSpace
+A satellite in orbit responds to a voice command
+Researchers said that similar satellites could one day listen for distress calls from ships.
+SpaceNews
+3 NovemberSafety and rescue
+Flexible drone survives collisions
+ETH Zurich's FlexiQuad can hit an obstacle and keep flying, which could help searches in confined spaces.
+DroneLife
+3 NovemberUncrewed systems
+Satellite links for drones move closer to wide use
+Galaxy 1 Communications and Viasat agreed to expand commercial support for the Velaris service after two years of testing.
+DroneLife
+1 NovemberAI and cyber
+Google runs an AI model on a chip in orbit
+A Planet Labs spacecraft demonstrated the company's data-centre processor in space.
+SpaceNews
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.
+October 2026December 2026All months
+
+======================================================================
+URL: https://rewinddynamics.com/world-news-2026-12
+======================================================================
+World news, December 2026 | Rewind Dynamics
+
+Home/Newsroom/World news/December 2026
+December 2026
+41 stories from the month, newest first.
+Stories
+AllUncrewed systemsRulesDefenceAI and cyberSpaceSafety and rescue
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+24 DecemberRules
+155 more UK defence sites become drone-free zones
+Restricted airspace was introduced on 24 December to protect bases from hostile drones.
+GOV.UK
+24 DecemberSpace
+China plans an uncrewed Moon landing test in 2027
+The mission includes a launch from the surface, a key step before sending a crew.
+SpaceNews
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+23 DecemberRules
+US bans sales of XAG farm drones
+The restriction also covers rebranded DJI products, including equipment that was approved earlier.
+DroneLife
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+21 DecemberSpace
+Starship booster caught on 16th flight
+SpaceX called it a key step towards a rocket that can be fully reused.
+SpaceNews
+21 DecemberRules
+US eases export rules on spacecraft parts
+More than a dozen components and services leave the arms regulations, which should help US companies compete.
+SpaceNews
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
+18 DecemberDefence
+Japan adds space defence to its national strategy
+The document calls for ways to disrupt an enemy's use of space while protecting Japanese satellites.
+SpaceNews
+18 DecemberSpace
+NASA gives more detail on its Moon base
+An updated architecture report describes the goals, while the first elements face delays.
+SpaceNews
+18 DecemberSpace
+US Senate passes a NASA authorisation act
+It is the first standalone law of its kind in nearly a decade and now goes to the president.
+SpaceNews
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+17 DecemberRules
+US Congress passes helicopter safety act
+The ROTOR Act passed the House by 413 votes to 9. It expands aircraft tracking and strengthens collision avoidance.
+DroneLife
+17 DecemberSpace
+Germany orders missile-warning satellites
+Airbus and OHB will build a pair of heat-sensing spacecraft, a capability that few countries have.
+SpaceNews
+17 DecemberSpace
+US weather agency expects no satellite gap
+A senior NOAA official told a hearing that he is confident coverage can be maintained.
+SpaceNews
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+15 DecemberRules
+US long-range drone rule may slip to 2027
+A press report said objections from the Pentagon could delay the regulation further.
+DroneLife
+15 DecemberSpace
+Europe backs a start on its own human spaceflight plans
+Members of the European Space Agency agreed to redirect 260 million euros, ahead of larger decisions in two years.
+SpaceNews
+15 DecemberRules
+US drone imports fall while professional use grows
+FAA figures show import volumes down nearly 75 percent in 2025, with commercial registrations and pilot certificates still rising.
+sUAS News
+14 DecemberRules
+UK sets out new powers against hostile drones
+The government says the measures will strengthen security at defence sites and improve support for service personnel.
+GOV.UK
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
+11 DecemberSpace
+Ten nations discuss space security in Oslo
+The UK joined partners in the Combined Space Operations Initiative.
+GOV.UK
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+9 DecemberSpace
+Italy to build a habitat for NASA's Moon base
+In exchange, the Italian space agency will receive two seats on future Artemis missions.
+SpaceNews
+9 DecemberSpace
+US Space Force sets up a cargo delivery office
+The acquisition office will focus on delivering supplies through space for military operations.
+SpaceNews
+8 DecemberRules
+Deadline passes without a US long-range drone rule
+The industry association AUVSI urged the administration to finish the regulation, known as Part 108.
+DroneLife
+8 DecemberAI and cyber
+Space industry group calls for stronger AI security
+Space ISAC recommended continuous testing of autonomous systems used in critical satellite operations.
+SpaceNews
+7 DecemberRules
+Two more drones exempted from US restricted list
+Regulators granted conditional approval to two models from xCraft as part of a plan to move production to the United States.
+DroneLife
+7 DecemberSpace
+Eutelsat begins renewing the OneWeb network
+A Falcon 9 carried the first 32 of 669 replacement satellites.
+SpaceNews
+7 DecemberSpace
+First images from the Roman Space Telescope
+NASA said the new observatory is exceeding expectations.
+SpaceNews
+4 DecemberAI and cyber
+Three firms to connect military space centres
+Anduril, Leonardo DRS and Snowflake will work on Project Hydra, which aims to join operations centres without replacing their ground systems.
+SpaceNews
+3 DecemberSafety and rescue
+Drones that respond to car crashes by themselves
+The University of California, Riverside, received $3.8 million in federal funds to link crash detection, drones and medical supplies.
+DroneLife
+3 DecemberRules
+Portugal approves drone deliveries over dense city areas
+Speedbird can fly hospital goods beyond line of sight over populated districts, which is described as a first under the European framework.
+DroneLife
+3 DecemberSafety and rescue
+Rome hospitals exchange samples by drone at night
+Three round trips on a 5.5 kilometre route carried items including blood bags, a cornea and a compact heart-lung support system.
+sUAS News
+1 DecemberRules
+US long-range drone rule nears its deadline
+The FAA had until 7 December to finish its rule on flights beyond the pilot's line of sight, which was still under review.
+DroneLife
+1 DecemberSpace
+NASA asks for a reactor for its Moon base
+The agency wants proposals for a small nuclear power source.
+SpaceNews
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.
+November 2026All months
+
+======================================================================
+URL: https://rewinddynamics.com/world-news
+======================================================================
+World news: defence, drones, space and AI | Rewind Dynamics
+
+Home/Newsroom/World news
+World news
+What has been happening in uncrewed systems, defence, space, navigation and AI, with a link to every source.
+Latest
+AllUncrewed systemsRulesDefenceAI and cyberSpaceSafety and rescue
+24 DecemberAI and cyber
+Pentagon publishes a new cyber strategy
+The document highlights both the threats and the opportunities that come with AI.
+DefenseScoop
+24 DecemberRules
+US long-range drone rule clears White House review
+Part 108 can now move to publication, after missing its 7 December deadline.
+DroneLife
+24 DecemberRules
+155 more UK defence sites become drone-free zones
+Restricted airspace was introduced on 24 December to protect bases from hostile drones.
+GOV.UK
+24 DecemberSpace
+China plans an uncrewed Moon landing test in 2027
+The mission includes a launch from the surface, a key step before sending a crew.
+SpaceNews
+24 DecemberAI and cyber
+Radio observatory goes offline over cyber concerns
+The shutdown of outside connections is expected to last as long as ten weeks.
+SpaceNews
+23 DecemberRules
+US bans sales of XAG farm drones
+The restriction also covers rebranded DJI products, including equipment that was approved earlier.
+DroneLife
+23 DecemberSafety and rescue
+$9 million for drone inspection of US infrastructure
+A new grant programme will help government agencies adopt drones for inspection work.
+DroneLife
+23 DecemberDefence
+UK recycles a nuclear submarine for the first time
+A retired Royal Navy boat has been dismantled and prepared for recycling.
+GOV.UK
+21 DecemberAI and cyber
+DARPA to map the US defence supply chain with AI
+A $5 million agreement with Altana will help trace suppliers through several tiers.
+DefenseScoop
+21 DecemberSpace
+Starship booster caught on 16th flight
+SpaceX called it a key step towards a rocket that can be fully reused.
+SpaceNews
+21 DecemberRules
+US eases export rules on spacecraft parts
+More than a dozen components and services leave the arms regulations, which should help US companies compete.
+SpaceNews
+20 DecemberAI and cyber
+UK funds secure AI systems for work with Ukraine
+British company Valarian will build a system for storing and sharing sensitive military data.
+GOV.UK
+18 DecemberDefence
+Japan adds space defence to its national strategy
+The document calls for ways to disrupt an enemy's use of space while protecting Japanese satellites.
+SpaceNews
+18 DecemberSpace
+NASA gives more detail on its Moon base
+An updated architecture report describes the goals, while the first elements face delays.
+SpaceNews
+18 DecemberSpace
+US Senate passes a NASA authorisation act
+It is the first standalone law of its kind in nearly a decade and now goes to the president.
+SpaceNews
+18 DecemberUncrewed systems
+Canada buys 840 home-built drones for testing
+AVSS of Fredericton received contracts worth $7.6 million. It is the forces' largest drone purchase for operational trials so far.
+sUAS News
+17 DecemberRules
+US Congress passes helicopter safety act
+The ROTOR Act passed the House by 413 votes to 9. It expands aircraft tracking and strengthens collision avoidance.
+DroneLife
+17 DecemberSpace
+Germany orders missile-warning satellites
+Airbus and OHB will build a pair of heat-sensing spacecraft, a capability that few countries have.
+SpaceNews
+17 DecemberSpace
+US weather agency expects no satellite gap
+A senior NOAA official told a hearing that he is confident coverage can be maintained.
+SpaceNews
+16 DecemberUncrewed systems
+Tesco plans a drone delivery trial in Lancashire
+The supermarket will work with Wing in Chorley if it receives local planning permission.
+DroneLife
+15 DecemberRules
+US long-range drone rule may slip to 2027
+A press report said objections from the Pentagon could delay the regulation further.
+DroneLife
+15 DecemberSpace
+Europe backs a start on its own human spaceflight plans
+Members of the European Space Agency agreed to redirect 260 million euros, ahead of larger decisions in two years.
+SpaceNews
+15 DecemberRules
+US drone imports fall while professional use grows
+FAA figures show import volumes down nearly 75 percent in 2025, with commercial registrations and pilot certificates still rising.
+sUAS News
+14 DecemberRules
+UK sets out new powers against hostile drones
+The government says the measures will strengthen security at defence sites and improve support for service personnel.
+GOV.UK
+11 DecemberAI and cyber
+Academies advise against a separate US cyber service
+A study of more than 400 pages, requested by Congress, compared several ways to organise cyber forces.
+DefenseScoop
+11 DecemberSpace
+Ten nations discuss space security in Oslo
+The UK joined partners in the Combined Space Operations Initiative.
+GOV.UK
+10 DecemberAI and cyber
+US defence bill would require reports of AI incidents
+Proposals in Congress would make the Pentagon reveal unsafe or unintended behaviour. Experts welcomed them and asked for more public openness.
+DefenseScoop
+10 DecemberUncrewed systems
+UK signs for uncrewed partners to its Apache helicopters
+Anduril UK is the industry partner for Project NYX, which receives £27 million.
+GOV.UK
+9 DecemberSpace
+Italy to build a habitat for NASA's Moon base
+In exchange, the Italian space agency will receive two seats on future Artemis missions.
+SpaceNews
+9 DecemberSpace
+US Space Force sets up a cargo delivery office
+The acquisition office will focus on delivering supplies through space for military operations.
+SpaceNews
+By month
+December 2026
+Pentagon publishes a new cyber strategy
+41 stories
+November 2026
+Drone-delivered defibrillator helps save a life in Sweden
+31 stories
+October 2026
+UK tightens terms for foreign defence bidders
+27 stories
+September 2026
+US Navy to buy 30 robotic ships
+24 stories
+August 2026
+Two more chatbots join the Pentagon's AI portal
+22 stories
+These are short summaries, in our own words, of reports by other organisations. Each one links to its source. They are not company news, and including a story does not mean that we endorse it or took part in it.

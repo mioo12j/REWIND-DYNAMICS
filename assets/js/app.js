@@ -120,4 +120,10 @@
   }
   function tick() { if (!queued) { queued = true; requestAnimationFrame(frame); } }
   addEventListener("scroll", tick, { passive: true }); addEventListener("resize", tick); frame();
+
+  /* world news topic filter */
+  $(".wnf").forEach(function (f) {
+    var li = [].slice.call(f.parentNode.querySelectorAll(".wn li")), out = f.querySelector("span"), bt = [].slice.call(f.querySelectorAll("button")); f.hidden = false;
+    f.addEventListener("click", function (e) { var b = e.target.closest("button"), n = 0; if (!b) return; bt.forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); li.forEach(function (l) { l.hidden = !!b.dataset.t && l.dataset.t !== b.dataset.t; if (!l.hidden) n++; }); out.textContent = n + (n === 1 ? " story" : " stories"); });
+  });
 })();
