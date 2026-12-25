@@ -5,17 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Multi-Sensor Fusion Explained | Rewind Dynamics</title>
 <meta name="description" content="Multi-sensor fusion explained: the strengths and limits of radar, radio-frequency, camera, infrared and acoustic sensors, and how they combine.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#dfe2e1">
 <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
 <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223e">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226a">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/sensor-fusion">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -26,20 +24,20 @@
 <meta property="og:title" content="Multi-Sensor Fusion Explained | Rewind Dynamics">
 <meta property="og:description" content="Multi-sensor fusion explained: the strengths and limits of radar, radio-frequency, camera, infrared and acoustic sensors, and how they combine.">
 <meta property="og:url" content="https://rewinddynamics.com/sensor-fusion">
-<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.png">
+<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rewind Dynamics | autonomous systems for defence">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Multi-Sensor Fusion Explained | Rewind Dynamics">
 <meta name="twitter:description" content="Multi-sensor fusion explained: the strengths and limits of radar, radio-frequency, camera, infrared and acoustic sensors, and how they combine.">
-<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.png", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 unmanned aerial, precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Unmanned aerial vehicles", "Precision guidance", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "ISR", "GPS-denied navigation"]}</script>
+<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.jpg", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 unmanned aerial, precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Unmanned aerial vehicles", "Precision guidance", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "ISR", "GPS-denied navigation"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rewinddynamics.com/"}, {"@type": "ListItem", "position": 2, "name": "Capabilities", "item": "https://rewinddynamics.com/capabilities"}, {"@type": "ListItem", "position": 3, "name": "Sensor Fusion", "item": "https://rewinddynamics.com/sensor-fusion"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://rewinddynamics.com/sensor-fusion#webpage", "url": "https://rewinddynamics.com/sensor-fusion", "name": "Multi-Sensor Fusion Explained | Rewind Dynamics", "description": "Multi-sensor fusion explained: the strengths and limits of radar, radio-frequency, camera, infrared and acoustic sensors, and how they combine.", "inLanguage": "en", "isPartOf": {"@id": "https://rewinddynamics.com/#website"}, "about": {"@id": "https://rewinddynamics.com/#organization"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/og.png"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://rewinddynamics.com/sensor-fusion#webpage", "url": "https://rewinddynamics.com/sensor-fusion", "name": "Multi-Sensor Fusion Explained | Rewind Dynamics", "description": "Multi-sensor fusion explained: the strengths and limits of radar, radio-frequency, camera, infrared and acoustic sensors, and how they combine.", "inLanguage": "en", "isPartOf": {"@id": "https://rewinddynamics.com/#website"}, "about": {"@id": "https://rewinddynamics.com/#organization"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/og.jpg"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://rewinddynamics.com/#website", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/", "inLanguage": "en", "publisher": {"@id": "https://rewinddynamics.com/#organization"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why can't one sensor do everything?", "acceptedAnswer": {"@type": "Answer", "text": "Because every sensing method has a condition that defeats it: radar struggles with small radar cross-sections and ground clutter, radio-frequency hears nothing from a silent platform, electro-optical needs line of sight and light, acoustic is short-ranged. Adding a second sensor of the same kind gives more confidence and the same blind spots; adding one that fails differently gives coverage."}}, {"@type": "Question", "name": "What is micro-Doppler?", "acceptedAnswer": {"@type": "Answer", "text": "The way a rotating drone rotor modulates a radar return in a manner the airframe alone does not, producing a signature that helps classify what has been detected . The signature weakens with distance and with smaller rotors."}}, {"@type": "Question", "name": "What is cross-cueing?", "acceptedAnswer": {"@type": "Answer", "text": "Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a raw detection into a visual confirmation. This helps to resolve differences between sensors."}}, {"@type": "Question", "name": "What does 'track picture' mean?", "acceptedAnswer": {"@type": "Answer", "text": "A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value, as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are."}}]}</script>
 </head>
-<body class="has-hero">
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -58,8 +56,8 @@
       <a href="careers">Careers</a>
     </nav>
     <div class="nav__cta">
-      <a class="btn btn--sm" href="contact"><span class="btn__txt">Contact</span></a>
-      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="btn btn--sm" href="contact">Contact</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -76,168 +74,68 @@
   <a href="contact">Contact</a>
 </div>
 
-<main class="page-wrap" id="main">
+<main id="main">
+<section class="fig"><div class="fig__t"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span aria-hidden="true" class="sep">/</span><a href="capabilities">Capabilities</a><span aria-hidden="true" class="sep">/</span><span>Sensor Fusion</span></nav><h1>Multi-sensor fusion</h1><p class="lead">Every sensor has conditions in which it performs poorly. Sensor fusion combines different types so that one covers for the weaknesses of another.</p></div><div class="fig__v" data-figure="fuse"><canvas role="img" aria-label="Animated diagram. Two sensors, each poor at different moments, make one better estimate."></canvas><div class="fig__c"><p>Two sensors, each poor at different moments, make one better estimate.</p><button class="stop" type="button" data-stop>Pause</button></div></div></section>
 
-  <section class="phero phero--img">
-    <img class="media" src="assets/img/canyon.webp" alt="" width="1920" height="1080" fetchpriority="high">
-    <div class="container phero__in">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="capabilities">Capabilities</a><span class="sep">/</span><span>Sensor Fusion</span></nav>
-      <h1>Multi-sensor fusion</h1>
-      <p class="lead">Every sensor has conditions in which it performs poorly. Sensor fusion combines different types so that one covers for the weaknesses of another.</p>
-    </div>
-  </section>
+<section class="sec lede"><div class="wrap"><h2>The principle</h2><div class="lede__t"><p>A second sensor of the same kind has the same blind spots as the first. A different kind of sensor covers conditions the first cannot.</p><p>The small uncrewed aircraft problem illustrates it well, because it defeats each modality in a different way. This is why several sensor types are combined.</p></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="shead">
-        <div class="shead__l">
-          <h2>The principle</h2>
-        </div>
-      </div>
-      <div class="prose-2">
-        <p class="lead">A second sensor of the same kind has the same blind spots as the first. A different kind of sensor covers conditions the first cannot.</p>
-        <p>The small uncrewed aircraft problem illustrates it well, because it defeats each modality in a different way. This is why several sensor types are combined.</p>
-      </div>
-    </div>
-  </section>
+<section class="terrain" data-terrain="layers">
+<div class="wrap two">
+<h2>One place, two sources</h2>
+<div><p>An image shows what is on the ground but not how high it is. Elevation data shows the shape of the ground but not what covers it. Together they show both.</p></div>
+</div>
+<div class="terrain__view"><img alt="Model of mountains in northern New Mexico combining a satellite image with elevation contours" height="820" loading="lazy" src="assets/img/terrain-layers.webp" width="1600"/><canvas aria-hidden="true"></canvas></div>
+<div class="wrap">
+<div aria-label="Choose a source" class="terrain__bar" role="group">
+<button aria-pressed="true" class="btn btn--line" data-layer="1" type="button">Image</button>
+<button aria-pressed="false" class="btn btn--line" data-layer="2" type="button">Elevation</button>
+<button aria-pressed="false" class="btn btn--line" data-layer="3" type="button">Combined</button>
+</div>
+<p class="terrain__note">Illustration using public satellite data, not output from our sensors or software. Heights are drawn at about twice their true scale. Drag the terrain to turn it. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</div>
+</section>
 
-  <section class="terrain" data-terrain="layers">
-    <div class="container two">
-      <h2 class="big big--sub">One place, two sources</h2>
-      <div><p>An image shows what is on the ground but not how high it is. Elevation data shows the shape of the ground but not what covers it. Together they show both.</p></div>
-    </div>
-    <div class="terrain__view"><img src="assets/img/terrain-layers.webp" alt="Model of mountains in northern New Mexico combining a satellite image with elevation contours" width="1600" height="820" loading="lazy"><canvas aria-hidden="true"></canvas></div>
-    <div class="container">
-      <div class="terrain__bar" role="group" aria-label="Choose a source">
-        <button class="btn btn--line" type="button" data-layer="1" aria-pressed="true">Image</button>
-        <button class="btn btn--line" type="button" data-layer="2" aria-pressed="false">Elevation</button>
-        <button class="btn btn--line" type="button" data-layer="3" aria-pressed="false">Combined</button>
-      </div>
-      <p class="terrain__note">Illustration using public satellite data, not output from our sensors or software. Heights are drawn at about twice their true scale. Drag the terrain to turn it. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
-    </div>
-  </section>
+<section class="sec night"><div class="wrap"><div class="top"><h2>Sensor comparison</h2><div><p class="lead">Four sensing methods, with the main strengths and limits of each. This information is documented in the open literature.</p></div></div><div class="matrix"><div><h3>Radar</h3><p>The only modality that yields range, bearing, altitude and radial speed simultaneously, and it works in weather and darkness. Against small aircraft it struggles: a low radar cross-section, and ground clutter at low grazing angles that a slow, low target hides inside.</p></div><div><h3>Radio frequency</h3><p>Passive interception of the command-and-control link, which can identify and often locate the operator as well as the aircraft. Its defeat condition is decisive and increasingly common: <strong>an autonomous platform that radiates little or nothing gives an RF sensor nothing to hear</strong>.</p></div><div><h3>Electro-optical / infrared</h3><p>Produces imagery a human can immediately interpret and confirm, which matters when a decision follows. It requires unobstructed line of sight and adequate illumination or thermal contrast, so cloud, dust, smoke and obscuration degrade it sharply.</p></div><div><h3>Acoustic</h3><p>Fully passive, transmitting nothing, and propeller harmonics are distinctive enough to separate an aircraft from a bird. The range is short, ambient noise interferes, and individual aircraft within a group are hard to separate.</p></div><div><h3>Micro-Doppler</h3><p>Rotating blades modulate a radar return in a way the airframe alone does not, producing a signature that helps classify what has been detected. The signature weakens with distance and with smaller rotors.</p></div><div><h3>The gap that remains</h3><p>A small, autonomous, radio-silent aircraft flying low against clutter in poor visibility is difficult for every modality at once. Any vendor claiming otherwise is describing a demonstration, not a capability.</p></div></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="shead">
-        <div class="shead__l">
-          <h2>Sensor comparison</h2>
-          <p class="lead">Four sensing methods, with the main strengths and limits of each. This information is documented in the open literature.</p>
-        </div>
-      </div>
-      <div class="grid cards"><article class="card"><h3>Radar</h3><p>The only modality that yields range, bearing, altitude and radial speed simultaneously, and it works in weather and darkness. Against small aircraft it struggles: a low radar cross-section, and ground clutter at low grazing angles that a slow, low target hides inside.</p></article><article class="card"><h3>Radio frequency</h3><p>Passive interception of the command-and-control link, which can identify and often locate the operator as well as the aircraft. Its defeat condition is decisive and increasingly common: <strong>an autonomous platform that radiates little or nothing gives an RF sensor nothing to hear</strong>.</p></article><article class="card"><h3>Electro-optical / infrared</h3><p>Produces imagery a human can immediately interpret and confirm, which matters when a decision follows. It requires unobstructed line of sight and adequate illumination or thermal contrast, so cloud, dust, smoke and obscuration degrade it sharply.</p></article><article class="card"><h3>Acoustic</h3><p>Fully passive, transmitting nothing, and propeller harmonics are distinctive enough to separate an aircraft from a bird. The range is short, ambient noise interferes, and individual aircraft within a group are hard to separate.</p></article><article class="card"><h3>Micro-Doppler</h3><p>Rotating blades modulate a radar return in a way the airframe alone does not, producing a signature that helps classify what has been detected. The signature weakens with distance and with smaller rotors.</p></article><article class="card"><h3>The gap that remains</h3><p>A small, autonomous, radio-silent aircraft flying low against clutter in poor visibility is difficult for every modality at once. Any vendor claiming otherwise is describing a demonstration, not a capability.</p></article>
-      </div>
-    </div>
-  </section>
+<section class="sec sheet"><div class="wrap"><div class="top"><h2>Combining sensor data</h2><div><p class="lead">Sensors will often disagree about how many objects are present, where they are and what they are. Fusion software resolves those differences into one picture.</p></div></div><ul class="ledger"><li><b>Association</b><span>Deciding which detections from different sensors belong to the same object. Get this wrong and one aircraft becomes three tracks, or three become one.</span></li><li><b>Cross-cueing</b><span>Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a detection into a visual confirmation.</span></li><li><b>Weighting by trust</b><span>Each sensor's contribution weighted by how much it can be trusted in the present conditions, not by a fixed constant. A camera at night and a camera at noon are different sensors.</span></li><li><b>Track continuity</b><span>Holding an object's identity as it manoeuvres, is briefly occluded, or passes between sensors' coverage, so the operator sees one continuous thing, not a series of unrelated blips.</span></li><li><b>Reported uncertainty</b><span>Every fused output carries a confidence. A system that reports certainty it has not earned is more dangerous than one that reports doubt.</span></li></ul><div class="specs specs--strip"><h3>Fusion</h3><dl><div><dt>Input</dt><dd>Independent sensor detections</dd></div><div><dt>Associate</dt><dd>Which detections are one object</dd></div><div><dt>Cross-cue</dt><dd>One sensor points another</dd></div><div><dt>Weight</dt><dd>By present, not nominal, reliability</dd></div><div><dt>Output</dt><dd>One track picture with confidence</dd></div><div><dt>Decision</dt><dd>Made by a person</dd></div></dl></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="split">
-        <div class="split__body">
-          <h2>Combining sensor data</h2>
-          <p class="lead">Sensors will often disagree about how many objects are present, where they are and what they are. Fusion software resolves those differences into one picture.</p>
-          <ul class="klist">
-            <li><div><b>Association</b>Deciding which detections from different sensors belong to the same object. Get this wrong and one aircraft becomes three tracks, or three become one.</div></li>
-            <li><div><b>Cross-cueing</b>Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a detection into a visual confirmation.</div></li>
-            <li><div><b>Weighting by trust</b>Each sensor's contribution weighted by how much it can be trusted in the present conditions, not by a fixed constant. A camera at night and a camera at noon are different sensors.</div></li>
-            <li><div><b>Track continuity</b>Holding an object's identity as it manoeuvres, is briefly occluded, or passes between sensors' coverage, so the operator sees one continuous thing, not a series of unrelated blips.</div></li>
-            <li><div><b>Reported uncertainty</b>Every fused output carries a confidence. A system that reports certainty it has not earned is more dangerous than one that reports doubt.</div></li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="panel panel--pad">
-            <p class="panel__label">Fusion</p>
-            <div class="specs">
-              <div class="spec"><span class="spec__k">Input</span><span class="spec__v">Independent sensor detections</span></div>
-              <div class="spec"><span class="spec__k">Associate</span><span class="spec__v">Which detections are one object</span></div>
-              <div class="spec"><span class="spec__k">Cross-cue</span><span class="spec__v">One sensor points another</span></div>
-              <div class="spec"><span class="spec__k">Weight</span><span class="spec__v">By present, not nominal, reliability</span></div>
-              <div class="spec"><span class="spec__k">Output</span><span class="spec__v">One track picture with confidence</span></div>
-              <div class="spec"><span class="spec__k">Decision</span><span class="spec__v">Made by a person</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="top"><h2>Our role</h2><div><p class="lead">The sensors themselves are widely available. We work on the software that combines them.</p></div></div><div class="matrix matrix--2"><div><h3>Used across programmes</h3><p>The same fusion core serves ISR, force protection and counter-UAS. An improvement made for one reaches all three.</p></div><div><h3>Runs on the platform</h3><p>Fusion has to complete inside the same power and thermal budget as everything else on board. See <a href="edge-ai">edge AI</a>.</p></div><div><h3>Controls what is sent</h3><p>There is rarely enough bandwidth for raw feeds, so fusion also decides what is worth transmitting.</p></div><div><h3>Affects operator trust</h3><p>False alarms come from bad fusion more often than from bad sensors, and a system that cries wolf is switched off.</p></div></div></div></section>
 
-  <section class="section--tight">
-    <div class="container">
-      <div class="shead">
-        <div class="shead__l">
-          <h2>Our role</h2>
-          <p class="lead">The sensors themselves are widely available. We work on the software that combines them.</p>
-        </div>
-      </div>
-      <div class="grid values"><div class="value"><h3>Used across programmes</h3><p>The same fusion core serves ISR, force protection and counter-UAS. An improvement made for one reaches all three.</p></div><div class="value"><h3>Runs on the platform</h3><p>Fusion has to complete inside the same power and thermal budget as everything else on board. See <a href="edge-ai">edge AI</a>.</p></div><div class="value"><h3>Controls what is sent</h3><p>There is rarely enough bandwidth for raw feeds, so fusion also decides what is worth transmitting.</p></div><div class="value"><h3>Affects operator trust</h3><p>False alarms come from bad fusion more often than from bad sensors, and a system that cries wolf is switched off.</p></div>
-      </div>
-    </div>
-  </section>
+<section><div class="wrap"><div class="note"><p>This page summarises publicly documented sensing principles to explain our approach. It describes no product, and we publish no specifications, detection ranges or performance figures. All work is under <strong>active research and development</strong>.</p></div></div></section>
 
-  <section class="section--tight">
-    <div class="container">
-      <p class="muted" style="max-width:70ch">This page summarises publicly documented sensing principles to explain our approach. It describes no product, and we publish no specifications, detection ranges or performance figures. All work is under <strong>active research and development</strong>.</p>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="top"><h2>Related pages</h2></div><div class="next"><a href="perception" data-pic="lens"><h3>Perception</h3><p>Detection, tracking and stated confidence on a single platform.</p></a><a href="counter-uas" data-pic="lens"><h3>Counter-UAS</h3><p>Where these trade-offs bite hardest, and the economics behind them.</p></a><a href="navigation" data-pic="rings"><h3>Navigation</h3><p>Fusing inertial and satellite navigation on the same principle.</p></a></div></div></section>
 
-  <section class="section--tight">
-    <div class="container">
-      <div class="shead"><div class="shead__l">
-        <h2>Related pages</h2></div></div>
-      <div class="grid cards"><a class="card" href="perception"><h3>Perception</h3><p>Detection, tracking and stated confidence on a single platform.</p></a><a class="card" href="counter-uas"><h3>Counter-UAS</h3><p>Where these trade-offs bite hardest, and the economics behind them.</p></a><a class="card" href="navigation"><h3>Navigation</h3><p>Fusing inertial and satellite navigation on the same principle.</p></a>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="faq"><div class="wrap"><div class="qa"><h2>Frequently asked questions</h2><div class="qa__l"><details><summary>Why can't one sensor do everything?</summary><div>Because every sensing method has a condition that defeats it: radar struggles with small radar cross-sections and ground clutter, radio-frequency hears nothing from a silent platform, electro-optical needs line of sight and light, acoustic is short-ranged. Adding a second sensor of the same kind gives more confidence and the same blind spots; adding one that fails differently gives coverage.</div></details><details><summary>What is micro-Doppler?</summary><div>The way a rotating drone rotor modulates a radar return in a manner the airframe alone does not, producing a signature that helps classify what has been detected. The signature weakens with distance and with smaller rotors.</div></details><details><summary>What is cross-cueing?</summary><div>Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a raw detection into a visual confirmation. This helps to resolve differences between sensors.</div></details><details><summary>What does 'track picture' mean?</summary><div>A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value, as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are.</div></details></div></div></div></section>
 
-
-  <section class="section--tight" id="faq">
-    <div class="container">
-      <div class="shead"><div class="shead__l">
-        <h2>Frequently asked questions</h2></div></div>
-      <div class="acc"><div class="acc__item"><button class="acc__head" aria-expanded="false">Why can't one sensor do everything?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Because every sensing method has a condition that defeats it: radar struggles with small radar cross-sections and ground clutter, radio-frequency hears nothing from a silent platform, electro-optical needs line of sight and light, acoustic is short-ranged. Adding a second sensor of the same kind gives more confidence and the same blind spots; adding one that fails differently gives coverage.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">What is micro-Doppler?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">The way a rotating drone rotor modulates a radar return in a manner the airframe alone does not, producing a signature that helps classify what has been detected. The signature weakens with distance and with smaller rotors.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">What is cross-cueing?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">Letting one sensor point another. A radar contact can slew a camera onto a bearing far faster than a human could, turning a raw detection into a visual confirmation. This helps to resolve differences between sensors.</div></div></div><div class="acc__item"><button class="acc__head" aria-expanded="false">What does 'track picture' mean?<span class="acc__ic"></span></button><div class="acc__panel"><div class="acc__panel-in">A single, de-conflicted view in which each real object has one identity and one track, carrying a confidence value, as opposed to the raw output of several sensors that may disagree about how many objects exist, where they are and what they are.</div></div></div></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="cta">
-        <h2>Get in touch</h2>
-        <p class="lead">We welcome contact from companies that build sensors, fusion or tracking.</p>
-        <div class="cta__actions">
-          <a class="btn btn--primary" href="contact"><span class="btn__txt">Contact us</span></a>
-          <a class="btn btn--ghost" href="capabilities"><span class="btn__txt">All capabilities</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section class="end night"><div class="wrap"><h2>Get in touch</h2><div class="end__r"><div><p class="lead">We welcome contact from companies that build sensors, fusion or tracking.</p></div><div class="acts"><a class="btn btn--primary" href="contact">Contact us</a><a class="btn" href="capabilities">All capabilities</a></div></div></div></section>
 
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="/" aria-label="Rewind Dynamics home"><img class="brand__mark" src="assets/img/watermark.svg?v=2" alt="" width="98" height="100"><span class="brand__word">Rewind Dynamics</span></a>
-        <p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
-        <p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
-        <p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
-      </div>
-      <div class="footer__col"><h4>Systems</h4><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
-      <div class="footer__col"><h4>Capabilities</h4><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="research">Research</a></div>
-      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
-      <div class="footer__col"><h4>Contact</h4><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
-    </div>
-    <p class="footer__credit">Landscape images are renderings of New Mexico terrain. They contain modified Copernicus Sentinel data (2025) and were produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
-    <div class="footer__bar">
-      <span>© <span data-year>2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
-      <div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="footer__grid">
+<div class="footer__brand">
+<a aria-label="Rewind Dynamics home" class="brand" href="/"><img alt="" class="brand__mark" height="100" src="assets/img/watermark.svg?v=2" width="98"/><span class="brand__word">Rewind Dynamics</span></a>
+<p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
+<p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
+<p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
+</div>
+<div class="footer__col"><h3>Systems</h3><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
+<div class="footer__col"><h3>Capabilities</h3><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="technology">Technology</a><a href="research">Research</a></div>
+<div class="footer__col"><h3>Company</h3><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
+<div class="footer__col"><h3>Contact</h3><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
+</div>
+<p class="credit">Pictures of aircraft and equipment are computer-generated concept illustrations. They are not photographs of our products, facilities or tests.</p>
+<div class="footer__bar">
+<span>© <span data-year="">2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
+<div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
+</div>
+</div>
 </footer>
 
-<script src="assets/js/app.js?v=20261223e"></script>
-<script src="assets/js/terrain.js?v=20261223e"></script>
 <script src="assets/js/form.js"></script>
+<script src="assets/js/figures.js?v=20261226a" defer></script>
+<script src="assets/js/terrain.js?v=20261226a" defer></script>
+<script src="assets/js/app.js?v=20261226a" defer></script>
 </body>
 </html>

@@ -33,6 +33,17 @@ Careers · Contact · FAQ · Press · Glossary · Privacy · 404.
 
 ---
 
+## Design
+
+- One stylesheet (`assets/css/styles.css`), one typeface (Archivo, self-hosted).
+- Page types: full-picture openers (systems), live diagrams (technology pages,
+  `assets/js/figures.js`), documents with a contents list (policies), articles,
+  and index pages.
+- `assets/film/` holds the 80 frames of the aircraft that comes apart on the home
+  page (`l/` desktop, `s/` phone) and `track.json`, the position of each label.
+- Aircraft and equipment pictures are computer-generated concept illustrations.
+  Keep the footer note that says so.
+
 ## Tooling
 
 - `python3 tools/audit.py` — full site audit: titles, descriptions, canonicals,
@@ -41,8 +52,6 @@ Careers · Contact · FAQ · Press · Glossary · Privacy · 404.
   and thin content. Exits non-zero on any error.
 - `python3 tools/gen_sitemap.py` — regenerates `sitemap.xml` from the indexable
   pages on disk, so it can never drift out of sync.
-- `tools/build_pages.py` — page and article generator (shared head, nav,
-  footer and section components). The footer is copied from `index.html`.
 - `python3 tools/gen_search.py`, `gen_llms.py` — search index and `llms-full.txt`.
   Run both, plus `gen_sitemap.py`, after changing any page.
 
@@ -76,7 +85,7 @@ domain — form *delivery* goes to `sid@siddhantkumar.in`.
 - **Per-page** `<title>` + meta description, **canonical** URLs, and
   `robots` directives (`index, follow, max-image-preview:large`).
 - **Open Graph** + **Twitter** card tags on every page, with a rendered
-  **1200×630 share image** at `assets/img/og.png`.
+  **1200×630 share image** at `assets/img/og.jpg`.
 - **JSON-LD structured data**: `Organization` (site-wide), `WebSite` (home),
   and `NewsArticle` (each newsroom article, with real publish dates).
 - **`sitemap.xml`** — all pages with `lastmod` + priorities (image sitemap on home).
@@ -105,7 +114,7 @@ Static site — pick whichever is easiest:
 ## Brand & design
 
 - **Logo:** `assets/img/logo-ink.svg` on light backgrounds, `watermark.svg` on
-  dark. `favicon.svg` is the tab icon; `og.png` is the social share card.
+  dark. `favicon.svg` is the tab icon; `og.jpg` is the social share card.
 - **Type:** Libre Franklin throughout.
 - **Palette:** ink `#15191b` on white, black `#0a0d0e`, olive `#3c4f35`.
 - **Imagery and video:** `assets/video/*` and `range`, `ridge`, `summit`,

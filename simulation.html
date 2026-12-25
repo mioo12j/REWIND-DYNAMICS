@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulation &amp; Test | How We Develop | Rewind Dynamics</title>
 <meta name="description" content="How Rewind Dynamics tests autonomous systems in simulation before hardware: repeatable scenarios, recorded runs and structured review.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0b0e0f">
 <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
 <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=2">
@@ -13,11 +13,9 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223e">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223e">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/flow.webp" imagesrcset="assets/img/flow-m.webp 1000w, assets/img/flow.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226a">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/simulation">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -28,19 +26,19 @@
 <meta property="og:title" content="Simulation &amp; Test | How We Develop | Rewind Dynamics">
 <meta property="og:description" content="How Rewind Dynamics tests autonomous systems in simulation before hardware: repeatable scenarios, recorded runs and structured review.">
 <meta property="og:url" content="https://rewinddynamics.com/simulation">
-<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.png">
+<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rewind Dynamics | autonomous systems for defence">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Simulation &amp; Test | How We Develop | Rewind Dynamics">
 <meta name="twitter:description" content="How Rewind Dynamics tests autonomous systems in simulation before hardware: repeatable scenarios, recorded runs and structured review.">
-<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.png", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 unmanned aerial, precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Unmanned aerial vehicles", "Precision guidance", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "ISR", "GPS-denied navigation"]}</script>
+<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.jpg", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 unmanned aerial, precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Unmanned aerial vehicles", "Precision guidance", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "ISR", "GPS-denied navigation"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rewinddynamics.com/"}, {"@type": "ListItem", "position": 2, "name": "Technology", "item": "https://rewinddynamics.com/technology"}, {"@type": "ListItem", "position": 3, "name": "Simulation & Test", "item": "https://rewinddynamics.com/simulation"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://rewinddynamics.com/simulation#webpage", "url": "https://rewinddynamics.com/simulation", "name": "Simulation & Test — How We Develop | Rewind Dynamics", "description": "How Rewind Dynamics tests autonomous systems in simulation before hardware: repeatable scenarios, recorded runs and structured review.", "inLanguage": "en", "isPartOf": {"@id": "https://rewinddynamics.com/#website"}, "about": {"@id": "https://rewinddynamics.com/#organization"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/og.png"}, "dateModified": "2026-08-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://rewinddynamics.com/simulation#webpage", "url": "https://rewinddynamics.com/simulation", "name": "Simulation & Test — How We Develop | Rewind Dynamics", "description": "How Rewind Dynamics tests autonomous systems in simulation before hardware: repeatable scenarios, recorded runs and structured review.", "inLanguage": "en", "isPartOf": {"@id": "https://rewinddynamics.com/#website"}, "about": {"@id": "https://rewinddynamics.com/#organization"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/og.jpg"}, "dateModified": "2026-08-30"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://rewinddynamics.com/#website", "name": "Rewind Dynamics", "alternateName": "Rewind Dynamics — Autonomous Systems for Defence", "url": "https://rewinddynamics.com/", "inLanguage": "en", "publisher": {"@id": "https://rewinddynamics.com/#organization"}}</script>
 </head>
-<body class="has-hero">
+<body class="over">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -59,8 +57,8 @@
       <a href="careers">Careers</a>
     </nav>
     <div class="nav__cta">
-      <a class="btn btn--sm" href="contact"><span class="btn__txt">Contact</span></a>
-      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="btn btn--sm" href="contact">Contact</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -77,144 +75,66 @@
   <a href="contact">Contact</a>
 </div>
 
-<main class="page-wrap" id="main">
+<main id="main">
+<section class="shot"><img class="media" src="assets/img/flow.webp" srcset="assets/img/flow-m.webp 1000w, assets/img/flow.webp 1920w" sizes="100vw" alt="Concept rendering of air flowing around an aircraft" width="1920" height="1080" fetchpriority="high"><div class="wrap shot__in"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span aria-hidden="true" class="sep">/</span><a href="technology">Technology</a><span aria-hidden="true" class="sep">/</span><span>Simulation &amp; Test</span></nav><h1>Simulation and test</h1><div class="shot__foot"><p class="lead">We test in simulation before moving to hardware. It is faster and safer than field testing, and every test can be repeated exactly.</p><p class="credit">Concept illustration.</p></div></div></section>
 
-  <section class="phero phero--img">
-    <img class="media" src="assets/img/canyon.webp" alt="" width="1920" height="1080" fetchpriority="high">
-    <div class="container phero__in">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="technology">Technology</a><span class="sep">/</span><span>Simulation & Test</span></nav>
-      <h1>Simulation and test</h1>
-      <p class="lead">We test in simulation before moving to hardware. It is faster and safer than field testing, and every test can be repeated exactly.</p>
-    </div>
-  </section>
+<section class="sec lede night"><div class="wrap"><h2>Method</h2><div class="lede__t"><p>A single field test can take a day to set up. In simulation the same scenario can be run thousands of times with every variable controlled.</p><p>That does not make simulation a substitute for reality: it makes it the filter. By the time something reaches hardware, the obvious failures are gone, and only the tests that need physical hardware remain.</p></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="shead">
-        <div class="shead__l">
-          <h2>Method</h2>
-        </div>
-      </div>
-      <div class="prose-2">
-        <p class="lead">A single field test can take a day to set up. In simulation the same scenario can be run thousands of times with every variable controlled.</p>
-        <p>That does not make simulation a substitute for reality: it makes it the filter. By the time something reaches hardware, the obvious failures are gone, and only the tests that need physical hardware remain.</p>
-      </div>
-    </div>
-  </section>
+<section class="terrain" data-terrain="runs">
+<div class="wrap two">
+<h2>Repeat, compare, rewind</h2>
+<div><p>One planned route, flown forty times in software with a different wind each time. Drag the timeline to go back to any moment and see where the runs separate.</p></div>
+</div>
+<div class="terrain__view"><img alt="Contour model of mountains in northern New Mexico with forty simulated routes drawn across it" height="820" loading="lazy" src="assets/img/terrain-runs.webp" width="1600"/><canvas aria-hidden="true"></canvas></div>
+<div class="wrap">
+<div class="terrain__bar">
+<button class="btn btn--line" data-play="" type="button">Pause</button>
+<button class="btn btn--line" data-next="" type="button">Next run</button>
+<input aria-label="Position in the run" max="1000" min="0" step="1" type="range" value="0"/>
+</div>
+<p class="terrain__read" data-read=""></p>
+<p class="terrain__note">Illustration only. The terrain is real, with heights drawn at about twice their true scale. The routes and wind are invented and do not show a real flight or the performance of our systems. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</div>
+</section>
 
-  <section class="terrain" data-terrain="runs">
-    <div class="container two">
-      <h2 class="big big--sub">Repeat, compare, rewind</h2>
-      <div><p>One planned route, flown forty times in software with a different wind each time. Drag the timeline to go back to any moment and see where the runs separate.</p></div>
-    </div>
-    <div class="terrain__view"><img src="assets/img/terrain-runs.webp" alt="Contour model of mountains in northern New Mexico with forty simulated routes drawn across it" width="1600" height="820" loading="lazy"><canvas aria-hidden="true"></canvas></div>
-    <div class="container">
-      <div class="terrain__bar">
-        <button class="btn btn--line" type="button" data-play>Pause</button>
-        <button class="btn btn--line" type="button" data-next>Next run</button>
-        <input type="range" min="0" max="1000" value="0" step="1" aria-label="Position in the run">
-      </div>
-      <p class="terrain__read" data-read></p>
-      <p class="terrain__note">Illustration only. The terrain is real, with heights drawn at about twice their true scale. The routes and wind are invented and do not show a real flight or the performance of our systems. Contains modified Copernicus Sentinel data (2025). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="seq"><div class="seq__l"><h2>The development cycle</h2><p class="lead">Every run, simulated or physical, is recorded, replayed and assessed. The company name refers to this process.</p><div class="specs"><h3>Development</h3><dl><div><dt>Primary environment</dt><dd>Simulation</dd></div><div><dt>Hardware</dt><dd>Once software is sound</dd></div><div><dt>Every run</dt><dd>Recorded and reviewable</dd></div><div><dt>First mission test</dt><dd>Planned April 2027</dd></div><div><dt>Stage</dt><dd>Research &amp; development</dd></div></dl></div></div><ul class="seq__r"><li><b>Simulate</b><span>Run the scenario in software, as many times and as many ways as needed.</span></li><li><b>Test on hardware</b><span>Move to real devices once the behaviour holds up in software.</span></li><li><b>Record</b><span>Capture everything, so that a run can be reconstructed.</span></li><li><b>Assess</b><span>Review what happened and use the result to improve the system.</span></li></ul></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="split">
-        <div class="split__body">
-          <h2>The development cycle</h2>
-          <p class="lead">Every run, simulated or physical, is recorded, replayed and assessed. The company name refers to this process.</p>
-          <ul class="klist">
-            <li><div><b>Simulate</b>Run the scenario in software, as many times and as many ways as needed.</div></li>
-            <li><div><b>Test on hardware</b>Move to real devices once the behaviour holds up in software.</div></li>
-            <li><div><b>Record</b>Capture everything, so that a run can be reconstructed.</div></li>
-            <li><div><b>Assess</b>Review what happened and use the result to improve the system.</div></li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <div class="panel panel--pad">
-            <p class="panel__label">Development</p>
-            <div class="specs">
-              <div class="spec"><span class="spec__k">Primary environment</span><span class="spec__v">Simulation</span></div>
-              <div class="spec"><span class="spec__k">Hardware</span><span class="spec__v">Once software is sound</span></div>
-              <div class="spec"><span class="spec__k">Every run</span><span class="spec__v">Recorded and reviewable</span></div>
-              <div class="spec"><span class="spec__k">First mission test</span><span class="spec__v">Planned April 2027</span></div>
-              <div class="spec"><span class="spec__k">Stage</span><span class="spec__v">Research &amp; development</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="band wipe"><img class="media drift" src="assets/img/chamber.webp" srcset="assets/img/chamber-m.webp 1000w, assets/img/chamber.webp 1920w" sizes="100vw" alt="Concept rendering of an aircraft on a stand in a chamber lined with blue foam" width="1920" height="1080" loading="lazy" decoding="async"></div>
 
-  <section class="section">
-    <div class="container">
-      <div class="shead">
-        <div class="shead__l">
-          <h2>What we test</h2>
-          <p class="lead">We concentrate on faults and unusual conditions, where problems are most likely.</p>
-        </div>
-      </div>
-      <div class="grid cards"><article class="card"><h3>Degraded sensing</h3><p>Poor light, weather, occlusion, and sensors that partially fail.</p></article><article class="card"><h3>Lost communications</h3><p>What the platform does when the link thins, drops, or returns unexpectedly.</p></article><article class="card"><h3>Unexpected events</h3><p>Situations the system was not explicitly designed for, to see how it fails.</p></article><article class="card"><h3>Edge of the envelope</h3><p>Behaviour right at the boundary of the limits an operator has set.</p></article><article class="card"><h3>Repeatability</h3><p>Whether the same input reliably produces the same behaviour.</p></article><article class="card"><h3>Hand-off</h3><p>Transferring control between autonomy and operator without confusion.</p></article>
-      </div>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="top"><h2>What we test</h2><div><p class="lead">We concentrate on faults and unusual conditions, where problems are most likely.</p></div></div></div><div class="rail" tabindex="0" role="group" aria-label="What we test"><article><h3>Degraded sensing</h3><p>Poor light, weather, occlusion, and sensors that partially fail.</p></article><article><h3>Lost communications</h3><p>What the platform does when the link thins, drops, or returns unexpectedly.</p></article><article><h3>Unexpected events</h3><p>Situations the system was not explicitly designed for, to see how it fails.</p></article><article><h3>Edge of the envelope</h3><p>Behaviour right at the boundary of the limits an operator has set.</p></article><article><h3>Repeatability</h3><p>Whether the same input reliably produces the same behaviour.</p></article><article><h3>Hand-off</h3><p>Transferring control between autonomy and operator without confusion.</p></article></div><div class="wrap"><div class="railbar"><i aria-hidden="true"></i><button class="btn btn--sm" type="button" data-go="-1">Back</button><button class="btn btn--sm" type="button" data-go="1">Next</button></div></div></section>
 
-  <section class="section--tight">
-    <div class="container">
-      <p class="muted" style="max-width:70ch">Our systems have <strong>not been fielded</strong>. Everything to date has lived in development and simulation; our first end-to-end real-world mission test is planned for <a href="news-first-mission">April 2027</a>.</p>
-    </div>
-  </section>
+<section><div class="wrap"><div class="note"><p>Our systems have <strong>not been fielded</strong>. Everything to date has lived in development and simulation; our first end-to-end real-world mission test is planned for <a href="news-first-mission">April 2027</a>.</p></div></div></section>
 
-  <section class="section--tight">
-    <div class="container">
-      <div class="shead"><div class="shead__l">
-        <h2>Related pages</h2></div></div>
-      <div class="grid cards"><a class="card" href="news-first-mission"><h3>First mission test</h3><p>What our April 2027 milestone involves and why it matters.</p></a><a class="card" href="systems-engineering"><h3>Systems engineering</h3><p>Turning tested software into dependable hardware.</p></a><a class="card" href="responsibility"><h3>Responsible autonomy</h3><p>Thorough after-action assessment as a standing commitment.</p></a>
-      </div>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="top"><h2>Related pages</h2></div><div class="next"><a href="news-first-mission" data-pic="sea"><h3>First mission test</h3><p>What our April 2027 milestone involves and why it matters.</p></a><a href="systems-engineering" data-pic="wing"><h3>Systems engineering</h3><p>Turning tested software into dependable hardware.</p></a><a href="responsibility" data-pic="turret"><h3>Responsible autonomy</h3><p>Thorough after-action assessment as a standing commitment.</p></a></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="cta">
-        <h2>Get in touch</h2>
-        <p class="lead">See our open roles in simulation and test.</p>
-        <div class="cta__actions">
-          <a class="btn btn--primary" href="careers"><span class="btn__txt">Open roles</span></a>
-          <a class="btn btn--ghost" href="technology"><span class="btn__txt">Our technology</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="end night"><div class="wrap"><h2>Get in touch</h2><div class="end__r"><div><p class="lead">See our open roles in simulation and test.</p></div><div class="acts"><a class="btn btn--primary" href="careers">Open roles</a><a class="btn" href="technology">Our technology</a></div></div></div></section>
 
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="/" aria-label="Rewind Dynamics home"><img class="brand__mark" src="assets/img/watermark.svg?v=2" alt="" width="98" height="100"><span class="brand__word">Rewind Dynamics</span></a>
-        <p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
-        <p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
-        <p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
-      </div>
-      <div class="footer__col"><h4>Systems</h4><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
-      <div class="footer__col"><h4>Capabilities</h4><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="research">Research</a></div>
-      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
-      <div class="footer__col"><h4>Contact</h4><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
-    </div>
-    <p class="footer__credit">Landscape images are renderings of New Mexico terrain. They contain modified Copernicus Sentinel data (2025) and were produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
-    <div class="footer__bar">
-      <span>© <span data-year>2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
-      <div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="footer__grid">
+<div class="footer__brand">
+<a aria-label="Rewind Dynamics home" class="brand" href="/"><img alt="" class="brand__mark" height="100" src="assets/img/watermark.svg?v=2" width="98"/><span class="brand__word">Rewind Dynamics</span></a>
+<p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
+<p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
+<p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
+</div>
+<div class="footer__col"><h3>Systems</h3><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
+<div class="footer__col"><h3>Capabilities</h3><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="technology">Technology</a><a href="research">Research</a></div>
+<div class="footer__col"><h3>Company</h3><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
+<div class="footer__col"><h3>Contact</h3><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
+</div>
+<p class="credit">Pictures of aircraft and equipment are computer-generated concept illustrations. They are not photographs of our products, facilities or tests.</p>
+<div class="footer__bar">
+<span>© <span data-year="">2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
+<div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
+</div>
+</div>
 </footer>
 
-<script src="assets/js/app.js?v=20261223e" defer></script>
-<script src="assets/js/terrain.js?v=20261223e" defer></script>
 <script src="assets/js/form.js" defer></script>
+<script src="assets/js/terrain.js?v=20261226a" defer></script>
+<script src="assets/js/app.js?v=20261226a" defer></script>
 </body>
 </html>

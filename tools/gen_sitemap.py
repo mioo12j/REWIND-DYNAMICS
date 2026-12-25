@@ -37,7 +37,7 @@ for f in sorted(pages, key=lambda x:(-rank(x)[0], x)):
         rows.append(f'''  <url>
     <loc>{loc}</loc>
     <lastmod>{mod}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>
-    <image:image><image:loc>{BASE}assets/img/og.png</image:loc>
+    <image:image><image:loc>{BASE}assets/img/og.jpg</image:loc>
       <image:title>Rewind Dynamics — autonomous systems for defence</image:title></image:image>
   </url>''')
     else:

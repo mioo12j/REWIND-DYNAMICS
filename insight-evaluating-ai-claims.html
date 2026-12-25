@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Evaluate Military AI Claims | Rewind Dynamics</title>
 <meta name="description" content="Seven practical questions for judging military AI claims: what was measured, where the data came from, how it fails and who is in command.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#dfe2e1">
 <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
 <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=2">
@@ -13,11 +13,9 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Rewind Dynamics — Newsroom &amp; Insights" href="feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="style" href="assets/css/styles.css?v=20261223e">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223e">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/chamber.webp" imagesrcset="assets/img/chamber-m.webp 1000w, assets/img/chamber.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226a">
 <!-- seo:rd -->
 <link rel="canonical" href="https://rewinddynamics.com/insight-evaluating-ai-claims">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -31,16 +29,16 @@
 <meta property="og:title" content="How to Evaluate Military AI Claims | Rewind Dynamics">
 <meta property="og:description" content="Seven practical questions for judging military AI claims: what was measured, where the data came from, how it fails and who is in command.">
 <meta property="og:url" content="https://rewinddynamics.com/insight-evaluating-ai-claims">
-<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.png">
+<meta property="og:image" content="https://rewinddynamics.com/assets/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rewind Dynamics | autonomous systems for defence">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to Evaluate Military AI Claims | Rewind Dynamics">
 <meta name="twitter:description" content="Seven practical questions for judging military AI claims: what was measured, where the data came from, how it fails and who is in command.">
-<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.png", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 autonomous drones (UAV), precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Autonomous drones", "Military drones", "Automated drones", "Unmanned aerial vehicles", "UAV", "Precision guidance", "Loitering munitions", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "Counter-drone systems", "Counter-UAS", "ISR", "GPS-denied navigation"]}</script>
+<meta name="twitter:image" content="https://rewinddynamics.com/assets/img/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://rewinddynamics.com/#organization", "name": "Rewind Dynamics", "legalName": "Rewind Dynamics LLC", "url": "https://rewinddynamics.com/", "sameAs": ["https://x.com/RewindDynamics", "https://www.instagram.com/rewinddynamics/"], "logo": {"@type": "ImageObject", "url": "https://rewinddynamics.com/assets/img/favicon-512.png", "width": 512, "height": 512}, "image": "https://rewinddynamics.com/assets/img/og.jpg", "foundingDate": "2020-01-26", "description": "Rewind Dynamics is a global defence-technology company developing autonomous systems \u2014 autonomous drones (UAV), precision-guided and tactical platforms \u2014 for defence and military applications.", "email": "info@rewinddynamics.com", "slogan": "Autonomous systems for defence.", "address": {"@type": "PostalAddress", "addressRegion": "New Mexico", "addressCountry": "US"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Autonomous systems", "Autonomous drones", "Military drones", "Automated drones", "Unmanned aerial vehicles", "UAV", "Precision guidance", "Loitering munitions", "Tactical systems", "Defence technology", "Edge AI", "Perception", "Autonomy", "Drone swarms", "Counter-drone systems", "Counter-UAS", "ISR", "GPS-denied navigation"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rewinddynamics.com/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://rewinddynamics.com/insights"}, {"@type": "ListItem", "position": 3, "name": "Seven questions to ask about any military AI claim", "item": "https://rewinddynamics.com/insight-evaluating-ai-claims"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seven questions to ask about any military AI claim", "description": "Seven practical questions for judging military AI claims: what was measured, where the data came from, how it fails and who is in command.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "image": ["https://rewinddynamics.com/assets/img/og.png"], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rewinddynamics.com/insight-evaluating-ai-claims"}, "url": "https://rewinddynamics.com/insight-evaluating-ai-claims", "inLanguage": "en", "articleSection": "Guide", "author": {"@type": "Organization", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "isPartOf": {"@type": "WebSite", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/"}, "keywords": "evaluate military AI, defence AI procurement, AI test and evaluation, human in the loop"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seven questions to ask about any military AI claim", "description": "Seven practical questions for judging military AI claims: what was measured, where the data came from, how it fails and who is in command.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "image": ["https://rewinddynamics.com/assets/img/og.jpg"], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rewinddynamics.com/insight-evaluating-ai-claims"}, "url": "https://rewinddynamics.com/insight-evaluating-ai-claims", "inLanguage": "en", "articleSection": "Guide", "author": {"@type": "Organization", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/"}, "publisher": {"@id": "https://rewinddynamics.com/#organization"}, "isPartOf": {"@type": "WebSite", "name": "Rewind Dynamics", "url": "https://rewinddynamics.com/"}, "keywords": "evaluate military AI, defence AI procurement, AI test and evaluation, human in the loop"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -61,8 +59,8 @@
       <a href="careers">Careers</a>
     </nav>
     <div class="nav__cta">
-      <a class="btn btn--sm" href="contact"><span class="btn__txt">Contact</span></a>
-      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="btn btn--sm" href="contact">Contact</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -79,94 +77,62 @@
   <a href="contact">Contact</a>
 </div>
 
-<main class="page-wrap" id="main">
-  <section class="phero">
-    <div class="container phero__in">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="insights">Insights</a><span class="sep">/</span><span>Feature</span></nav>
-      <div class="article article__head">
-        <div class="article__meta"><span class="cat">Guide</span><span>22 December 2026</span></div>
-        <h1>Seven questions to ask about any military AI claim</h1>
-        <p class="article__lead">Demonstrations are easy to stage and hard to interpret. These are questions we would ask any supplier, and expect to be asked ourselves.</p>
-      </div>
-    </div>
-  </section>
-  <div class="figure"><img src="assets/img/nm-range.webp" alt="" width="2000" height="833"></div>
-  <section class="section">
-    <div class="container">
-      <div class="article">
-        <div class="prose">
-          <h2>1. Accurate at what, measured how?</h2>
-          <p>A single accuracy figure is close to meaningless. Ask which conditions were tested, how many examples each contained, and what the false alarm rate was. A detector that never misses is trivial to build if it is allowed to flag everything.</p>
-          <h2>2. Where did the data come from?</h2>
-          <p>Ask about sources, permissions and gaps. Then ask whether test data was kept separate, by place and time, from training data. Frames from the same flight in both sets will flatter any model. Our view on artificial training data is in <a href="synthetic-data">synthetic data</a>.</p>
-          <h2>3. How does it fail?</h2>
-          <p>Every system fails. A supplier who can describe the ways is telling you they have looked. Prefer gradual loss of performance that the system reports over sudden failure that it does not.</p>
-          <h2>4. Does it know when it is out of its depth?</h2>
-          <p>Show it something unrelated to its purpose and see what happens. Confident nonsense is a warning. Stated doubt is a feature, and it needs to have been designed in.</p>
-          <blockquote>The most useful sentence a machine can produce is &ldquo;I do not recognise this.&rdquo;</blockquote>
-          <h2>5. What happens when the link drops?</h2>
-          <p>Ask to see it with the network removed. If essential functions run in a data centre, the capability belongs to the connection, not to the platform. We make that case in <a href="insight-edge-intelligence">thinking at the edge</a>.</p>
-          <h2>6. Who decides, and what do they see?</h2>
-          <p>&ldquo;Human in the loop&rdquo; can mean informed authority or a person pressing a button every four seconds. Ask what information the operator has, how long they get, and what happens if they do nothing.</p>
-          <h2>7. Can you inspect, change and leave?</h2>
-          <p>Can your own people examine the system, retrain it on your data and replace parts of it? Who owns the improvements? What happens if the supplier disappears? Dependence is a cost, even when it is not on the invoice.</p>
-          <h2>Using the list</h2>
-          <p>No early-stage system will have perfect answers to all seven, and that includes ours: we are in research and development, and nothing we build has been fielded. What matters is whether the answers are specific, whether they come with evidence, and whether the supplier volunteers the bad ones. Our approach to gathering that evidence is described under <a href="ai-assurance">AI assurance</a>.</p>
-        </div>
-        <div class="article__foot">
-          <span class="article__sign">— Rewind Dynamics &middot; Guide</span>
-          <a class="link-arrow" href="insights">Back to Insights
+<div class="bar" aria-hidden="true"></div>
+<main id="main">
+<article class="art"><header class="art__h"><div class="wrap"><div class="art__m"><a href="insights">Insights</a><span>22 December 2026</span></div><h1>Seven questions to ask about any military AI claim</h1><p class="lead">Demonstrations are easy to stage and hard to interpret. These are questions we would ask any supplier, and expect to be asked ourselves.</p></div></header><div class="art__f wipe"><img class="media drift" src="assets/img/chamber.webp" srcset="assets/img/chamber-m.webp 1000w, assets/img/chamber.webp 1920w" sizes="100vw" alt="Concept rendering of an aircraft on a stand in a chamber lined with blue foam" width="1920" height="1080" fetchpriority="high"></div><div class="wrap art__b"><div class="art__s"><p>Guide</p><p>2 minute read</p><p class="credit" style="margin-top:1em">Concept illustration.</p></div><div class="prose">
+<h2>1. Accurate at what, measured how?</h2>
+<p>A single accuracy figure is close to meaningless. Ask which conditions were tested, how many examples each contained, and what the false alarm rate was. A detector that never misses is trivial to build if it is allowed to flag everything.</p>
+<h2>2. Where did the data come from?</h2>
+<p>Ask about sources, permissions and gaps. Then ask whether test data was kept separate, by place and time, from training data. Frames from the same flight in both sets will flatter any model. Our view on artificial training data is in <a href="synthetic-data">synthetic data</a>.</p>
+<h2>3. How does it fail?</h2>
+<p>Every system fails. A supplier who can describe the ways is telling you they have looked. Prefer gradual loss of performance that the system reports over sudden failure that it does not.</p>
+<h2>4. Does it know when it is out of its depth?</h2>
+<p>Show it something unrelated to its purpose and see what happens. Confident nonsense is a warning. Stated doubt is a feature, and it needs to have been designed in.</p>
+<blockquote>The most useful sentence a machine can produce is “I do not recognise this.”</blockquote>
+<h2>5. What happens when the link drops?</h2>
+<p>Ask to see it with the network removed. If essential functions run in a data centre, the capability belongs to the connection, not to the platform. We make that case in <a href="insight-edge-intelligence">thinking at the edge</a>.</p>
+<h2>6. Who decides, and what do they see?</h2>
+<p>“Human in the loop” can mean informed authority or a person pressing a button every four seconds. Ask what information the operator has, how long they get, and what happens if they do nothing.</p>
+<h2>7. Can you inspect, change and leave?</h2>
+<p>Can your own people examine the system, retrain it on your data and replace parts of it? Who owns the improvements? What happens if the supplier disappears? Dependence is a cost, even when it is not on the invoice.</p>
+<h2>Using the list</h2>
+<p>No early-stage system will have perfect answers to all seven, and that includes ours: we are in research and development, and nothing we build has been fielded. What matters is whether the answers are specific, whether they come with evidence, and whether the supplier volunteers the bad ones. Our approach to gathering that evidence is described under <a href="ai-assurance">AI assurance</a>.</p>
+<div class="article__foot">
+<span class="article__sign">— Rewind Dynamics · Guide</span>
+<a class="link-arrow" href="insights">Back to Insights
             </a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section--tight">
-    <div class="container">
-      <div class="shead"><div class="shead__l">
-        <h2>Related pages</h2></div></div>
-      <div class="grid cards"><a class="card" href="ai-assurance"><h3>AI assurance</h3><p>What good evidence looks like.</p></a><a class="card" href="explainable-ai"><h3>Explainable AI</h3><p>What an operator should be shown.</p></a><a class="card" href="insight-human-command"><h3>Command, not control</h3><p>Why human in the loop is not enough on its own.</p></a>
-      </div>
-    </div>
-  </section>
+</div></div></div></article>
+<section><div class="wrap"><div class="note"><p>Demonstrations are easy to stage and hard to interpret. These are questions we would ask any supplier, and expect to be asked ourselves.</p></div></div></section>
 
-  <section class="section">
-    <div class="container">
-      <div class="cta">
-        <h2>Get in touch</h2>
-        <p class="lead">Write to <a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a> with questions or comments about this article.</p>
-        <div class="cta__actions">
-          <a class="btn btn--primary" href="contact"><span class="btn__txt">Contact us</span></a>
-          <a class="btn btn--ghost" href="insights"><span class="btn__txt">All insights</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="sec"><div class="wrap"><div class="top"><h2>Related pages</h2></div><div class="next"><a href="ai-assurance" data-pic="chamber"><h3>AI assurance</h3><p>What good evidence looks like.</p></a><a href="explainable-ai" data-pic="lens"><h3>Explainable AI</h3><p>What an operator should be shown.</p></a><a href="insight-human-command" data-pic="turret"><h3>Command, not control</h3><p>Why human in the loop is not enough on its own.</p></a></div></div></section>
+
+<section class="end night"><div class="wrap"><h2>Get in touch</h2><div class="end__r"><div><p class="lead">Write to <a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a> with questions or comments about this article.</p></div><div class="acts"><a class="btn btn--primary" href="contact">Contact us</a><a class="btn" href="insights">All insights</a></div></div></div></section>
+
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="/" aria-label="Rewind Dynamics home"><img class="brand__mark" src="assets/img/watermark.svg?v=2" alt="" width="98" height="100"><span class="brand__word">Rewind Dynamics</span></a>
-        <p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
-        <p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
-        <p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
-      </div>
-      <div class="footer__col"><h4>Systems</h4><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
-      <div class="footer__col"><h4>Capabilities</h4><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="research">Research</a></div>
-      <div class="footer__col"><h4>Company</h4><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
-      <div class="footer__col"><h4>Contact</h4><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
-    </div>
-    <p class="footer__credit">Landscape images are renderings of New Mexico terrain. They contain modified Copernicus Sentinel data (2025) and were produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
-    <div class="footer__bar">
-      <span>© <span data-year>2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
-      <div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="footer__grid">
+<div class="footer__brand">
+<a aria-label="Rewind Dynamics home" class="brand" href="/"><img alt="" class="brand__mark" height="100" src="assets/img/watermark.svg?v=2" width="98"/><span class="brand__word">Rewind Dynamics</span></a>
+<p>Autonomous systems for defence: unmanned aerial, precision-guided and tactical platforms.</p>
+<p><a href="mailto:info@rewinddynamics.com">info@rewinddynamics.com</a></p>
+<p class="footer__social"><a href="https://x.com/RewindDynamics" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/rewinddynamics/" rel="me noopener" target="_blank">Instagram</a></p>
+</div>
+<div class="footer__col"><h3>Systems</h3><a href="uav">Unmanned aerial</a><a href="precision-guidance">Precision guidance</a><a href="tactical">Tactical miniature</a><a href="isr">ISR</a><a href="force-protection">Force protection</a><a href="counter-uas">Counter-UAS</a></div>
+<div class="footer__col"><h3>Capabilities</h3><a href="autonomy">Autonomy</a><a href="perception">Perception</a><a href="navigation">Navigation</a><a href="edge-ai">Edge computing</a><a href="systems-engineering">Systems engineering</a><a href="simulation">Simulation and test</a><a href="artificial-intelligence">Artificial intelligence</a><a href="technology">Technology</a><a href="research">Research</a></div>
+<div class="footer__col"><h3>Company</h3><a href="about">About</a><a href="governance">Governance</a><a href="responsibility">Responsible autonomy</a><a href="security-compliance">Security and compliance</a><a href="quality">Quality</a><a href="investors">Investors</a><a href="careers">Careers</a></div>
+<div class="footer__col"><h3>Contact</h3><a href="contact">Contact us</a><a href="working-with-us">How to work with us</a><a href="partners">Partners</a><a href="suppliers">Suppliers</a><a href="press">Press</a><a href="newsroom">Newsroom</a><a href="insights">Insights</a><a href="faq">FAQ</a></div>
+</div>
+<p class="credit">Pictures of aircraft and equipment are computer-generated concept illustrations. They are not photographs of our products, facilities or tests.</p>
+<div class="footer__bar">
+<span>© <span data-year="">2026</span> Rewind Dynamics LLC. New Mexico, USA.</span>
+<div class="footer__legal"><a href="privacy">Privacy</a><a href="privacy#terms">Terms</a><a href="cookies">Cookies</a><a href="accessibility">Accessibility</a><a href="search">Search</a><a href="site-map">Site map</a></div>
+</div>
+</div>
 </footer>
 
-<script src="assets/js/app.js?v=20261223e" defer></script>
 <script src="assets/js/form.js" defer></script>
+<script src="assets/js/app.js?v=20261226a" defer></script>
 </body>
 </html>
